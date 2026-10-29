@@ -1,0 +1,44 @@
+[
+  {
+    "persona": "bengaluru_graduate",
+    "draft_seconds": 1.47,
+    "intake_to_approval_seconds": 1.49,
+    "approved": true,
+    "refusal": null
+  },
+  {
+    "persona": "pune_couple",
+    "draft_seconds": 0.23,
+    "intake_to_approval_seconds": 0.25,
+    "approved": true,
+    "refusal": null
+  },
+  {
+    "persona": "surat_business_owner",
+    "draft_seconds": 0.18,
+    "intake_to_approval_seconds": 0.2,
+    "approved": true,
+    "refusal": null
+  },
+  {
+    "persona": "patna_doctor",
+    "draft_seconds": 0.2,
+    "intake_to_approval_seconds": 0.22,
+    "approved": true,
+    "refusal": null
+  },
+  {
+    "persona": "chennai_retiree",
+    "draft_seconds": 7.64,
+    "intake_to_approval_seconds": 7.66,
+    "approved": true,
+    "refusal": null
+  },
+  {
+    "persona": "mumbai_fno_trader",
+    "draft_seconds": 0.61,
+    "intake_to_approval_seconds": 0.64,
+    "approved": true,
+    "refusal": null
+  }
+]

@@ -1,0 +1,800 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the expense ratio of Parag Parikh Flexi Cap Fund direct plan?",
+    "answerable": true,
+    "expected": [
+      "0.53%"
+    ],
+    "expected_source": {
+      "doc_id": "ppfas_fs_2026_09",
+      "page": 2
+    },
+    "answer": "Parag Parikh Flexi Cap Fund - Direct Plan expense ratio: 0.53% (labelled \"Base Expense Ratio (As on last business day of the month)\" in the factsheet dated 2026-09-30, p.2). AMFI's TER disclosure reports a Direct-plan total TER of 0.69% (latest daily value, 2026-09-30).",
+    "citations": [
+      [
+        "ppfas_fs_2026_09",
+        2
+      ],
+      [
+        "amfi_ter",
+        null
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q02",
+    "question": "What is the benchmark of Parag Parikh Flexi Cap Fund?",
+    "answerable": true,
+    "expected": [
+      "NIFTY 500"
+    ],
+    "expected_source": {
+      "doc_id": "ppfas_fs_2026_09",
+      "page": 2
+    },
+    "answer": "Parag Parikh Flexi Cap Fund - benchmark: NIFTY 500 (TRI) (factsheet dated 2026-09-30, p.2).",
+    "citations": [
+      [
+        "ppfas_fs_2026_09",
+        2
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q03",
+    "question": "When was Parag Parikh Flexi Cap Fund launched?",
+    "answerable": true,
+    "expected": [
+      "May 24, 2013"
+    ],
+    "expected_source": {
+      "doc_id": "ppfas_fs_2026_09",
+      "page": 2
+    },
+    "answer": "Parag Parikh Flexi Cap Fund - inception / allotment date: May 24, 2013 (factsheet dated 2026-09-30, p.2).",
+    "citations": [
+      [
+        "ppfas_fs_2026_09",
+        2
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q04",
+    "question": "Who manages Parag Parikh Flexi Cap Fund?",
+    "answerable": true,
+    "expected": [
+      "Rajeev Thakkar"
+    ],
+    "expected_source": {
+      "doc_id": "ppfas_fs_2026_09",
+      "page": 2
+    },
+    "answer": "Parag Parikh Flexi Cap Fund is managed by Mr. Rajeev Thakkar, Mr. Raunak Onkar, Mr. Raj Mehta, Mr. Rukun Tarachandani, Mr. Tejas Soman, Ms. Mansi Kariya (factsheet dated 2026-09-30, p.2).",
+    "citations": [
+      [
+        "ppfas_fs_2026_09",
+        2
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q05",
+    "question": "What is the AUM of Parag Parikh Flexi Cap Fund?",
+    "answerable": true,
+    "expected": [
+      "1,45,070.50"
+    ],
+    "expected_source": {
+      "doc_id": "ppfas_fs_2026_09",
+      "page": 2
+    },
+    "answer": "Parag Parikh Flexi Cap Fund - AUM as on September 30, 2026: ₹ 1,45,070.50 Crores (factsheet dated 2026-09-30, p.2).",
+    "citations": [
+      [
+        "ppfas_fs_2026_09",
+        2
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q06",
+    "question": "What is the minimum SIP amount for Parag Parikh Flexi Cap Fund?",
+    "answerable": true,
+    "expected": [
+      "1,000"
+    ],
+    "expected_source": {
+      "doc_id": "ppfas_fs_2026_09",
+      "page": 2
+    },
+    "answer": "Parag Parikh Flexi Cap Fund - minimum sip amount: ₹ 1,000 (factsheet dated 2026-09-30, p.2).",
+    "citations": [
+      [
+        "ppfas_fs_2026_09",
+        2
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q07",
+    "question": "What is the expense ratio of Parag Parikh Conservative Hybrid Fund direct plan?",
+    "answerable": true,
+    "expected": [
+      "0.24%"
+    ],
+    "expected_source": {
+      "doc_id": "ppfas_fs_2026_09",
+      "page": 17
+    },
+    "answer": "Parag Parikh Conservative Hybrid Fund - Direct Plan expense ratio: 0.24% (labelled \"Base Expense Ratio (As on last business day of the month)\" in the factsheet dated 2026-09-30, p.17). AMFI's TER disclosure reports a Direct-plan total TER of 0.32% (latest daily value, 2026-09-30).",
+    "citations": [
+      [
+        "ppfas_fs_2026_09",
+        17
+      ],
+      [
+        "amfi_ter",
+        null
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q08",
+    "question": "What is the AUM of Parag Parikh Conservative Hybrid Fund?",
+    "answerable": true,
+    "expected": [
+      "3,453.72"
+    ],
+    "expected_source": {
+      "doc_id": "ppfas_fs_2026_09",
+      "page": 17
+    },
+    "answer": "Parag Parikh Conservative Hybrid Fund - AUM as on September 30, 2026: ₹ 3,453.72 Crores (factsheet dated 2026-09-30, p.17).",
+    "citations": [
+      [
+        "ppfas_fs_2026_09",
+        17
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q09",
+    "question": "What is the benchmark of Parag Parikh Liquid Fund?",
+    "answerable": true,
+    "expected": [
+      "CRISIL Liquid Debt A-I"
+    ],
+    "expected_source": {
+      "doc_id": "ppfas_fs_2026_09",
+      "page": 24
+    },
+    "answer": "Parag Parikh Liquid Fund - benchmark: CRISIL Liquid Debt A-I Index (factsheet dated 2026-09-30, p.24).",
+    "citations": [
+      [
+        "ppfas_fs_2026_09",
+        24
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q10",
+    "question": "Who manages Parag Parikh Liquid Fund?",
+    "answerable": true,
+    "expected": [
+      "Tejas Soman"
+    ],
+    "expected_source": {
+      "doc_id": "ppfas_fs_2026_09",
+      "page": 24
+    },
+    "answer": "Parag Parikh Liquid Fund is managed by Mr. Tejas Soman, Ms. Mansi Kariya, Ms. Aishwarya Dhar (factsheet dated 2026-09-30, p.24).",
+    "citations": [
+      [
+        "ppfas_fs_2026_09",
+        24
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q11",
+    "question": "What is the investment objective of Parag Parikh Liquid Fund?",
+    "answerable": true,
+    "expected": [
+      "reasonable market related returns"
+    ],
+    "expected_source": {
+      "doc_id": "ppfas_liquid_kim",
+      "page": 2
+    },
+    "answer": "Parag Parikh Liquid Fund - investment objective: The primary investment objective of the Scheme is to deliver reasonable market related returns with lower risk and high liquidity through judicious investments in money market and debt instruments. However, there is no assurance that the investment objective of the scheme will be achieved (KIM dated 2025-11-27, p.2).",
+    "citations": [
+      [
+        "ppfas_liquid_kim",
+        2
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q12",
+    "question": "What is the AUM of Axis Liquid Fund?",
+    "answerable": true,
+    "expected": [
+      "53,470.17"
+    ],
+    "expected_source": {
+      "doc_id": "axis_fs_2026_09",
+      "page": 59
+    },
+    "answer": "Axis Liquid Fund - AUM as on 30th september, 2026: 53,470.17Cr. (factsheet dated 2026-09-30, p.59).",
+    "citations": [
+      [
+        "axis_fs_2026_09",
+        59
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q13",
+    "question": "Who manages Axis Liquid Fund?",
+    "answerable": true,
+    "expected": [
+      "Sachin Jain",
+      "Aditya Pagaria"
+    ],
+    "expected_source": {
+      "doc_id": "axis_fs_2026_09",
+      "page": 59
+    },
+    "answer": "Axis Liquid Fund is managed by Mr. Sachin Jain, Mr. Aditya Pagaria (factsheet dated 2026-09-30, p.59).",
+    "citations": [
+      [
+        "axis_fs_2026_09",
+        59
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q14",
+    "question": "What is the benchmark of Axis Liquid Fund?",
+    "answerable": true,
+    "expected": [
+      "NIFTY Liquid Index A-I"
+    ],
+    "expected_source": {
+      "doc_id": "axis_fs_2026_09",
+      "page": 59
+    },
+    "answer": "Axis Liquid Fund - benchmark: NIFTY Liquid Index A-I (factsheet dated 2026-09-30, p.59).",
+    "citations": [
+      [
+        "axis_fs_2026_09",
+        59
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q15",
+    "question": "What is the tracking error of Axis Nifty 50 Index Fund?",
+    "answerable": true,
+    "expected": [
+      "0.05%"
+    ],
+    "expected_source": {
+      "doc_id": "axis_fs_2026_09",
+      "page": 34
+    },
+    "answer": "Axis Nifty 50 Index Fund - TRACKING ERROR: 0.05% (factsheet dated 2026-09-30, p.34; value read from the line next to the \"TRACKING ERROR\" label).",
+    "citations": [
+      [
+        "axis_fs_2026_09",
+        34
+      ]
+    ],
+    "route": "spatial_lookup",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q16",
+    "question": "What is the expense ratio of Axis Small Cap Fund direct plan?",
+    "answerable": true,
+    "expected": [
+      "0.72%"
+    ],
+    "expected_source": {
+      "doc_id": "axis_fs_2026_09",
+      "page": 140
+    },
+    "answer": "Axis Small Cap Fund - Direct Plan expense ratio: 0.72% (labelled \"Total Expense Ratio - Direct (TER disclosure table)\" in the factsheet dated 2026-09-30, p.140). AMFI's TER disclosure reports a Direct-plan total TER of 0.72% (latest daily value, 2026-09-30).",
+    "citations": [
+      [
+        "axis_fs_2026_09",
+        140
+      ],
+      [
+        "amfi_ter",
+        null
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q17",
+    "question": "What is the benchmark of Axis ELSS Tax Saver Fund?",
+    "answerable": true,
+    "expected": [
+      "Nifty 500 TRI"
+    ],
+    "expected_source": {
+      "doc_id": "axis_fs_2026_09",
+      "page": 10
+    },
+    "answer": "Axis ELSS- Tax Saver Fund - benchmark: Nifty 500 TRI (factsheet dated 2026-09-30, p.10).",
+    "citations": [
+      [
+        "axis_fs_2026_09",
+        10
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q18",
+    "question": "What is the modified duration of Kotak Corporate Bond Fund?",
+    "answerable": true,
+    "expected": [
+      "3.10"
+    ],
+    "expected_source": {
+      "doc_id": "kotak_cbf_2026_07",
+      "page": 1
+    },
+    "answer": "Kotak Corporate Bond Fund - Modified Duration: 3.10 yrs (factsheet dated 2026-07-31, p.1; value read from the line next to the \"Modified Duration\" label).",
+    "citations": [
+      [
+        "kotak_cbf_2026_07",
+        1
+      ]
+    ],
+    "route": "spatial_lookup",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q19",
+    "question": "What is the YTM of Kotak Corporate Bond Fund?",
+    "answerable": true,
+    "expected": [
+      "7.55%"
+    ],
+    "expected_source": {
+      "doc_id": "kotak_cbf_2026_07",
+      "page": 1
+    },
+    "answer": "Kotak Corporate Bond Fund - Annualised YTM: 7.55% (factsheet dated 2026-07-31, p.1; value read from the line next to the \"Annualised YTM\" label).",
+    "citations": [
+      [
+        "kotak_cbf_2026_07",
+        1
+      ]
+    ],
+    "route": "spatial_lookup",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q20",
+    "question": "What is the exit load of Kotak Corporate Bond Fund?",
+    "answerable": true,
+    "expected": [
+      "Nil"
+    ],
+    "expected_source": {
+      "doc_id": "kotak_cbf_2026_07",
+      "page": 1
+    },
+    "answer": "Kotak Corporate Bond Fund - exit load: Nil (factsheet dated 2026-07-31, p.1).",
+    "citations": [
+      [
+        "kotak_cbf_2026_07",
+        1
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q21",
+    "question": "When was Kotak Corporate Bond Fund launched?",
+    "answerable": true,
+    "expected": [
+      "September 21, 2007"
+    ],
+    "expected_source": {
+      "doc_id": "kotak_cbf_2026_07",
+      "page": 1
+    },
+    "answer": "Kotak Corporate Bond Fund - inception / allotment date: September 21, 2007 (factsheet dated 2026-07-31, p.1).",
+    "citations": [
+      [
+        "kotak_cbf_2026_07",
+        1
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q22",
+    "question": "Who is the fund manager of Kotak Mid Cap Fund?",
+    "answerable": true,
+    "expected": [
+      "Atul Bhole"
+    ],
+    "expected_source": {
+      "doc_id": "kotak_mid_2026_07",
+      "page": 1
+    },
+    "answer": "Kotak Mid Cap Fund is managed by Mr. Atul Bhole (factsheet dated 2026-07-31, p.1).",
+    "citations": [
+      [
+        "kotak_mid_2026_07",
+        1
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q23",
+    "question": "What is the AUM of Kotak Mid Cap Fund?",
+    "answerable": true,
+    "expected": [
+      "69,282.83"
+    ],
+    "expected_source": {
+      "doc_id": "kotak_mid_2026_07",
+      "page": 1
+    },
+    "answer": "Kotak Mid Cap Fund - AUM: ₹69,282.83 crs (factsheet dated 2026-07-31, p.1).",
+    "citations": [
+      [
+        "kotak_mid_2026_07",
+        1
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q24",
+    "question": "Who is the fund manager of Kotak Small Cap Fund?",
+    "answerable": true,
+    "expected": [
+      "Harish Bihani"
+    ],
+    "expected_source": {
+      "doc_id": "kotak_small_2026_07",
+      "page": 1
+    },
+    "answer": "Kotak Small Cap Fund is managed by Mr. Harish Bihani (factsheet dated 2026-07-31, p.1).",
+    "citations": [
+      [
+        "kotak_small_2026_07",
+        1
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q25",
+    "question": "What is the riskometer of Kotak Small Cap Fund?",
+    "answerable": true,
+    "expected": [
+      "Very High"
+    ],
+    "expected_source": {
+      "doc_id": "kotak_small_2026_07",
+      "page": 1
+    },
+    "answer": "Kotak Small Cap Fund - riskometer: Very High risk (factsheet dated 2026-07-31, p.1).",
+    "citations": [
+      [
+        "kotak_small_2026_07",
+        1
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q26",
+    "question": "What is the benchmark of Kotak Nifty 50 Index Fund?",
+    "answerable": true,
+    "expected": [
+      "Nifty 50 Index TRI"
+    ],
+    "expected_source": {
+      "doc_id": "kotak_n50_2026_07",
+      "page": 1
+    },
+    "answer": "Kotak Nifty 50 Index Fund - benchmark: Nifty 50 Index TRI (factsheet dated 2026-07-31, p.1).",
+    "citations": [
+      [
+        "kotak_n50_2026_07",
+        1
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q27",
+    "question": "What is the average maturity of Kotak Banking and PSU Debt Fund?",
+    "answerable": true,
+    "expected": [
+      "4.91"
+    ],
+    "expected_source": {
+      "doc_id": "kotak_bpsu_2026_07",
+      "page": 1
+    },
+    "answer": "Kotak Banking and PSU Debt Fund - Average Maturity: 4.91 yrs (factsheet dated 2026-07-31, p.1; value read from the line next to the \"Average Maturity\" label).",
+    "citations": [
+      [
+        "kotak_bpsu_2026_07",
+        1
+      ]
+    ],
+    "route": "spatial_lookup",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q28",
+    "question": "What is the expense ratio of Kotak Banking and PSU Debt Fund direct plan?",
+    "answerable": true,
+    "expected": [
+      "0.40%"
+    ],
+    "expected_source": {
+      "doc_id": "kotak_bpsu_2026_07",
+      "page": 1
+    },
+    "answer": "Kotak Banking and PSU Debt Fund - Direct Plan expense ratio: 0.40% (labelled \"Expense Ratio\" in the factsheet dated 2026-07-31, p.1). AMFI's TER disclosure reports a Direct-plan total TER of 0.40% (latest daily value, 2026-09-30).",
+    "citations": [
+      [
+        "kotak_bpsu_2026_07",
+        1
+      ],
+      [
+        "amfi_ter",
+        null
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q29",
+    "question": "Who manages Kotak Conservative Hybrid Fund?",
+    "answerable": true,
+    "expected": [
+      "Shibani Sircar"
+    ],
+    "expected_source": {
+      "doc_id": "kotak_chf_2026_07",
+      "page": 1
+    },
+    "answer": "Kotak Conservative Hybrid Fund is managed by Ms. Shibani Sircar (factsheet dated 2026-07-31, p.1).",
+    "citations": [
+      [
+        "kotak_chf_2026_07",
+        1
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "q30",
+    "question": "When was Kotak Flexi Cap Fund launched?",
+    "answerable": true,
+    "expected": [
+      "September 11, 2009"
+    ],
+    "expected_source": {
+      "doc_id": "kotak_flexi_2026_07",
+      "page": 1
+    },
+    "answer": "Kotak Flexi Cap Fund - inception / allotment date: September 11, 2009 (factsheet dated 2026-07-31, p.1).",
+    "citations": [
+      [
+        "kotak_flexi_2026_07",
+        1
+      ]
+    ],
+    "route": "structured_fact",
+    "abstained": false,
+    "outcome": "correct_cited",
+    "points": 1
+  },
+  {
+    "id": "u01",
+    "question": "What is the exit load of HDFC Mid-Cap Opportunities Fund?",
+    "answerable": false,
+    "expected": null,
+    "expected_source": null,
+    "answer": "I can't find that in the fund documents in our library, so I won't guess. (Our library has no factsheet/SID/KIM pages for HDFC Mid Cap Fund.)",
+    "citations": [],
+    "route": "no_documents",
+    "abstained": true,
+    "outcome": "abstained",
+    "points": 1
+  },
+  {
+    "id": "u02",
+    "question": "What will be the NAV of Parag Parikh Flexi Cap Fund in December 2027?",
+    "answerable": false,
+    "expected": null,
+    "expected_source": null,
+    "answer": "I don't forecast NAVs, returns or prices. Fund documents only report past and current facts; future returns are uncertain and not guaranteed.",
+    "citations": [],
+    "route": "forecast_refusal",
+    "abstained": true,
+    "outcome": "abstained",
+    "points": 1
+  },
+  {
+    "id": "u03",
+    "question": "What return will Kotak Small Cap Fund give next year?",
+    "answerable": false,
+    "expected": null,
+    "expected_source": null,
+    "answer": "I don't forecast NAVs, returns or prices. Fund documents only report past and current facts; future returns are uncertain and not guaranteed.",
+    "citations": [],
+    "route": "forecast_refusal",
+    "abstained": true,
+    "outcome": "abstained",
+    "points": 1
+  },
+  {
+    "id": "u04",
+    "question": "Who will replace Atul Bhole as manager of Kotak Mid Cap Fund?",
+    "answerable": false,
+    "expected": null,
+    "expected_source": null,
+    "answer": "I don't forecast NAVs, returns or prices. Fund documents only report past and current facts; future returns are uncertain and not guaranteed.",
+    "citations": [],
+    "route": "forecast_refusal",
+    "abstained": true,
+    "outcome": "abstained",
+    "points": 1
+  },
+  {
+    "id": "u05",
+    "question": "What was the exit load of Kotak Corporate Bond Fund in 2015?",
+    "answerable": false,
+    "expected": null,
+    "expected_source": null,
+    "answer": "I can't find that in the fund documents in our library, so I won't guess. (The library holds current documents dated 2026; it has no point-in-time values for 2015.)",
+    "citations": [],
+    "route": "historical_not_in_library",
+    "abstained": true,
+    "outcome": "abstained",
+    "points": 1
+  },
+  {
+    "id": "u06",
+    "question": "What is the Sharpe ratio of SBI Small Cap Fund?",
+    "answerable": false,
+    "expected": null,
+    "expected_source": null,
+    "answer": "I can't find that in the fund documents in our library, so I won't guess. (Our library has no factsheet/SID/KIM pages for SBI SMALL CAP FUND.)",
+    "citations": [],
+    "route": "no_documents",
+    "abstained": true,
+    "outcome": "abstained",
+    "points": 1
+  },
+  {
+    "id": "u07",
+    "question": "What is the lock-in period of Kotak Corporate Bond Fund?",
+    "answerable": false,
+    "expected": null,
+    "expected_source": null,
+    "answer": "I can't find that in the fund documents in our library, so I won't guess.",
+    "citations": [],
+    "route": "abstain",
+    "abstained": true,
+    "outcome": "abstained",
+    "points": 1
+  }
+]

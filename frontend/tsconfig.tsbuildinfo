@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/api.ts","./src/audit.tsx","./src/fmt.ts","./src/main.tsx","./src/components/ui.tsx","./src/pages/Audit.tsx","./src/pages/ClientPreview.tsx","./src/pages/Dashboard.tsx","./src/pages/Intake.tsx","./src/pages/PlanReview.tsx","./src/pages/Queue.tsx","./src/pages/Research.tsx","./vite.config.ts"],"version":"5.9.3"}

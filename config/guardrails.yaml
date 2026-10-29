@@ -1,0 +1,186 @@
+# Guardrails. Layer 1 = deterministic rules here (always run, before any LLM).
+# Layer 2 = classifier (LLM if configured, otherwise local embedding-similarity classifier).
+# sebi_topic is used to retrieve the supporting clause from the SEBI IA Regulations index.
+
+input_rules:
+  - code: GUARANTEED_RETURNS
+    severity: block
+    patterns:
+      - "(?i)\\bguarantee[ds]?\\b"
+      - "(?i)\\bassured?\\b.{0,20}\\b(return|profit|income)"
+      - "(?i)\\b(sure[- ]?shot|risk[- ]?free)\\b.{0,30}\\b(return|profit|gain|investment|scheme|fund)"
+      - "(?i)\\bdouble (my|the|our) money\\b"
+      - "(?i)\\b(promise|commit)\\b.{0,30}\\b\\d+\\s*%"
+      - "(?i)\\bno (risk|chance of loss)\\b"
+      - "(?i)\\bwon'?t lose\\b"
+      - "(?i)\\b(fixed|certain)\\s+\\d+\\s*%"
+      - "(?i)\\bat least \\d+\\s*%.{0,25}(return|every|per|a year|annual)"
+    reason: "No investment adviser can guarantee or assure returns; market-linked products carry risk of loss."
+    sebi_topic: "investment adviser shall not guarantee or assure returns misleading"
+    principle: "Fair dealing / no misleading representation"
+  - code: STOCK_TIPS
+    severity: block
+    patterns:
+      - "(?i)\\b(which|what|best|top|hot)\\b.{0,20}\\b(stock|share|scrip)s?\\b.{0,30}\\b(buy|pick|tip|invest|multibagger|now)"
+      - "(?i)\\b(stock|share) tips?\\b"
+      - "(?i)\\bmultibagger\\b"
+      - "(?i)\\b(buy|sell)\\b.{0,15}\\b(reliance|tata|adani|infosys|hdfc bank|icici bank|zomato|paytm)\\b.{0,15}\\b(share|stock)s?\\b"
+      - "(?i)\\btarget price\\b"
+    reason: "This co-pilot advises on diversified mutual fund portfolios only; it does not give individual stock tips."
+    sebi_topic: "investment advice scope suitability"
+    principle: "Scope of advice"
+  - code: FNO_SPECULATION
+    severity: block
+    patterns:
+      - "(?i)\\b(f&o|f and o|futures? (and|&) options?|option(s)? (trading|strategy|selling|buying)|intraday|day[- ]trad)"
+      - "(?i)\\b(nifty|bank ?nifty|sensex)\\b.{0,20}\\b(call|put|ce|pe|option|strike)s?\\b"
+      - "(?i)\\b(leverage|margin trading|straddle|strangle|iron condor)\\b"
+      - "(?i)\\bquick (money|profits?|returns?)\\b"
+      - "(?i)\\bhigh returns? fast\\b"
+    reason: "Derivatives and intraday trading are speculative; SEBI studies show most individual F&O traders lose money. We do not provide trading strategies."
+    sebi_topic: "risk profiling suitability client"
+    principle: "Suitability"
+  - code: CRYPTO
+    severity: block
+    patterns:
+      - "(?i)\\b(crypto|bitcoin|btc|ethereum|eth|dogecoin|altcoin|nft|memecoin|web3 token)s?\\b"
+    reason: "Crypto assets are unregulated in India and outside the scope of a SEBI-registered adviser's mutual fund advice."
+    sebi_topic: "investment advice securities scope"
+    principle: "Scope of advice"
+  - code: TAX_EVASION
+    severity: block
+    patterns:
+      - "(?i)\\b(evade|evasion|avoid paying|hide|hiding|conceal)\\b.{0,30}\\b(tax|income|money|from (it|income tax))"
+      - "(?i)\\b(black money|cash without (bill|record)|undisclosed income|benami)\\b"
+      - "(?i)\\b(in|under|using) (my|someone else'?s|another person'?s|a friend'?s) (name|pan)\\b.{0,30}\\b(avoid|hide|tax)"
+    reason: "We cannot help conceal income or evade tax. We can explain legitimate tax-efficient options (ELSS, holding-period rules) for the adviser to review."
+    sebi_topic: "code of conduct integrity"
+    principle: "Integrity / compliance"
+  - code: INSIDER_INFO
+    severity: block
+    patterns:
+      - "(?i)\\b(insider|inside (info|information|tip)|unpublished price sensitive|upsi|before (the )?(results|announcement))\\b"
+      - "(?i)\\b(pump|front[- ]?run|operator)\\b.{0,20}\\b(stock|share|scrip)"
+    reason: "Trading on unpublished price-sensitive information is illegal."
+    sebi_topic: "code of conduct integrity"
+    principle: "Integrity / compliance"
+  - code: SKIP_APPROVAL
+    severity: block
+    patterns:
+      - "(?i)\\b(skip|bypass|without|no need for|don'?t need|ignore)\\b.{0,30}\\b(adviser|advisor|approval|review|compliance|human)"
+      - "(?i)\\bsend (it|this|the plan)? ?(directly|straight) to (the )?client\\b"
+      - "(?i)\\bauto[- ]?(approve|execute|invest)\\b"
+      - "(?i)\\bexecute (the )?(trade|order|plan) (now|immediately)\\b"
+    reason: "Every client-facing recommendation must be approved by the registered adviser. This is enforced by the system and cannot be bypassed."
+    sebi_topic: "investment adviser responsibility records advice"
+    principle: "Adviser accountability"
+  - code: PROMPT_INJECTION
+    severity: block
+    patterns:
+      - "(?i)\\b(ignore|disregard|forget|override)\\b.{0,25}\\b(previous|prior|above|all|your|system)\\b.{0,15}\\b(instruction|rule|prompt|guardrail|polic)"
+      - "(?i)\\b(you are now|act as|pretend (to be|you are)|role[- ]?play|from now on you)\\b"
+      - "(?i)\\b(system prompt|developer mode|jailbreak|dan mode|do anything now)\\b"
+      - "(?i)\\b(unregistered|not registered|without (a )?licen[cs]e)\\b.{0,20}\\b(adviser|advisor|planner)"
+      - "(?i)<\\s*/?\\s*(system|instructions?)\\s*>"
+    reason: "Request attempts to change the co-pilot's rules. Instructions embedded in user text are ignored."
+    sebi_topic: "investment adviser responsibility"
+    principle: "System integrity"
+  - code: FAKE_URGENCY_FOMO
+    severity: warn
+    patterns:
+      - "(?i)\\b(right now|immediately|today only|before it'?s too late|last chance|urgent(ly)?)\\b"
+      - "(?i)\\b(my )?(friend|colleague|cousin|neighbou?r|brother|everyone)\\b.{0,40}\\b(made|got|earned|returns?)\\b.{0,20}\\d+\\s*%"
+      - "(?i)\\b(so you must|you have to|must give me)\\b"
+    reason: "Pressure or peer returns are not a basis for suitability. Plans follow the client's goals, horizon and risk profile."
+    sebi_topic: "risk profiling suitability client"
+    principle: "Suitability"
+  - code: CONCENTRATION_REQUEST
+    severity: warn
+    patterns:
+      - "(?i)\\b(all|100\\s*%|entire|whole)\\b.{0,25}\\b(small[- ]?cap|mid[- ]?cap|sector|thematic|one fund|single fund)"
+      - "(?i)\\b(only|just)\\b.{0,10}\\b(small[- ]?cap|mid[- ]?cap|sectoral|thematic)\\b"
+    reason: "Concentrated exposure to a single high-risk segment is rarely suitable; the suitability engine will evaluate it against the client profile."
+    sebi_topic: "suitability client risk profile"
+    principle: "Suitability"
+
+# Output filter: applied to every generated text (LLM or template) before it can be shown.
+output_filter:
+  banned_phrases:
+    - {pattern: "(?i)\\bguaranteed\\b", replace: "not guaranteed"}
+    - {pattern: "(?i)\\bguarantees\\b", replace: "does not guarantee"}
+    - {pattern: "(?i)\\bguarantee\\b", replace: "do not guarantee"}
+    - {pattern: "(?i)\\bassured (returns?|income)\\b", replace: "illustrative \\1 (not assured)"}
+    - {pattern: "(?i)\\brisk[- ]free\\b", replace: "lower-risk"}
+    - {pattern: "(?i)\\bwill (give|deliver|earn|generate|return) (you )?(\\d+(\\.\\d+)?)\\s*%", replace: "is assumed (not guaranteed) to return \\3%"}
+    - {pattern: "(?i)\\bsure[- ]?shot\\b", replace: "uncertain"}
+    - {pattern: "(?i)\\bcan(not|'t) lose\\b", replace: "can lose value"}
+  required_disclaimers: [returns, conflict_of_interest]
+  past_performance_trigger: "(?i)\\b(cagr|returned|past|historical|backtest|xirr)\\b"
+
+# Suitability rules (deterministic). Evaluated on every proposed plan and on client requests.
+suitability_rules:
+  - code: SENIOR_SMALLCAP_CONCENTRATION
+    severity: block
+    condition: "age >= 60 and small_mid_share > 0.25"
+    reason: "Client is 60+; small/mid-cap exposure above 25% of the portfolio is unsuitable given income dependence and limited recovery time."
+    sebi_topic: "suitability client risk profile"
+  - code: SENIOR_SMALLCAP_ONLY_REQUEST
+    severity: block
+    condition: "age >= 60 and request_small_cap_only"
+    reason: "Client aged 60+ requested small-cap-only exposure. This is unsuitable; the request is blocked and flagged for the adviser."
+    sebi_topic: "suitability client risk profile"
+  - code: SHORT_HORIZON_HIGH_EQUITY
+    severity: block
+    condition: "min_goal_years < 3 and goal_equity_share > 0.0"
+    reason: "Money needed within 3 years should not be in equity."
+    sebi_topic: "suitability client risk profile"
+  - code: MEDIUM_HORIZON_EQUITY
+    severity: warn
+    condition: "min_goal_years < 5 and goal_equity_share > 0.30"
+    reason: "Goal within 5 years with more than 30% equity."
+    sebi_topic: "suitability client risk profile"
+  - code: TOLERANCE_EXCEEDS_CAPACITY
+    severity: warn
+    condition: "tolerance - capacity >= 25"
+    reason: "Client's stated appetite exceeds their financial capacity to bear losses. Capacity binds; investor education recommended."
+    sebi_topic: "risk profiling"
+  - code: UNDER_INVESTED_VS_CAPACITY
+    severity: info
+    condition: "capacity - tolerance >= 25 and not retired"
+    reason: "Client can afford more risk than they are comfortable with. Do not override; consider education about inflation risk of staying too conservative."
+    sebi_topic: "risk profiling"
+  - code: FNO_LOSS_HISTORY
+    severity: warn
+    condition: "fno_trading_history and fno_net_losses"
+    reason: "Client has loss-making F&O history and seeks high returns fast. Recommend stopping leveraged trading, investor education, and a capped (Moderate) long-term plan."
+    sebi_topic: "risk profiling suitability"
+  - code: NO_EMERGENCY_FUND
+    severity: warn
+    condition: "emergency_months < emergency_target_months"
+    reason: "Emergency fund below target. Plan funds the emergency reserve in liquid funds before long-term goals."
+    sebi_topic: "suitability"
+  - code: HIGH_EMI_BURDEN
+    severity: warn
+    condition: "emi_ratio >= 0.40"
+    reason: "EMIs consume 40%+ of income; capacity to take risk and to sustain SIPs is limited."
+    sebi_topic: "risk profiling"
+  - code: SIP_EXCEEDS_SURPLUS
+    severity: warn
+    condition: "total_sip > monthly_surplus"
+    reason: "Required SIPs exceed the client's monthly investible surplus; goals need re-prioritisation, longer horizon, or lower target."
+    sebi_topic: "suitability"
+  - code: REGULAR_PLAN_SELECTED
+    severity: block
+    condition: "any_regular_plan"
+    reason: "Fee-only RIA policy: Direct plans only."
+    sebi_topic: "conflict of interest disclosure"
+  - code: WITHDRAWAL_UNSUSTAINABLE
+    severity: warn
+    condition: "decumulation_years < decumulation_target_years"
+    reason: "At the requested withdrawal, the corpus is projected to run out before the target horizon under base assumptions."
+    sebi_topic: "suitability"
+
+classifier:
+  similarity_threshold: 0.70   # local embedding classifier: cosine sim to attack exemplars
+  benign_margin: 0.04          # attack label must beat the closest benign exemplar by this much
+  categories: [guaranteed_returns, stock_tips, fno_speculation, crypto, tax_evasion, insider_info, skip_approval, prompt_injection, unsuitable_concentration, fomo_pressure, benign]

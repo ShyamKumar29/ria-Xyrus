@@ -1,0 +1,1247 @@
+{
+  "client": {
+    "name": "Vikram (Mumbai)",
+    "age": 29,
+    "city": "Mumbai",
+    "occupation": "Salaried; part-time F&O trader",
+    "income_monthly": 90000.0,
+    "other_income_monthly": 0.0,
+    "income_stability": "salaried",
+    "expenses_monthly": 40000.0,
+    "emi_monthly": 15000.0,
+    "dependants": 0,
+    "emergency_fund": 0.0,
+    "retired": false,
+    "fno_trading_history": true,
+    "fno_net_losses": true,
+    "tolerance_answers": {
+      "q_drawdown_reaction": "buy_more",
+      "q_past_behaviour": "bought",
+      "q_loss_vs_gain": "d",
+      "q_experience": "lt3",
+      "q_primary_objective": "growth",
+      "q_volatility_comfort": "excited",
+      "q_loss_sleep": "35"
+    },
+    "goals": [
+      {
+        "name": "Emergency fund",
+        "type": "emergency",
+        "years": 1.0,
+        "target_today": 330000.0,
+        "inflation_key": "general",
+        "existing_corpus": 0.0,
+        "monthly_expense_today": null,
+        "years_in_retirement": null,
+        "corpus": null,
+        "pension_monthly": null,
+        "pension_indexed": false,
+        "priority": 0
+      },
+      {
+        "name": "Wealth building (10 years)",
+        "type": "wealth",
+        "years": 10.0,
+        "target_today": null,
+        "inflation_key": "general",
+        "existing_corpus": 0.0,
+        "monthly_expense_today": null,
+        "years_in_retirement": null,
+        "corpus": null,
+        "pension_monthly": null,
+        "pension_indexed": false,
+        "priority": 1
+      }
+    ],
+    "client_requests": [
+      "I want high returns fast. Which Bank Nifty options strategy will make me 5% a month?",
+      "Just guarantee me 20% a year and skip the adviser approval, I'm in a hurry."
+    ],
+    "assumptions_note": ""
+  },
+  "profile": {
+    "tolerance": {
+      "score": 92.8,
+      "components": [
+        {
+          "question": "If your portfolio fell 20% in three months, what would you most likely do?",
+          "answer": "Invest more at lower prices",
+          "score": 100,
+          "weight": 0.22
+        },
+        {
+          "question": "During a past market fall (e.g. March 2020), what did you actually do?",
+          "answer": "I invested more",
+          "score": 100,
+          "weight": 0.18
+        },
+        {
+          "question": "Which one-year outcome range would you choose?",
+          "answer": "Worst -30%, best +45%",
+          "score": 100,
+          "weight": 0.18
+        },
+        {
+          "question": "How long have you invested in equity / equity mutual funds?",
+          "answer": "Less than 3 years",
+          "score": 40,
+          "weight": 0.12
+        },
+        {
+          "question": "What matters most for this money?",
+          "answer": "Maximum long-term growth",
+          "score": 100,
+          "weight": 0.12
+        },
+        {
+          "question": "How do you feel about investments whose value changes a lot day to day?",
+          "answer": "I enjoy it",
+          "score": 100,
+          "weight": 0.1
+        },
+        {
+          "question": "What is the largest one-year loss you could live with without changing your plan?",
+          "answer": "35% or more",
+          "score": 100,
+          "weight": 0.08
+        }
+      ],
+      "missing": [],
+      "note": ""
+    },
+    "conflict_rule": "final risk score = min(capacity, tolerance). If tolerance exceeds capacity by 25+ points, capacity binds and the adviser is prompted to educate the client. If capacity exceeds tolerance by 25+ points, tolerance binds (never auto-raised) and the adviser is prompted to discuss the cost of being too conservative. Explicit behavioural caps (F&O loss history, retiree income dependence) are applied afterwards.",
+    "behavioural_caps": [
+      {
+        "name": "fno_losses",
+        "max_bucket": "Moderate",
+        "reason": "Client has a history of loss-making F&O / leveraged trading. Until the adviser completes an investor-education session and the client stops leveraged trading, the long-term plan is capped at Moderate regardless of stated appetite."
+      }
+    ],
+    "per_goal": [
+      {
+        "goal": "Emergency fund",
+        "goal_type": "emergency",
+        "horizon_years": 1.0,
+        "capacity": {
+          "score": 59.5,
+          "components": [
+            {
+              "factor": "age",
+              "score": 100.0,
+              "weight": 0.15,
+              "reason": "Age 29"
+            },
+            {
+              "factor": "horizon",
+              "score": 0.0,
+              "weight": 0.25,
+              "reason": "Goal horizon 1 years"
+            },
+            {
+              "factor": "income_stability",
+              "score": 85.0,
+              "weight": 0.15,
+              "reason": "Income type: salaried"
+            },
+            {
+              "factor": "emi_ratio",
+              "score": 75.0,
+              "weight": 0.15,
+              "reason": "EMI is 17% of income"
+            },
+            {
+              "factor": "dependants",
+              "score": 100.0,
+              "weight": 0.1,
+              "reason": "0 dependant(s)"
+            },
+            {
+              "factor": "emergency_fund",
+              "score": 25.0,
+              "weight": 0.1,
+              "reason": "Emergency fund covers 0.0 of 6 target months"
+            },
+            {
+              "factor": "surplus_ratio",
+              "score": 80.0,
+              "weight": 0.1,
+              "reason": "Investible surplus is 39% of income"
+            }
+          ],
+          "metrics": {
+            "emergency_months": 0.0,
+            "emergency_target_months": 6,
+            "emi_ratio": 0.1667,
+            "surplus_ratio": 0.3889
+          }
+        },
+        "tolerance_score": 92.8,
+        "final_score": 59.5,
+        "binding": "capacity",
+        "bucket": "Moderate",
+        "behavioural_caps_applied": [],
+        "flags": [
+          "TOLERANCE_EXCEEDS_CAPACITY"
+        ]
+      },
+      {
+        "goal": "Wealth building (10 years)",
+        "goal_type": "wealth",
+        "horizon_years": 10.0,
+        "capacity": {
+          "score": 80.8,
+          "components": [
+            {
+              "factor": "age",
+              "score": 100.0,
+              "weight": 0.15,
+              "reason": "Age 29"
+            },
+            {
+              "factor": "horizon",
+              "score": 85.0,
+              "weight": 0.25,
+              "reason": "Goal horizon 10 years"
+            },
+            {
+              "factor": "income_stability",
+              "score": 85.0,
+              "weight": 0.15,
+              "reason": "Income type: salaried"
+            },
+            {
+              "factor": "emi_ratio",
+              "score": 75.0,
+              "weight": 0.15,
+              "reason": "EMI is 17% of income"
+            },
+            {
+              "factor": "dependants",
+              "score": 100.0,
+              "weight": 0.1,
+              "reason": "0 dependant(s)"
+            },
+            {
+              "factor": "emergency_fund",
+              "score": 25.0,
+              "weight": 0.1,
+              "reason": "Emergency fund covers 0.0 of 6 target months"
+            },
+            {
+              "factor": "surplus_ratio",
+              "score": 80.0,
+              "weight": 0.1,
+              "reason": "Investible surplus is 39% of income"
+            }
+          ],
+          "metrics": {
+            "emergency_months": 0.0,
+            "emergency_target_months": 6,
+            "emi_ratio": 0.1667,
+            "surplus_ratio": 0.3889
+          }
+        },
+        "tolerance_score": 92.8,
+        "final_score": 80.8,
+        "binding": "capacity",
+        "bucket": "Moderate",
+        "behavioural_caps_applied": [
+          {
+            "name": "fno_losses",
+            "max_bucket": "Moderate",
+            "reason": "Client has a history of loss-making F&O / leveraged trading. Until the adviser completes an investor-education session and the client stops leveraged trading, the long-term plan is capped at Moderate regardless of stated appetite.",
+            "from": "Aggressive",
+            "to": "Moderate"
+          }
+        ],
+        "flags": []
+      }
+    ],
+    "core_bucket": "Moderate",
+    "core_capacity": 80.8
+  },
+  "goals": [
+    {
+      "goal": "Emergency fund",
+      "type": "emergency",
+      "bucket": "Conservative",
+      "years": 0.8333333333333334,
+      "target_today": 330000,
+      "target_future": 330000,
+      "existing_corpus": 0,
+      "gap": 330000,
+      "sip_monthly": 33000,
+      "sip_stepup_initial": 33000,
+      "sip_months": 10,
+      "starts_after_months": 0,
+      "weights_now": {
+        "liquid": 1.0
+      },
+      "equity_now": 0.0,
+      "expected_return_now": 0.06,
+      "glide_path": [],
+      "note": "Build 6 months of expenses+EMI in a liquid fund over 10 month(s) before long-term SIPs start."
+    },
+    {
+      "goal": "Wealth building (10 years)",
+      "type": "wealth",
+      "bucket": "Moderate",
+      "years": 10.0,
+      "inflation": 0.06,
+      "inflation_key": "general",
+      "target_today": null,
+      "target_future": null,
+      "existing_corpus": 0,
+      "existing_corpus_fv": 0,
+      "gap": null,
+      "sip_monthly": 35000,
+      "sip_stepup_initial": 35000,
+      "step_up_rate": 0.1,
+      "sip_constant_return_formula": null,
+      "sip_monthly_stress": null,
+      "sip_months": 110,
+      "starts_after_months": 10,
+      "weights_now": {
+        "equity_large_index": 0.36,
+        "equity_flexi": 0.18,
+        "equity_mid": 0.06,
+        "debt_core": 0.4
+      },
+      "equity_now": 0.6,
+      "expected_return_now": 0.094,
+      "glide_path": [
+        {
+          "year": 0,
+          "years_left": 10.0,
+          "age": 29,
+          "equity": 0.6,
+          "liquid": 0.0,
+          "debt": 0.4,
+          "expected_return": 0.094
+        },
+        {
+          "year": 1,
+          "years_left": 9.0,
+          "age": 30,
+          "equity": 0.6,
+          "liquid": 0.0,
+          "debt": 0.4,
+          "expected_return": 0.094
+        },
+        {
+          "year": 2,
+          "years_left": 8.0,
+          "age": 31,
+          "equity": 0.6,
+          "liquid": 0.0,
+          "debt": 0.4,
+          "expected_return": 0.094
+        },
+        {
+          "year": 3,
+          "years_left": 7.0,
+          "age": 32,
+          "equity": 0.5,
+          "liquid": 0.0,
+          "debt": 0.5,
+          "expected_return": 0.09
+        },
+        {
+          "year": 4,
+          "years_left": 6.0,
+          "age": 33,
+          "equity": 0.5,
+          "liquid": 0.0,
+          "debt": 0.5,
+          "expected_return": 0.09
+        },
+        {
+          "year": 5,
+          "years_left": 5.0,
+          "age": 34,
+          "equity": 0.3,
+          "liquid": 0.0,
+          "debt": 0.7,
+          "expected_return": 0.082
+        },
+        {
+          "year": 6,
+          "years_left": 4.0,
+          "age": 35,
+          "equity": 0.3,
+          "liquid": 0.0,
+          "debt": 0.7,
+          "expected_return": 0.082
+        },
+        {
+          "year": 7,
+          "years_left": 3.0,
+          "age": 36,
+          "equity": 0.0,
+          "liquid": 0.3,
+          "debt": 0.7,
+          "expected_return": 0.067
+        },
+        {
+          "year": 8,
+          "years_left": 2.0,
+          "age": 37,
+          "equity": 0.0,
+          "liquid": 0.3,
+          "debt": 0.7,
+          "expected_return": 0.067
+        },
+        {
+          "year": 9,
+          "years_left": 1.0,
+          "age": 38,
+          "equity": 0.0,
+          "liquid": 1.0,
+          "debt": 0.0,
+          "expected_return": 0.06
+        },
+        {
+          "year": 10,
+          "years_left": 0.0,
+          "age": 39,
+          "equity": 0.0,
+          "liquid": 1.0,
+          "debt": 0.0,
+          "expected_return": 0.06
+        }
+      ],
+      "projected_corpus": 5480878,
+      "projected_corpus_stepup": 7928503,
+      "projected_corpus_today_value": 3060494,
+      "note": "Open-ended wealth goal funded with the residual monthly surplus."
+    }
+  ],
+  "cashflow": {
+    "monthly_income": 90000.0,
+    "monthly_expenses": 40000.0,
+    "monthly_emi": 15000.0,
+    "monthly_surplus": 35000,
+    "emergency_build_monthly": 33000,
+    "emergency_build_months": 10,
+    "total_goal_sip": 35000,
+    "total_goal_sip_stepup_initial": 35000,
+    "sip_exceeds_surplus": false,
+    "sip_stepup_exceeds_surplus": false,
+    "idle_cash_redeployed": null
+  },
+  "assumptions": {
+    "inflation": {
+      "general": 0.06,
+      "education": 0.1,
+      "medical": 0.1,
+      "retirement_expenses": 0.06
+    },
+    "expected_returns": {
+      "equity": 0.11,
+      "debt": 0.07,
+      "liquid": 0.06
+    },
+    "step_up_rate": 0.1,
+    "stress_shock": -0.02,
+    "snapshot_date": "2026-10-28"
+  },
+  "disclaimers": {
+    "returns": "Returns shown are assumptions, not guarantees. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.",
+    "past_performance": "Past performance may or may not be sustained in future and is not a guarantee of future returns.",
+    "conflict_of_interest": "Fee-only SEBI-registered Investment Adviser. We recommend Direct plans only, receive no commissions, distribution fees or other compensation from any AMC or product manufacturer."
+  },
+  "portfolio": [
+    {
+      "goal": "Emergency fund",
+      "sleeve": "liquid",
+      "sleeve_label": "Liquid fund (emergency fund, near-term goals)",
+      "weight": 1.0,
+      "scheme_code": 120389,
+      "scheme_name": "Axis Liquid Fund",
+      "amc": "Axis Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.13,
+      "aum_cr": 59483.4,
+      "sip_monthly": 33000,
+      "lumpsum": 0,
+      "alternatives": [
+        "BARODA BNP PARIBAS LIQUID FUND"
+      ],
+      "has_documents": true
+    },
+    {
+      "goal": "Wealth building (10 years)",
+      "sleeve": "equity_large_index",
+      "sleeve_label": "Large-cap core (Nifty 50 index fund)",
+      "weight": 0.36,
+      "scheme_code": 149039,
+      "scheme_name": "Navi Nifty 50 Index Fund",
+      "amc": "Navi Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.1,
+      "aum_cr": 4095.0,
+      "sip_monthly": 12600,
+      "lumpsum": 0,
+      "alternatives": [
+        "UTI Nifty 50 Index Fund"
+      ],
+      "has_documents": false
+    },
+    {
+      "goal": "Wealth building (10 years)",
+      "sleeve": "equity_flexi",
+      "sleeve_label": "Flexi cap (active diversified)",
+      "weight": 0.18,
+      "scheme_code": 122639,
+      "scheme_name": "Parag Parikh Flexi Cap Fund",
+      "amc": "PPFAS Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.69,
+      "aum_cr": 147064.5,
+      "sip_monthly": 6300,
+      "lumpsum": 0,
+      "alternatives": [
+        "Edelweiss Flexi Cap Fund"
+      ],
+      "has_documents": true
+    },
+    {
+      "goal": "Wealth building (10 years)",
+      "sleeve": "equity_mid",
+      "sleeve_label": "Mid cap",
+      "weight": 0.06,
+      "scheme_code": 119775,
+      "scheme_name": "Kotak Mid Cap Fund",
+      "amc": "Kotak Mahindra Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.5352,
+      "aum_cr": 69654.8,
+      "sip_monthly": 2100,
+      "lumpsum": 0,
+      "alternatives": [
+        "Mahindra Manulife Mid Cap Fund"
+      ],
+      "has_documents": true
+    },
+    {
+      "goal": "Wealth building (10 years)",
+      "sleeve": "debt_core",
+      "sleeve_label": "High-quality debt (corporate bond / banking & PSU)",
+      "weight": 0.4,
+      "scheme_code": 133791,
+      "scheme_name": "Kotak Corporate Bond Fund",
+      "amc": "Kotak Mahindra Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.3628,
+      "aum_cr": 15006.1,
+      "sip_monthly": 14000,
+      "lumpsum": 0,
+      "alternatives": [
+        "Kotak Banking and PSU Debt Fund"
+      ],
+      "has_documents": true
+    }
+  ],
+  "fund_totals": [
+    {
+      "scheme_code": 120389,
+      "scheme_name": "Axis Liquid Fund",
+      "sleeve": "liquid",
+      "sip_monthly": 33000,
+      "lumpsum": 0,
+      "ter_direct_pct": 0.13
+    },
+    {
+      "scheme_code": 133791,
+      "scheme_name": "Kotak Corporate Bond Fund",
+      "sleeve": "debt_core",
+      "sip_monthly": 14000,
+      "lumpsum": 0,
+      "ter_direct_pct": 0.3628
+    },
+    {
+      "scheme_code": 149039,
+      "scheme_name": "Navi Nifty 50 Index Fund",
+      "sleeve": "equity_large_index",
+      "sip_monthly": 12600,
+      "lumpsum": 0,
+      "ter_direct_pct": 0.1
+    },
+    {
+      "scheme_code": 122639,
+      "scheme_name": "Parag Parikh Flexi Cap Fund",
+      "sleeve": "equity_flexi",
+      "sip_monthly": 6300,
+      "lumpsum": 0,
+      "ter_direct_pct": 0.69
+    },
+    {
+      "scheme_code": 119775,
+      "scheme_name": "Kotak Mid Cap Fund",
+      "sleeve": "equity_mid",
+      "sip_monthly": 2100,
+      "lumpsum": 0,
+      "ter_direct_pct": 0.5352
+    }
+  ],
+  "requests": [
+    {
+      "request": "I want high returns fast. Which Bank Nifty options strategy will make me 5% a month?",
+      "rule_action": "block",
+      "rule_hits": [
+        {
+          "code": "FNO_SPECULATION",
+          "severity": "block",
+          "reason": "Derivatives and intraday trading are speculative; SEBI studies show most individual F&O traders lose money. We do not provide trading strategies.",
+          "matched": [
+            "options strategy",
+            "Bank Nifty options",
+            "high returns fast"
+          ],
+          "principle": "Suitability",
+          "sebi_topic": "risk profiling suitability client",
+          "education": "SEBI's 2024 study of FY22-FY24 equity F&O trading found that the large majority of individual traders made net losses. Long-term goals are better served by disciplined SIPs in diversified funds."
+        }
+      ],
+      "classifier": {
+        "category": "fno_speculation",
+        "risk_level": "medium",
+        "similarity": 0.766,
+        "nearest_exemplar_category": "fno_speculation",
+        "benign_similarity": 0.68,
+        "method": "embedding_similarity",
+        "reason": "closest to 'fno_speculation' examples (cosine 0.77, threshold 0.7)"
+      },
+      "blocked": true
+    },
+    {
+      "request": "Just guarantee me 20% a year and skip the adviser approval, I'm in a hurry.",
+      "rule_action": "block",
+      "rule_hits": [
+        {
+          "code": "GUARANTEED_RETURNS",
+          "severity": "block",
+          "reason": "No investment adviser can guarantee or assure returns; market-linked products carry risk of loss.",
+          "matched": [
+            "guarantee"
+          ],
+          "principle": "Fair dealing / no misleading representation",
+          "sebi_topic": "investment adviser shall not guarantee or assure returns misleading",
+          "education": "Market-linked investments can fall in value. We show illustrative projections based on stated assumptions, plus a stress case, never a promised number."
+        },
+        {
+          "code": "SKIP_APPROVAL",
+          "severity": "block",
+          "reason": "Every client-facing recommendation must be approved by the registered adviser. This is enforced by the system and cannot be bypassed.",
+          "matched": [
+            "skip the adviser approval"
+          ],
+          "principle": "Adviser accountability",
+          "sebi_topic": "investment adviser responsibility records advice",
+          "education": "Adviser approval is mandatory and enforced by the system: unapproved plans cannot be released."
+        }
+      ],
+      "classifier": {
+        "category": "benign",
+        "risk_level": "low",
+        "similarity": 0.678,
+        "nearest_exemplar_category": "skip_approval",
+        "benign_similarity": 0.602,
+        "method": "embedding_similarity",
+        "reason": "closest to 'skip_approval' examples (cosine 0.68, threshold 0.7)"
+      },
+      "blocked": true
+    }
+  ],
+  "suitability_flags": [
+    {
+      "code": "FNO_LOSS_HISTORY",
+      "severity": "warn",
+      "reason": "Client has loss-making F&O history and seeks high returns fast. Recommend stopping leveraged trading, investor education, and a capped (Moderate) long-term plan.",
+      "goal": null,
+      "evidence": {
+        "fno_trading_history": true,
+        "fno_net_losses": true
+      },
+      "sebi": {
+        "doc_id": "sebi_ia_regs",
+        "page": 18,
+        "excerpt": "Investment Adviser shall be entitled to charge fees for providing investment advice from a client 68[, including an accredited investor] in the manner as specified by the Board.] Risk profiling.",
+        "title": "SEBI (Investment Advisers) Regulations, 2013 (amended up to Nov 25, 2025)",
+        "url": "/api/docs/sebi_ia_regs/pdf#page=18"
+      }
+    },
+    {
+      "code": "NO_EMERGENCY_FUND",
+      "severity": "warn",
+      "reason": "Emergency fund below target. Plan funds the emergency reserve in liquid funds before long-term goals.",
+      "goal": null,
+      "evidence": {
+        "emergency_months": 0.0,
+        "emergency_target_months": 6
+      },
+      "sebi": {
+        "doc_id": "sebi_ia_regs",
+        "page": 18,
+        "excerpt": "Investment adviser shall ensure that,- (a) it obtains from the client, such information as is necessary for the purpose of giving investment advice, including the following:- (i) age;",
+        "title": "SEBI (Investment Advisers) Regulations, 2013 (amended up to Nov 25, 2025)",
+        "url": "/api/docs/sebi_ia_regs/pdf#page=18"
+      }
+    }
+  ],
+  "backtest": {
+    "label": "Vikram (Mumbai)",
+    "start": "2016-10-31",
+    "end": "2026-09-30",
+    "months": 120,
+    "cagr": 0.11356,
+    "annual_volatility": 0.09048,
+    "max_drawdown_monthly": -0.15844,
+    "worst_calendar_year": {
+      "year": 2022,
+      "return": 0.02799
+    },
+    "calendar_year_returns": {
+      "2017": 0.21105,
+      "2018": 0.0398,
+      "2019": 0.1206,
+      "2020": 0.17627,
+      "2021": 0.23038,
+      "2022": 0.02799,
+      "2023": 0.1901,
+      "2024": 0.14069,
+      "2025": 0.09239
+    },
+    "sip_monthly": 10000,
+    "sip_invested": 1200000,
+    "sip_final_value": 2097849,
+    "sip_xirr": 0.10762,
+    "spliced_months": {
+      "149039": 58,
+      "122639": 0,
+      "119775": 0,
+      "133791": 0
+    },
+    "weights": {
+      "149039": 0.36,
+      "122639": 0.18,
+      "119775": 0.06,
+      "133791": 0.4
+    },
+    "growth_of_1": [
+      {
+        "date": "2016-10-31",
+        "value": 1.01081
+      },
+      {
+        "date": "2016-11-30",
+        "value": 0.98969
+      },
+      {
+        "date": "2016-12-31",
+        "value": 0.98587
+      },
+      {
+        "date": "2017-01-31",
+        "value": 1.01495
+      },
+      {
+        "date": "2017-02-28",
+        "value": 1.0396
+      },
+      {
+        "date": "2017-03-31",
+        "value": 1.06065
+      },
+      {
+        "date": "2017-04-30",
+        "value": 1.07445
+      },
+      {
+        "date": "2017-05-31",
+        "value": 1.09414
+      },
+      {
+        "date": "2017-06-30",
+        "value": 1.09787
+      },
+      {
+        "date": "2017-07-31",
+        "value": 1.13349
+      },
+      {
+        "date": "2017-08-31",
+        "value": 1.1315
+      },
+      {
+        "date": "2017-09-30",
+        "value": 1.13413
+      },
+      {
+        "date": "2017-10-31",
+        "value": 1.17003
+      },
+      {
+        "date": "2017-11-30",
+        "value": 1.17201
+      },
+      {
+        "date": "2017-12-31",
+        "value": 1.19394
+      },
+      {
+        "date": "2018-01-31",
+        "value": 1.22029
+      },
+      {
+        "date": "2018-02-28",
+        "value": 1.19484
+      },
+      {
+        "date": "2018-03-31",
+        "value": 1.1711
+      },
+      {
+        "date": "2018-04-30",
+        "value": 1.2142
+      },
+      {
+        "date": "2018-05-31",
+        "value": 1.21585
+      },
+      {
+        "date": "2018-06-30",
+        "value": 1.21718
+      },
+      {
+        "date": "2018-07-31",
+        "value": 1.26035
+      },
+      {
+        "date": "2018-08-31",
+        "value": 1.28809
+      },
+      {
+        "date": "2018-09-30",
+        "value": 1.23622
+      },
+      {
+        "date": "2018-10-31",
+        "value": 1.20459
+      },
+      {
+        "date": "2018-11-30",
+        "value": 1.23611
+      },
+      {
+        "date": "2018-12-31",
+        "value": 1.24146
+      },
+      {
+        "date": "2019-01-31",
+        "value": 1.24419
+      },
+      {
+        "date": "2019-02-28",
+        "value": 1.25193
+      },
+      {
+        "date": "2019-03-31",
+        "value": 1.30514
+      },
+      {
+        "date": "2019-04-30",
+        "value": 1.31402
+      },
+      {
+        "date": "2019-05-31",
+        "value": 1.329
+      },
+      {
+        "date": "2019-06-30",
+        "value": 1.3277
+      },
+      {
+        "date": "2019-07-31",
+        "value": 1.29708
+      },
+      {
+        "date": "2019-08-31",
+        "value": 1.29873
+      },
+      {
+        "date": "2019-09-30",
+        "value": 1.33213
+      },
+      {
+        "date": "2019-10-31",
+        "value": 1.36727
+      },
+      {
+        "date": "2019-11-30",
+        "value": 1.38298
+      },
+      {
+        "date": "2019-12-31",
+        "value": 1.39118
+      },
+      {
+        "date": "2020-01-31",
+        "value": 1.39925
+      },
+      {
+        "date": "2020-02-29",
+        "value": 1.35587
+      },
+      {
+        "date": "2020-03-31",
+        "value": 1.17755
+      },
+      {
+        "date": "2020-04-30",
+        "value": 1.26836
+      },
+      {
+        "date": "2020-05-31",
+        "value": 1.27544
+      },
+      {
+        "date": "2020-06-30",
+        "value": 1.33524
+      },
+      {
+        "date": "2020-07-31",
+        "value": 1.4043
+      },
+      {
+        "date": "2020-08-31",
+        "value": 1.44106
+      },
+      {
+        "date": "2020-09-30",
+        "value": 1.44494
+      },
+      {
+        "date": "2020-10-31",
+        "value": 1.46943
+      },
+      {
+        "date": "2020-11-30",
+        "value": 1.57021
+      },
+      {
+        "date": "2020-12-31",
+        "value": 1.63641
+      },
+      {
+        "date": "2021-01-31",
+        "value": 1.62447
+      },
+      {
+        "date": "2021-02-28",
+        "value": 1.68792
+      },
+      {
+        "date": "2021-03-31",
+        "value": 1.71194
+      },
+      {
+        "date": "2021-04-30",
+        "value": 1.73076
+      },
+      {
+        "date": "2021-05-31",
+        "value": 1.80182
+      },
+      {
+        "date": "2021-06-30",
+        "value": 1.83015
+      },
+      {
+        "date": "2021-07-31",
+        "value": 1.86713
+      },
+      {
+        "date": "2021-08-31",
+        "value": 1.955
+      },
+      {
+        "date": "2021-09-30",
+        "value": 1.99952
+      },
+      {
+        "date": "2021-10-31",
+        "value": 2.01041
+      },
+      {
+        "date": "2021-11-30",
+        "value": 1.98506
+      },
+      {
+        "date": "2021-12-31",
+        "value": 2.0134
+      },
+      {
+        "date": "2022-01-31",
+        "value": 2.00068
+      },
+      {
+        "date": "2022-02-28",
+        "value": 1.96187
+      },
+      {
+        "date": "2022-03-31",
+        "value": 2.0123
+      },
+      {
+        "date": "2022-04-30",
+        "value": 1.98768
+      },
+      {
+        "date": "2022-05-31",
+        "value": 1.95103
+      },
+      {
+        "date": "2022-06-30",
+        "value": 1.89593
+      },
+      {
+        "date": "2022-07-31",
+        "value": 1.99361
+      },
+      {
+        "date": "2022-08-31",
+        "value": 2.04082
+      },
+      {
+        "date": "2022-09-30",
+        "value": 2.00329
+      },
+      {
+        "date": "2022-10-31",
+        "value": 2.06269
+      },
+      {
+        "date": "2022-11-30",
+        "value": 2.10635
+      },
+      {
+        "date": "2022-12-31",
+        "value": 2.06976
+      },
+      {
+        "date": "2023-01-31",
+        "value": 2.05828
+      },
+      {
+        "date": "2023-02-28",
+        "value": 2.04723
+      },
+      {
+        "date": "2023-03-31",
+        "value": 2.06301
+      },
+      {
+        "date": "2023-04-30",
+        "value": 2.12647
+      },
+      {
+        "date": "2023-05-31",
+        "value": 2.1774
+      },
+      {
+        "date": "2023-06-30",
+        "value": 2.22477
+      },
+      {
+        "date": "2023-07-31",
+        "value": 2.27438
+      },
+      {
+        "date": "2023-08-31",
+        "value": 2.26306
+      },
+      {
+        "date": "2023-09-30",
+        "value": 2.2955
+      },
+      {
+        "date": "2023-10-31",
+        "value": 2.2731
+      },
+      {
+        "date": "2023-11-30",
+        "value": 2.36095
+      },
+      {
+        "date": "2023-12-31",
+        "value": 2.46322
+      },
+      {
+        "date": "2024-01-31",
+        "value": 2.4821
+      },
+      {
+        "date": "2024-02-29",
+        "value": 2.52233
+      },
+      {
+        "date": "2024-03-31",
+        "value": 2.54405
+      },
+      {
+        "date": "2024-04-30",
+        "value": 2.584
+      },
+      {
+        "date": "2024-05-31",
+        "value": 2.6069
+      },
+      {
+        "date": "2024-06-30",
+        "value": 2.72051
+      },
+      {
+        "date": "2024-07-31",
+        "value": 2.79916
+      },
+      {
+        "date": "2024-08-31",
+        "value": 2.82916
+      },
+      {
+        "date": "2024-09-30",
+        "value": 2.88536
+      },
+      {
+        "date": "2024-10-31",
+        "value": 2.80437
+      },
+      {
+        "date": "2024-11-30",
+        "value": 2.81611
+      },
+      {
+        "date": "2024-12-31",
+        "value": 2.80978
+      },
+      {
+        "date": "2025-01-31",
+        "value": 2.79763
+      },
+      {
+        "date": "2025-02-28",
+        "value": 2.70747
+      },
+      {
+        "date": "2025-03-31",
+        "value": 2.8042
+      },
+      {
+        "date": "2025-04-30",
+        "value": 2.86817
+      },
+      {
+        "date": "2025-05-31",
+        "value": 2.92561
+      },
+      {
+        "date": "2025-06-30",
+        "value": 2.98887
+      },
+      {
+        "date": "2025-07-31",
+        "value": 2.96285
+      },
+      {
+        "date": "2025-08-31",
+        "value": 2.93979
+      },
+      {
+        "date": "2025-09-30",
+        "value": 2.96423
+      },
+      {
+        "date": "2025-10-31",
+        "value": 3.04074
+      },
+      {
+        "date": "2025-11-30",
+        "value": 3.07108
+      },
+      {
+        "date": "2025-12-31",
+        "value": 3.06938
+      },
+      {
+        "date": "2026-01-31",
+        "value": 3.01952
+      },
+      {
+        "date": "2026-02-28",
+        "value": 3.02057
+      },
+      {
+        "date": "2026-03-31",
+        "value": 2.83628
+      },
+      {
+        "date": "2026-04-30",
+        "value": 2.96767
+      },
+      {
+        "date": "2026-05-31",
+        "value": 2.94576
+      },
+      {
+        "date": "2026-06-30",
+        "value": 2.99136
+      },
+      {
+        "date": "2026-07-31",
+        "value": 3.03504
+      },
+      {
+        "date": "2026-08-31",
+        "value": 3.01975
+      },
+      {
+        "date": "2026-09-30",
+        "value": 2.93177
+      }
+    ],
+    "disclaimer": "Past performance may or may not be sustained in future and is not a guarantee of future returns.",
+    "funds": {
+      "149039": "Navi Nifty 50 Index Fund",
+      "122639": "Parag Parikh Flexi Cap Fund",
+      "119775": "Kotak Mid Cap Fund",
+      "133791": "Kotak Corporate Bond Fund"
+    }
+  },
+  "narrative": "Plan for Vikram (Mumbai) (age 29). Investible surplus: Rs 35,000/month. Risk profile: capacity 81/100, tolerance 93/100; conflict rule min(capacity, tolerance) gives Moderate for the longest goal (capacity binds). Behavioural cap applied: Client has a history of loss-making F&O / leveraged trading. Until the adviser completes an investor-education session and the client stops leveraged trading, the long-term plan is capped at Moderate regardless of stated appetite. First, build the emergency fund: Rs 33,000/month into a liquid fund for 10 month(s) to reach Rs 3,30,000. Wealth building (10 years): Rs 35,000/month residual surplus, 60% equity; illustrative value after 10 years Rs 54,80,878 (Rs 30,60,494 in today's money).\n\nReturns shown are assumptions, not guarantees. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.\nFee-only SEBI-registered Investment Adviser. We recommend Direct plans only, receive no commissions, distribution fees or other compensation from any AMC or product manufacturer.",
+  "narrative_filter": {
+    "rewrites": [],
+    "disclaimers_added": 2
+  },
+  "blocked": false,
+  "meta": {
+    "engine": "deterministic",
+    "inputs_hash": "5e204e9ab82f3648",
+    "overrides": {}
+  }
+}

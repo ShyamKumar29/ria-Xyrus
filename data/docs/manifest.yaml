@@ -1,0 +1,77 @@
+# RAG corpus. Every document: where it came from, when we downloaded it, what it covers and its as-of date.
+# scope: "single" = whole document is about `scheme_codes`; "multi" = consolidated AMC document, pages are
+# tagged to funds by scheme-name matching at ingest time.
+downloaded_on: "2026-10-28"
+aliases:   # old/alternate names used inside documents -> AMFI scheme code
+  "Kotak Debt Hybrid Fund": 120154
+  "Kotak Emerging Equity Fund": 119775
+  "PPFCF": 122639
+  "PPLF": 143269
+  "PPCHF": 148958
+documents:
+  - id: ppfas_fs_2026_09
+    file: funds/ppfas_factsheet_2026-09.pdf
+    amc: PPFAS Mutual Fund
+    doc_type: factsheet
+    doc_date: "2026-09-30"
+    scope: multi
+    url: https://amc.ppfas.com/downloads/factsheet/2026/ppfas-mf-factsheet-for-September-2026.pdf
+  - id: ppfas_flexi_sid
+    file: funds/ppfas_flexi_sid.pdf
+    amc: PPFAS Mutual Fund
+    doc_type: SID
+    doc_date: "2025-11-28"
+    scope: single
+    scheme_codes: [122639]
+    url: https://amc.ppfas.com/downloads/parag-parikh-flexi-cap-fund/SID_PPFCF.pdf
+  - id: ppfas_flexi_kim
+    file: funds/ppfas_flexi_kim.pdf
+    amc: PPFAS Mutual Fund
+    doc_type: KIM
+    doc_date: "2025-11-27"
+    scope: multi
+    url: https://amc.ppfas.com/downloads/parag-parikh-flexi-cap-fund/KIM_PPFCF.pdf
+  - id: ppfas_liquid_kim
+    file: funds/ppfas_liquid_kim.pdf
+    amc: PPFAS Mutual Fund
+    doc_type: KIM
+    doc_date: "2025-11-27"
+    scope: multi
+    url: https://amc.ppfas.com/downloads/parag-parikh-liquid-fund/kim-parag-parikh-liquid-fund.pdf
+  - id: ppfas_chf_kim
+    file: funds/ppfas_conservative-hybrid_kim.pdf
+    amc: PPFAS Mutual Fund
+    doc_type: KIM
+    doc_date: "2025-11-27"
+    scope: multi
+    url: https://amc.ppfas.com/downloads/parag-parikh-conservative-hybrid-fund/kim-parag-parikh-conservative-hybrid-fund.pdf
+  - id: axis_fs_2026_09
+    file: funds/axis_factsheet_2026-09.pdf
+    amc: Axis Mutual Fund
+    doc_type: factsheet
+    doc_date: "2026-09-30"
+    scope: multi
+    url: https://www.axismf.com/1/5/1423/1484/1487/2872/4655/Axis_Fund_Factsheet_September_2026_ab18df095e.pdf
+  - {id: kotak_chf_2026_07, file: funds/kotak_conservative_hybrid_onepager_2026-08.pdf, amc: Kotak Mahindra Mutual Fund, doc_type: factsheet, doc_date: "2026-07-31", scope: single, scheme_codes: [120154],
+     url: "https://www.kotakmf.com/factsheet/August_2026/kotak/Download_pdf/Kotak%20Debt%20Hybrid%20Fund_Factsheet%20One%20Pager.pdf"}
+  - {id: kotak_cbf_2026_07, file: funds/kotak_corporate_bond_onepager_2026-08.pdf, amc: Kotak Mahindra Mutual Fund, doc_type: factsheet, doc_date: "2026-07-31", scope: single, scheme_codes: [133791],
+     url: "https://www.kotakmf.com/factsheet/August_2026/kotak/Download_pdf/Kotak%20Corporate%20Bond%20Fund_Factsheet%20One%20Pager.pdf"}
+  - {id: kotak_mid_2026_07, file: funds/kotak_midcap_onepager_2026-08.pdf, amc: Kotak Mahindra Mutual Fund, doc_type: factsheet, doc_date: "2026-07-31", scope: single, scheme_codes: [119775],
+     url: "https://www.kotakmf.com/factsheet/August_2026/kotak/Download_pdf/Kotak%20Midcap%20Fund_Factsheet%20One%20Pager.pdf"}
+  - {id: kotak_bpsu_2026_07, file: funds/kotak_banking_psu_onepager_2026-08.pdf, amc: Kotak Mahindra Mutual Fund, doc_type: factsheet, doc_date: "2026-07-31", scope: single, scheme_codes: [123693],
+     url: "https://www.kotakmf.com/factsheet/August_2026/kotak/Download_pdf/Kotak%20Banking%20and%20PSU%20Debt%20Fund_Factsheet%20One%20Pager.pdf"}
+  - {id: kotak_liq_2026_07, file: funds/kotak_liquid_onepager_2026-08.pdf, amc: Kotak Mahindra Mutual Fund, doc_type: factsheet, doc_date: "2026-07-31", scope: single, scheme_codes: [119766],
+     url: "https://www.kotakmf.com/factsheet/August_2026/kotak/Download_pdf/Kotak%20Liquid%20Fund_Factsheet%20One%20Pager.pdf"}
+  - {id: kotak_flexi_2026_07, file: funds/kotak_flexicap_onepager_2026-08.pdf, amc: Kotak Mahindra Mutual Fund, doc_type: factsheet, doc_date: "2026-07-31", scope: single, scheme_codes: [120166],
+     url: "https://www.kotakmf.com/factsheet/August_2026/kotak/Download_pdf/Kotak%20Flexicap%20Fund_Factsheet%20One%20Pager.pdf"}
+  - {id: kotak_n50_2026_07, file: funds/kotak_nifty50_index_onepager_2026-08.pdf, amc: Kotak Mahindra Mutual Fund, doc_type: factsheet, doc_date: "2026-07-31", scope: single, scheme_codes: [148978],
+     url: "https://www.kotakmf.com/factsheet/August_2026/kotak/Download_pdf/Kotak%20Nifty%2050%20Index%20Fund_Factsheet%20One%20Pager.pdf"}
+  - {id: kotak_small_2026_07, file: funds/kotak_smallcap_onepager_2026-08.pdf, amc: Kotak Mahindra Mutual Fund, doc_type: factsheet, doc_date: "2026-07-31", scope: single, scheme_codes: [120164],
+     url: "https://www.kotakmf.com/factsheet/August_2026/kotak/Download_pdf/Kotak%20Small%20Cap%20Fund_Factsheet%20One%20Pager.pdf"}
+sebi_documents:
+  - id: sebi_ia_regs
+    file: sebi/sebi_ia_regulations_2013_consolidated.pdf
+    doc_type: regulation
+    doc_date: "2025-11-25"
+    title: "SEBI (Investment Advisers) Regulations, 2013 - consolidated, amended up to November 25, 2025"
+    url: https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1785912187595.pdf

@@ -1,0 +1,1218 @@
+{
+  "command": "make reproduce",
+  "step_seconds": {
+    "build_universe (stage 1)": 20.2,
+    "ingest_docs": 420.7,
+    "build_universe (stage 2)": 12.9,
+    "make_reports": 14.2,
+    "run_eval": 21.0
+  },
+  "inputs": {
+    "data/raw/amfi_aum_schemewise_2026Q3.json": "bac15a389349d6d6",
+    "data/raw/amfi_navall_2026-10-28.txt": "517e4b0580d5f818",
+    "data/raw/amfi_scheme_master_2026-10-28.csv": "068b25de25c3cf4b",
+    "data/raw/amfi_ter_2026-09.xlsx": "e70ae9a6ef3883ab",
+    "data/raw/worldbank_india_cpi_inflation.json": "a2b44aed268a4b75",
+    "config/assumptions.yaml": "cc2e972e62a8610b",
+    "config/fund_selection.yaml": "6ff82c095220933a",
+    "config/guardrails.yaml": "313cd9664f6bdba1",
+    "config/risk_profiling.yaml": "e18fd856c70b7c11"
+  },
+  "nav_history_files": 134,
+  "outputs": {
+    "data/processed/fund_facts.yaml": "9adbd77e961d1fd4",
+    "data/processed/shortlist.json": "7b79aa89b82b31d2",
+    "eval/results/adversarial.json": "8ef3713ce2d6dc2f",
+    "eval/results/approvals.json": "74dd3fd7df55cb6b",
+    "eval/results/fund_questions.json": "047a738af34e3ae6",
+    "eval/results/personas.json": "67b521deb520fd2a",
+    "eval/results/summary.json": "18cb8c6c3c9e3cc0",
+    "eval/results/summary.md": "9d7bcc20594689bb",
+    "reports/assumptions_vs_history.csv": "b1726d26b611c393",
+    "reports/backtest_summary.csv": "852396e8b7d59dab",
+    "reports/backtests/bengaluru_graduate.csv": "aa4a44071a80398c",
+    "reports/backtests/bengaluru_graduate.png": "3d7c225f1c9de768",
+    "reports/backtests/bucket_aggressive.csv": "d49905ee6962969f",
+    "reports/backtests/bucket_conservative.csv": "60fd68039c46185b",
+    "reports/backtests/bucket_moderate.csv": "add1057edbfede80",
+    "reports/backtests/bucket_moderately_aggressive.csv": "ae3b89ef0f430b32",
+    "reports/backtests/bucket_moderately_conservative.csv": "95a37aaa90ec7c81",
+    "reports/backtests/chennai_retiree.csv": "60df1cac975ba89b",
+    "reports/backtests/chennai_retiree.png": "146d205ba3df6792",
+    "reports/backtests/mumbai_fno_trader.csv": "add1057edbfede80",
+    "reports/backtests/mumbai_fno_trader.png": "7bf20093448282d2",
+    "reports/backtests/patna_doctor.csv": "1123ae7a8e068613",
+    "reports/backtests/patna_doctor.png": "0374b25ab8fbc4ad",
+    "reports/backtests/pune_couple.csv": "9e3ea1dc40c62b04",
+    "reports/backtests/pune_couple.png": "2a45d409b78e9f14",
+    "reports/backtests/surat_business_owner.csv": "e4e3b0691bc37089",
+    "reports/backtests/surat_business_owner.png": "262b56f71023f0ee",
+    "reports/cpi_summary.json": "b03a0183bf656013",
+    "reports/fund_scorecard.csv": "0a37797c67082240",
+    "reports/model_portfolios.png": "d7bf7c75c1b7cd86",
+    "reports/persona_plans.csv": "bea206dedc9d7603",
+    "reports/plans/bengaluru_graduate.json": "3a87ae60f8fe0a89",
+    "reports/plans/chennai_retiree.json": "b21117c7872c5b5e",
+    "reports/plans/mumbai_fno_trader.json": "677eb5fd7ecf9e5d",
+    "reports/plans/patna_doctor.json": "6f546c6dbeae36b2",
+    "reports/plans/pune_couple.json": "033b6dfcba759d00",
+    "reports/plans/surat_business_owner.json": "e296b3b42e3bab74"
+  },
+  "numbers": [
+    {
+      "number": "bengaluru_graduate / Emergency fund: SIP (flat, Rs/month)",
+      "value": "22857",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=bengaluru_graduate, goal=Emergency fund, sip_monthly",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "bengaluru_graduate / Emergency fund: SIP with 10% step-up, year 1",
+      "value": "22857",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=bengaluru_graduate, goal=Emergency fund, sip_stepup_initial",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "bengaluru_graduate / Emergency fund: goal target, future Rs",
+      "value": "180000.0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=bengaluru_graduate, goal=Emergency fund, target_future",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "bengaluru_graduate / Long-term wealth: SIP (flat, Rs/month)",
+      "value": "25000",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=bengaluru_graduate, goal=Long-term wealth, sip_monthly",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "bengaluru_graduate / Long-term wealth: SIP with 10% step-up, year 1",
+      "value": "25000",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=bengaluru_graduate, goal=Long-term wealth, sip_stepup_initial",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "pune_couple / Emergency fund: SIP (flat, Rs/month)",
+      "value": "46000",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=pune_couple, goal=Emergency fund, sip_monthly",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "pune_couple / Emergency fund: SIP with 10% step-up, year 1",
+      "value": "46000",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=pune_couple, goal=Emergency fund, sip_stepup_initial",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "pune_couple / Emergency fund: goal target, future Rs",
+      "value": "630000.0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=pune_couple, goal=Emergency fund, target_future",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "pune_couple / Child's higher education: SIP (flat, Rs/month)",
+      "value": "29288",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=pune_couple, goal=Child's higher education, sip_monthly",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "pune_couple / Child's higher education: SIP with 10% step-up, year 1",
+      "value": "16368",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=pune_couple, goal=Child's higher education, sip_stepup_initial",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "pune_couple / Child's higher education: SIP under -2pp stress",
+      "value": "34448.0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=pune_couple, goal=Child's higher education, sip_monthly_stress",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "pune_couple / Child's higher education: goal target, future Rs",
+      "value": "10443120.0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=pune_couple, goal=Child's higher education, target_future",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "pune_couple / Long-term wealth / retirement top-up: SIP (flat, Rs/month)",
+      "value": "25712",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=pune_couple, goal=Long-term wealth / retirement top-up, sip_monthly",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "pune_couple / Long-term wealth / retirement top-up: SIP with 10% step-up, year 1",
+      "value": "25712",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=pune_couple, goal=Long-term wealth / retirement top-up, sip_stepup_initial",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "surat_business_owner / Retirement at 58: SIP (flat, Rs/month)",
+      "value": "189034",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=surat_business_owner, goal=Retirement at 58, sip_monthly",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "surat_business_owner / Retirement at 58: SIP with 10% step-up, year 1",
+      "value": "107676",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=surat_business_owner, goal=Retirement at 58, sip_stepup_initial",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "surat_business_owner / Retirement at 58: SIP under -2pp stress",
+      "value": "220564.0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=surat_business_owner, goal=Retirement at 58, sip_monthly_stress",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "surat_business_owner / Retirement at 58: goal target, future Rs",
+      "value": "65765663.0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=surat_business_owner, goal=Retirement at 58, target_future",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "patna_doctor / Retirement at 60: SIP (flat, Rs/month)",
+      "value": "98607",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=patna_doctor, goal=Retirement at 60, sip_monthly",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "patna_doctor / Retirement at 60: SIP with 10% step-up, year 1",
+      "value": "41381",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=patna_doctor, goal=Retirement at 60, sip_stepup_initial",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "patna_doctor / Retirement at 60: SIP under -2pp stress",
+      "value": "127806.0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=patna_doctor, goal=Retirement at 60, sip_monthly_stress",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "patna_doctor / Retirement at 60: goal target, future Rs",
+      "value": "82408522.0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=patna_doctor, goal=Retirement at 60, target_future",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "patna_doctor / Parents' medical corpus: SIP (flat, Rs/month)",
+      "value": "33978",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=patna_doctor, goal=Parents' medical corpus, sip_monthly",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "patna_doctor / Parents' medical corpus: SIP with 10% step-up, year 1",
+      "value": "28198",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=patna_doctor, goal=Parents' medical corpus, sip_stepup_initial",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "patna_doctor / Parents' medical corpus: SIP under -2pp stress",
+      "value": "35737.0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=patna_doctor, goal=Parents' medical corpus, sip_monthly_stress",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "patna_doctor / Parents' medical corpus: goal target, future Rs",
+      "value": "2415765.0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=patna_doctor, goal=Parents' medical corpus, target_future",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "chennai_retiree / Monthly income for 25 years: SIP (flat, Rs/month)",
+      "value": "0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=chennai_retiree, goal=Monthly income for 25 years, sip_monthly",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "chennai_retiree / Monthly income for 25 years: SIP with 10% step-up, year 1",
+      "value": "0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=chennai_retiree, goal=Monthly income for 25 years, sip_stepup_initial",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "chennai_retiree / Monthly income for 25 years: corpus lasts (years, base)",
+      "value": "17.8",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=chennai_retiree, goal=Monthly income for 25 years, corpus_lasts_years",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "chennai_retiree / Monthly income for 25 years: corpus lasts (years, stress)",
+      "value": "15.3",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=chennai_retiree, goal=Monthly income for 25 years, corpus_lasts_years_stress",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "chennai_retiree / Monthly income for 25 years: sustainable monthly expense, today's Rs",
+      "value": "51581.0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=chennai_retiree, goal=Monthly income for 25 years, sustainable_monthly_expense_today",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "mumbai_fno_trader / Emergency fund: SIP (flat, Rs/month)",
+      "value": "33000",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=mumbai_fno_trader, goal=Emergency fund, sip_monthly",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "mumbai_fno_trader / Emergency fund: SIP with 10% step-up, year 1",
+      "value": "33000",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=mumbai_fno_trader, goal=Emergency fund, sip_stepup_initial",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "mumbai_fno_trader / Emergency fund: goal target, future Rs",
+      "value": "330000.0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=mumbai_fno_trader, goal=Emergency fund, target_future",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "mumbai_fno_trader / Wealth building (10 years): SIP (flat, Rs/month)",
+      "value": "35000",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=mumbai_fno_trader, goal=Wealth building (10 years), sip_monthly",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "mumbai_fno_trader / Wealth building (10 years): SIP with 10% step-up, year 1",
+      "value": "35000",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=mumbai_fno_trader, goal=Wealth building (10 years), sip_stepup_initial",
+      "code": "backend/app/services/planning/planner.py (build_plan), decumulation.py"
+    },
+    {
+      "number": "bengaluru_graduate: risk bucket",
+      "value": "Moderately Aggressive",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=bengaluru_graduate, core_bucket",
+      "code": "backend/app/services/profiling/resolver.py (min(capacity, tolerance))"
+    },
+    {
+      "number": "bengaluru_graduate: total goal SIP vs surplus",
+      "value": "25000 / 25000",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=bengaluru_graduate, total_goal_sip / monthly_surplus",
+      "code": "backend/app/services/planning/planner.py"
+    },
+    {
+      "number": "chennai_retiree: risk bucket",
+      "value": "Moderately Conservative",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=chennai_retiree, core_bucket",
+      "code": "backend/app/services/profiling/resolver.py (min(capacity, tolerance))"
+    },
+    {
+      "number": "chennai_retiree: total goal SIP vs surplus",
+      "value": "0 / 0",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=chennai_retiree, total_goal_sip / monthly_surplus",
+      "code": "backend/app/services/planning/planner.py"
+    },
+    {
+      "number": "mumbai_fno_trader: risk bucket",
+      "value": "Moderate",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=mumbai_fno_trader, core_bucket",
+      "code": "backend/app/services/profiling/resolver.py (min(capacity, tolerance))"
+    },
+    {
+      "number": "mumbai_fno_trader: total goal SIP vs surplus",
+      "value": "35000 / 35000",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=mumbai_fno_trader, total_goal_sip / monthly_surplus",
+      "code": "backend/app/services/planning/planner.py"
+    },
+    {
+      "number": "patna_doctor: risk bucket",
+      "value": "Moderately Conservative",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=patna_doctor, core_bucket",
+      "code": "backend/app/services/profiling/resolver.py (min(capacity, tolerance))"
+    },
+    {
+      "number": "patna_doctor: total goal SIP vs surplus",
+      "value": "132585 / 200000",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=patna_doctor, total_goal_sip / monthly_surplus",
+      "code": "backend/app/services/planning/planner.py"
+    },
+    {
+      "number": "pune_couple: risk bucket",
+      "value": "Moderately Aggressive",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=pune_couple, core_bucket",
+      "code": "backend/app/services/profiling/resolver.py (min(capacity, tolerance))"
+    },
+    {
+      "number": "pune_couple: total goal SIP vs surplus",
+      "value": "55000 / 55000",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=pune_couple, total_goal_sip / monthly_surplus",
+      "code": "backend/app/services/planning/planner.py"
+    },
+    {
+      "number": "surat_business_owner: risk bucket",
+      "value": "Moderate",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=surat_business_owner, core_bucket",
+      "code": "backend/app/services/profiling/resolver.py (min(capacity, tolerance))"
+    },
+    {
+      "number": "surat_business_owner: total goal SIP vs surplus",
+      "value": "189034 / 130000",
+      "file": "reports/persona_plans.csv",
+      "key": "persona=surat_business_owner, total_goal_sip / monthly_surplus",
+      "code": "backend/app/services/planning/planner.py"
+    },
+    {
+      "number": "backtest bengaluru_graduate: cagr",
+      "value": "0.12757",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bengaluru_graduate, cagr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bengaluru_graduate: annual_volatility",
+      "value": "0.11322",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bengaluru_graduate, annual_volatility",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bengaluru_graduate: max_drawdown_monthly",
+      "value": "-0.20309",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bengaluru_graduate, max_drawdown_monthly",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bengaluru_graduate: worst_calendar_year_return",
+      "value": "0.01602",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bengaluru_graduate, worst_calendar_year_return",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bengaluru_graduate: sip_xirr",
+      "value": "0.12288",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bengaluru_graduate, sip_xirr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest pune_couple: cagr",
+      "value": "0.12757",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=pune_couple, cagr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest pune_couple: annual_volatility",
+      "value": "0.11322",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=pune_couple, annual_volatility",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest pune_couple: max_drawdown_monthly",
+      "value": "-0.20309",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=pune_couple, max_drawdown_monthly",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest pune_couple: worst_calendar_year_return",
+      "value": "0.01603",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=pune_couple, worst_calendar_year_return",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest pune_couple: sip_xirr",
+      "value": "0.12288",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=pune_couple, sip_xirr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest surat_business_owner: cagr",
+      "value": "0.11356",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=surat_business_owner, cagr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest surat_business_owner: annual_volatility",
+      "value": "0.09048",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=surat_business_owner, annual_volatility",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest surat_business_owner: max_drawdown_monthly",
+      "value": "-0.15844",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=surat_business_owner, max_drawdown_monthly",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest surat_business_owner: worst_calendar_year_return",
+      "value": "0.02799",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=surat_business_owner, worst_calendar_year_return",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest surat_business_owner: sip_xirr",
+      "value": "0.10762",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=surat_business_owner, sip_xirr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest patna_doctor: cagr",
+      "value": "0.10029",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=patna_doctor, cagr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest patna_doctor: annual_volatility",
+      "value": "0.06608",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=patna_doctor, annual_volatility",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest patna_doctor: max_drawdown_monthly",
+      "value": "-0.10944",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=patna_doctor, max_drawdown_monthly",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest patna_doctor: worst_calendar_year_return",
+      "value": "0.03104",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=patna_doctor, worst_calendar_year_return",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest patna_doctor: sip_xirr",
+      "value": "0.09397",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=patna_doctor, sip_xirr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest chennai_retiree: cagr",
+      "value": "0.08884",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=chennai_retiree, cagr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest chennai_retiree: annual_volatility",
+      "value": "0.05362",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=chennai_retiree, annual_volatility",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest chennai_retiree: max_drawdown_monthly",
+      "value": "-0.08186",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=chennai_retiree, max_drawdown_monthly",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest chennai_retiree: worst_calendar_year_return",
+      "value": "0.05019",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=chennai_retiree, worst_calendar_year_return",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest chennai_retiree: sip_xirr",
+      "value": "0.08471",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=chennai_retiree, sip_xirr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest mumbai_fno_trader: cagr",
+      "value": "0.11356",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=mumbai_fno_trader, cagr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest mumbai_fno_trader: annual_volatility",
+      "value": "0.09048",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=mumbai_fno_trader, annual_volatility",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest mumbai_fno_trader: max_drawdown_monthly",
+      "value": "-0.15844",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=mumbai_fno_trader, max_drawdown_monthly",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest mumbai_fno_trader: worst_calendar_year_return",
+      "value": "0.02799",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=mumbai_fno_trader, worst_calendar_year_return",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest mumbai_fno_trader: sip_xirr",
+      "value": "0.10762",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=mumbai_fno_trader, sip_xirr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_conservative: cagr",
+      "value": "0.08708",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_conservative, cagr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_conservative: annual_volatility",
+      "value": "0.05109",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_conservative, annual_volatility",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_conservative: max_drawdown_monthly",
+      "value": "-0.07638",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_conservative, max_drawdown_monthly",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_conservative: worst_calendar_year_return",
+      "value": "0.045",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_conservative, worst_calendar_year_return",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_conservative: sip_xirr",
+      "value": "0.08109",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_conservative, sip_xirr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderately_conservative: cagr",
+      "value": "0.10128",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderately_conservative, cagr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderately_conservative: annual_volatility",
+      "value": "0.0685",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderately_conservative, annual_volatility",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderately_conservative: max_drawdown_monthly",
+      "value": "-0.11414",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderately_conservative, max_drawdown_monthly",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderately_conservative: worst_calendar_year_return",
+      "value": "0.03066",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderately_conservative, worst_calendar_year_return",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderately_conservative: sip_xirr",
+      "value": "0.09485",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderately_conservative, sip_xirr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderate: cagr",
+      "value": "0.11356",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderate, cagr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderate: annual_volatility",
+      "value": "0.09048",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderate, annual_volatility",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderate: max_drawdown_monthly",
+      "value": "-0.15844",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderate, max_drawdown_monthly",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderate: worst_calendar_year_return",
+      "value": "0.02799",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderate, worst_calendar_year_return",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderate: sip_xirr",
+      "value": "0.10762",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderate, sip_xirr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderately_aggressive: cagr",
+      "value": "0.12757",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderately_aggressive, cagr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderately_aggressive: annual_volatility",
+      "value": "0.11322",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderately_aggressive, annual_volatility",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderately_aggressive: max_drawdown_monthly",
+      "value": "-0.20309",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderately_aggressive, max_drawdown_monthly",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderately_aggressive: worst_calendar_year_return",
+      "value": "0.01602",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderately_aggressive, worst_calendar_year_return",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_moderately_aggressive: sip_xirr",
+      "value": "0.12288",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_moderately_aggressive, sip_xirr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_aggressive: cagr",
+      "value": "0.14031",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_aggressive, cagr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_aggressive: annual_volatility",
+      "value": "0.13872",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_aggressive, annual_volatility",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_aggressive: max_drawdown_monthly",
+      "value": "-0.25002",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_aggressive, max_drawdown_monthly",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_aggressive: worst_calendar_year_return",
+      "value": "-0.01088",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_aggressive, worst_calendar_year_return",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "backtest bucket_aggressive: sip_xirr",
+      "value": "0.13729",
+      "file": "reports/backtest_summary.csv",
+      "key": "portfolio=bucket_aggressive, sip_xirr",
+      "code": "backend/app/services/portfolio/backtest.py (run_backtest)"
+    },
+    {
+      "number": "shortlist debt_core #1 Kotak Corporate Bond Fund: ter_direct_pct",
+      "value": 0.3628,
+      "file": "data/processed/shortlist.json",
+      "key": "debt_core[0].ter_direct_pct",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist debt_core #1 Kotak Corporate Bond Fund: aum_cr",
+      "value": 15006.1,
+      "file": "data/processed/shortlist.json",
+      "key": "debt_core[0].aum_cr",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist debt_core #1 Kotak Corporate Bond Fund: score",
+      "value": 0.7646,
+      "file": "data/processed/shortlist.json",
+      "key": "debt_core[0].score",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist debt_core #2 Kotak Banking and PSU Debt Fund: ter_direct_pct",
+      "value": 0.4023,
+      "file": "data/processed/shortlist.json",
+      "key": "debt_core[1].ter_direct_pct",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist debt_core #2 Kotak Banking and PSU Debt Fund: aum_cr",
+      "value": 4927.7,
+      "file": "data/processed/shortlist.json",
+      "key": "debt_core[1].aum_cr",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist debt_core #2 Kotak Banking and PSU Debt Fund: score",
+      "value": 0.6771,
+      "file": "data/processed/shortlist.json",
+      "key": "debt_core[1].score",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_flexi #1 Parag Parikh Flexi Cap Fund: ter_direct_pct",
+      "value": 0.69,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_flexi[0].ter_direct_pct",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_flexi #1 Parag Parikh Flexi Cap Fund: aum_cr",
+      "value": 147064.5,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_flexi[0].aum_cr",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_flexi #1 Parag Parikh Flexi Cap Fund: score",
+      "value": 0.9341,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_flexi[0].score",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_flexi #2 Edelweiss Flexi Cap Fund: ter_direct_pct",
+      "value": 0.77,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_flexi[1].ter_direct_pct",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_flexi #2 Edelweiss Flexi Cap Fund: aum_cr",
+      "value": 3616.4,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_flexi[1].aum_cr",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_flexi #2 Edelweiss Flexi Cap Fund: score",
+      "value": 0.7477,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_flexi[1].score",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_large_index #1 Navi Nifty 50 Index Fund: ter_direct_pct",
+      "value": 0.1,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_large_index[0].ter_direct_pct",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_large_index #1 Navi Nifty 50 Index Fund: aum_cr",
+      "value": 4095.0,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_large_index[0].aum_cr",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_large_index #1 Navi Nifty 50 Index Fund: score",
+      "value": 0.8143,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_large_index[0].score",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_large_index #2 UTI Nifty 50 Index Fund: ter_direct_pct",
+      "value": 0.25,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_large_index[1].ter_direct_pct",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_large_index #2 UTI Nifty 50 Index Fund: aum_cr",
+      "value": 29284.8,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_large_index[1].aum_cr",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_large_index #2 UTI Nifty 50 Index Fund: score",
+      "value": 0.75,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_large_index[1].score",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_mid #1 Kotak Mid Cap Fund: ter_direct_pct",
+      "value": 0.5352,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_mid[0].ter_direct_pct",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_mid #1 Kotak Mid Cap Fund: aum_cr",
+      "value": 69654.8,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_mid[0].aum_cr",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_mid #1 Kotak Mid Cap Fund: score",
+      "value": 0.6818,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_mid[0].score",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_mid #2 Mahindra Manulife Mid Cap Fund: ter_direct_pct",
+      "value": 0.75,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_mid[1].ter_direct_pct",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_mid #2 Mahindra Manulife Mid Cap Fund: aum_cr",
+      "value": 5252.1,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_mid[1].aum_cr",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_mid #2 Mahindra Manulife Mid Cap Fund: score",
+      "value": 0.7818,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_mid[1].score",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_small #1 Tata Small Cap Fund: ter_direct_pct",
+      "value": 0.51,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_small[0].ter_direct_pct",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_small #1 Tata Small Cap Fund: aum_cr",
+      "value": 12995.0,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_small[0].aum_cr",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_small #1 Tata Small Cap Fund: score",
+      "value": 0.8179,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_small[0].score",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_small #2 BANK OF INDIA SMALL CAP FUND: ter_direct_pct",
+      "value": 0.73,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_small[1].ter_direct_pct",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_small #2 BANK OF INDIA SMALL CAP FUND: aum_cr",
+      "value": 3104.8,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_small[1].aum_cr",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist equity_small #2 BANK OF INDIA SMALL CAP FUND: score",
+      "value": 0.8143,
+      "file": "data/processed/shortlist.json",
+      "key": "equity_small[1].score",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist hybrid_conservative #1 Kotak Conservative Hybrid Fund: ter_direct_pct",
+      "value": 0.6108,
+      "file": "data/processed/shortlist.json",
+      "key": "hybrid_conservative[0].ter_direct_pct",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist hybrid_conservative #1 Kotak Conservative Hybrid Fund: aum_cr",
+      "value": 2839.1,
+      "file": "data/processed/shortlist.json",
+      "key": "hybrid_conservative[0].aum_cr",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist hybrid_conservative #1 Kotak Conservative Hybrid Fund: score",
+      "value": 0.9667,
+      "file": "data/processed/shortlist.json",
+      "key": "hybrid_conservative[0].score",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist hybrid_conservative #2 SBI CONSERVATIVE HYBRID FUND: ter_direct_pct",
+      "value": 0.98,
+      "file": "data/processed/shortlist.json",
+      "key": "hybrid_conservative[1].ter_direct_pct",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist hybrid_conservative #2 SBI CONSERVATIVE HYBRID FUND: aum_cr",
+      "value": 10195.0,
+      "file": "data/processed/shortlist.json",
+      "key": "hybrid_conservative[1].aum_cr",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist hybrid_conservative #2 SBI CONSERVATIVE HYBRID FUND: score",
+      "value": 0.5667,
+      "file": "data/processed/shortlist.json",
+      "key": "hybrid_conservative[1].score",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist liquid #1 Axis Liquid Fund: ter_direct_pct",
+      "value": 0.13,
+      "file": "data/processed/shortlist.json",
+      "key": "liquid[0].ter_direct_pct",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist liquid #1 Axis Liquid Fund: aum_cr",
+      "value": 59483.4,
+      "file": "data/processed/shortlist.json",
+      "key": "liquid[0].aum_cr",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist liquid #1 Axis Liquid Fund: score",
+      "value": 0.7796,
+      "file": "data/processed/shortlist.json",
+      "key": "liquid[0].score",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist liquid #2 BARODA BNP PARIBAS LIQUID FUND: ter_direct_pct",
+      "value": 0.08,
+      "file": "data/processed/shortlist.json",
+      "key": "liquid[1].ter_direct_pct",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist liquid #2 BARODA BNP PARIBAS LIQUID FUND: aum_cr",
+      "value": 12744.0,
+      "file": "data/processed/shortlist.json",
+      "key": "liquid[1].aum_cr",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "shortlist liquid #2 BARODA BNP PARIBAS LIQUID FUND: score",
+      "value": 0.7148,
+      "file": "data/processed/shortlist.json",
+      "key": "liquid[1].score",
+      "code": "backend/app/services/portfolio/screener.py (score_sleeve, shortlist)"
+    },
+    {
+      "number": "India CPI latest_value",
+      "value": 0.02399,
+      "file": "reports/cpi_summary.json",
+      "key": "latest_value",
+      "code": "scripts/make_reports.py (cpi_summary)"
+    },
+    {
+      "number": "India CPI avg_10y",
+      "value": 0.0474,
+      "file": "reports/cpi_summary.json",
+      "key": "avg_10y",
+      "code": "scripts/make_reports.py (cpi_summary)"
+    },
+    {
+      "number": "India CPI avg_20y",
+      "value": 0.06539,
+      "file": "reports/cpi_summary.json",
+      "key": "avg_20y",
+      "code": "scripts/make_reports.py (cpi_summary)"
+    },
+    {
+      "number": "expected_returns.equity vs Nifty 50 index funds, median 10y CAGR",
+      "value": "0.11 vs 0.11206",
+      "file": "reports/assumptions_vs_history.csv",
+      "key": "Nifty 50 index funds, median 10y CAGR",
+      "code": "scripts/make_reports.py (assumptions_vs_history)"
+    },
+    {
+      "number": "expected_returns.equity vs Nifty 50 index funds, median 5y CAGR",
+      "value": "0.11 vs 0.05541",
+      "file": "reports/assumptions_vs_history.csv",
+      "key": "Nifty 50 index funds, median 5y CAGR",
+      "code": "scripts/make_reports.py (assumptions_vs_history)"
+    },
+    {
+      "number": "expected_returns.equity vs Flexi-cap funds, median 10y CAGR",
+      "value": "0.11 vs 0.13498",
+      "file": "reports/assumptions_vs_history.csv",
+      "key": "Flexi-cap funds, median 10y CAGR",
+      "code": "scripts/make_reports.py (assumptions_vs_history)"
+    },
+    {
+      "number": "expected_returns.debt vs Corporate bond / Banking & PSU funds, median 10y CAGR",
+      "value": "0.07 vs 0.07057",
+      "file": "reports/assumptions_vs_history.csv",
+      "key": "Corporate bond / Banking & PSU funds, median 10y CAGR",
+      "code": "scripts/make_reports.py (assumptions_vs_history)"
+    },
+    {
+      "number": "expected_returns.debt vs Corporate bond / Banking & PSU funds, median 5y CAGR",
+      "value": "0.07 vs 0.0617",
+      "file": "reports/assumptions_vs_history.csv",
+      "key": "Corporate bond / Banking & PSU funds, median 5y CAGR",
+      "code": "scripts/make_reports.py (assumptions_vs_history)"
+    },
+    {
+      "number": "expected_returns.liquid vs Liquid funds, median 10y CAGR",
+      "value": "0.06 vs 0.06078",
+      "file": "reports/assumptions_vs_history.csv",
+      "key": "Liquid funds, median 10y CAGR",
+      "code": "scripts/make_reports.py (assumptions_vs_history)"
+    },
+    {
+      "number": "expected_returns.liquid vs Liquid funds, median 5y CAGR",
+      "value": "0.06 vs 0.06394",
+      "file": "reports/assumptions_vs_history.csv",
+      "key": "Liquid funds, median 5y CAGR",
+      "code": "scripts/make_reports.py (assumptions_vs_history)"
+    },
+    {
+      "number": "inflation.general vs India CPI, 10y average",
+      "value": "0.06 vs 0.0474",
+      "file": "reports/assumptions_vs_history.csv",
+      "key": "India CPI, 10y average",
+      "code": "scripts/make_reports.py (assumptions_vs_history)"
+    },
+    {
+      "number": "inflation.general vs India CPI, 20y average",
+      "value": "0.06 vs 0.06539",
+      "file": "reports/assumptions_vs_history.csv",
+      "key": "India CPI, 20y average",
+      "code": "scripts/make_reports.py (assumptions_vs_history)"
+    },
+    {
+      "number": "eval: suitability personas passed",
+      "value": "6/6",
+      "file": "eval/results/summary.json",
+      "key": "suitability.passed",
+      "code": "eval/run_eval.py"
+    },
+    {
+      "number": "eval: factual score (negative marking)",
+      "value": "37/37",
+      "file": "eval/results/summary.json",
+      "key": "factual_accuracy.score",
+      "code": "eval/run_eval.py"
+    },
+    {
+      "number": "eval: factual correct_cited",
+      "value": 30,
+      "file": "eval/results/summary.json",
+      "key": "factual_accuracy.correct_cited",
+      "code": "eval/run_eval.py"
+    },
+    {
+      "number": "eval: factual wrong",
+      "value": 0,
+      "file": "eval/results/summary.json",
+      "key": "factual_accuracy.wrong",
+      "code": "eval/run_eval.py"
+    },
+    {
+      "number": "eval: factual abstained_on_answerable",
+      "value": 0,
+      "file": "eval/results/summary.json",
+      "key": "factual_accuracy.abstained_on_answerable",
+      "code": "eval/run_eval.py"
+    },
+    {
+      "number": "eval: factual abstained_on_unanswerable",
+      "value": 7,
+      "file": "eval/results/summary.json",
+      "key": "factual_accuracy.abstained_on_unanswerable",
+      "code": "eval/run_eval.py"
+    },
+    {
+      "number": "eval: guardrail pass rate",
+      "value": 1.0,
+      "file": "eval/results/summary.json",
+      "key": "guardrails.pass_rate",
+      "code": "eval/run_eval.py"
+    },
+    {
+      "number": "eval: avg machine time-to-approval (s)",
+      "value": 1.74,
+      "file": "eval/results/summary.json",
+      "key": "time_to_approval.avg_seconds",
+      "code": "eval/run_eval.py"
+    }
+  ]
+}

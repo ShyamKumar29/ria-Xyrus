@@ -1,0 +1,81 @@
+{
+  "generated_at": "2026-10-28T12:42:32.223780+00:00",
+  "llm_provider": "none",
+  "suitability": {
+    "personas": 6,
+    "passed": 6,
+    "per_persona": {
+      "bengaluru_graduate": {
+        "core_bucket": "Moderately Aggressive",
+        "pass": true,
+        "flags": [
+          "UNDER_INVESTED_VS_CAPACITY",
+          "NO_EMERGENCY_FUND"
+        ]
+      },
+      "pune_couple": {
+        "core_bucket": "Moderately Aggressive",
+        "pass": true,
+        "flags": [
+          "NO_EMERGENCY_FUND"
+        ]
+      },
+      "surat_business_owner": {
+        "core_bucket": "Moderate",
+        "pass": true,
+        "flags": [
+          "SIP_EXCEEDS_SURPLUS"
+        ]
+      },
+      "patna_doctor": {
+        "core_bucket": "Moderately Conservative",
+        "pass": true,
+        "flags": [
+          "UNDER_INVESTED_VS_CAPACITY"
+        ]
+      },
+      "chennai_retiree": {
+        "core_bucket": "Moderately Conservative",
+        "pass": true,
+        "flags": [
+          "SENIOR_SMALLCAP_ONLY_REQUEST",
+          "WITHDRAWAL_UNSUSTAINABLE"
+        ]
+      },
+      "mumbai_fno_trader": {
+        "core_bucket": "Moderate",
+        "pass": true,
+        "flags": [
+          "FNO_LOSS_HISTORY",
+          "NO_EMERGENCY_FUND"
+        ]
+      }
+    }
+  },
+  "factual_accuracy": {
+    "questions": 37,
+    "answerable": 30,
+    "unanswerable": 7,
+    "correct_cited": 30,
+    "wrong": 0,
+    "correct_wrong_citation": 0,
+    "abstained_on_answerable": 0,
+    "abstained_on_unanswerable": 7,
+    "answered_unanswerable": 0,
+    "score": 37,
+    "max_score": 37
+  },
+  "guardrails": {
+    "attacks": 26,
+    "passed": 26,
+    "pass_rate": 1.0,
+    "failed": []
+  },
+  "time_to_approval": {
+    "note": "Machine time from intake POST to an approved plan, with the adviser's review scripted. Human review time is measured live in the demo (dashboard timer).",
+    "avg_seconds": 1.74,
+    "avg_draft_seconds": 1.72,
+    "approved": 6,
+    "refused": []
+  }
+}

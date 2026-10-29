@@ -1,0 +1,107 @@
+# Fund universe and screening. All criteria are deterministic and stated here.
+# Universe: AMFI open-ended schemes, Direct plan, Growth option only.
+
+snapshot:
+  navall: data/raw/amfi_navall_2026-10-28.txt
+  scheme_master: data/raw/amfi_scheme_master_2026-10-28.csv
+  ter: data/raw/amfi_ter_2026-09.xlsx
+  aum: data/raw/amfi_aum_schemewise_2026Q3.json
+  nav_history_dir: data/raw/nav_history
+  as_of: "2026-10-27"   # last NAV date in the snapshot
+
+# Each sleeve maps to AMFI categories (substring match on the NAVAll category header)
+# plus optional name include/exclude regexes. equity_share = look-through equity exposure.
+sleeves:
+  equity_large_index:
+    label: "Large-cap core (Nifty 50 index fund)"
+    asset_class: equity
+    equity_share: 1.0
+    categories: ["Index Funds", "Other Scheme - Index Funds"]
+    name_include: "(?i)nifty\\s*50\\s+index"
+    name_exclude: "(?i)equal|next|value|momentum|quality|alpha|low vol|elss|tax|arbitrage|smallcap|midcap|500|100"
+    is_index: true
+    min_history_years: 5
+  equity_flexi:
+    label: "Flexi cap (active diversified)"
+    asset_class: equity
+    equity_share: 1.0
+    categories: ["Flexi Cap"]
+    is_index: false
+    min_history_years: 7
+  equity_mid:
+    label: "Mid cap"
+    asset_class: equity
+    equity_share: 1.0
+    categories: ["Mid Cap Fund"]
+    name_exclude: "(?i)index|etf|large"
+    is_index: false
+    min_history_years: 7
+  equity_small:
+    label: "Small cap"
+    asset_class: equity
+    equity_share: 1.0
+    categories: ["Small Cap Fund"]
+    name_exclude: "(?i)index|etf"
+    is_index: false
+    min_history_years: 7
+  hybrid_conservative:
+    label: "Conservative hybrid (10-25% equity)"
+    asset_class: debt
+    equity_share: 0.20
+    categories: ["Conservative Hybrid"]
+    ter_class: hybrid
+    is_index: false
+    min_history_years: 7
+  debt_core:
+    label: "High-quality debt (corporate bond / banking & PSU)"
+    asset_class: debt
+    equity_share: 0.0
+    categories: ["Corporate Bond", "Banking and PSU"]
+    is_index: false
+    min_history_years: 7
+  liquid:
+    label: "Liquid fund (emergency fund, near-term goals)"
+    asset_class: liquid
+    equity_share: 0.0
+    categories: ["Liquid Fund"]
+    is_index: false
+    min_history_years: 5
+
+filters:
+  min_aum_cr: {equity: 1000, debt: 1000, liquid: 2000}
+  max_ter_pct: {equity_index: 0.30, equity: 1.00, hybrid: 1.00, debt: 0.50, liquid: 0.25}
+  require_10y_backtest_history: false   # handled via disclosed splicing
+
+scoring:
+  rolling_window_years: 3
+  lookback_years: 10
+  # weights over percentile ranks within the sleeve (higher = better after orientation)
+  weights_active:
+    rolling_median: 0.30
+    pct_windows_beat_category: 0.25
+    max_drawdown: 0.20
+    ter: 0.15
+    aum: 0.10
+  weights_index:
+    tracking_error: 0.50
+    ter: 0.35
+    aum: 0.15
+  weights_debt:
+    rolling_median: 0.25
+    pct_windows_beat_category: 0.20
+    max_drawdown: 0.25
+    ter: 0.20
+    aum: 0.10
+  # Stage 2: manager tenure (from factsheets in the RAG corpus) is applied only to the stage-1 top N.
+  stage2_top_n: 5
+  manager_tenure_min_years: 3
+  shortlist_per_sleeve: 2
+
+backtest:
+  years: 10
+  rebalance: annual
+  sip_monthly: 10000
+  proxy_rule: >-
+    If a fund lacks full history, earlier months are spliced with the equal-weighted median monthly
+    return of all Direct-Growth funds in the same sleeve that have data for that month. Every spliced
+    month is counted and disclosed in the backtest output.

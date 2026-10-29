@@ -1,0 +1,6162 @@
+119766:
+  aum:
+    doc_date: '2026-07-31'
+    doc_id: kotak_liq_2026_07
+    doc_type: factsheet
+    label: AUM
+    page: 1
+    source_line: '`51,309.35 crs'
+    value: ₹51,309.35 crs
+  benchmark:
+    doc_date: '2026-07-31'
+    doc_id: kotak_liq_2026_07
+    doc_type: factsheet
+    label: Benchmark
+    page: 1
+    source_line: 'Benchmark:'
+    value: Nifty Liquid Index A-I
+  docs:
+  - kotak_liq_2026_07
+  exit_load:
+    doc_date: '2026-07-31'
+    doc_id: kotak_liq_2026_07
+    doc_type: factsheet
+    label: Exit Load
+    page: 1
+    source_line: Exit load as a % of
+    value: 'Graded exit load on redemption by day of holding (Day 1 onwards): 0.0070%,
+      0.0065%, 0.0060%, 0.0055%, 0.0050%, 0.0045%, 0.0000%'
+  fund_managers:
+    doc_date: '2026-07-31'
+    doc_id: kotak_liq_2026_07
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 1
+    source_line: 'Fund Manager*:'
+    value:
+    - Mr. Sunil Pandey
+  inception_date:
+    doc_date: '2026-07-31'
+    doc_id: kotak_liq_2026_07
+    doc_type: factsheet
+    label: Scheme Inception
+    page: 1
+    source_line: 'Scheme Inception : - November  04, 2003. The returns are calculated
+      by XIRR approach assuming investment of `10,000/- on the 1st working day of
+      every month. Since Inception returns are assumed to be starting from the inception
+      date of the Scheme and calculated'
+    value: November 04, 2003
+  min_sip:
+    doc_date: '2026-07-31'
+    doc_id: kotak_liq_2026_07
+    doc_type: factsheet
+    label: Systematic Investment Plan (SIP)
+    page: 1
+    source_line: '`500 and in Multiple of `500 for'
+    value: ₹500
+  riskometer:
+    doc_date: '2026-07-31'
+    doc_id: kotak_liq_2026_07
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 1
+    source_line: risk of the scheme is Moderate
+    value: Moderate risk
+  scheme_name: Kotak Liquid Fund
+  ter_direct:
+    doc_date: '2026-07-31'
+    doc_id: kotak_liq_2026_07
+    doc_type: factsheet
+    label: Expense Ratio
+    page: 1
+    source_line: 'Direct Plan:'
+    value: 0.19%
+119775:
+  aum:
+    doc_date: '2026-07-31'
+    doc_id: kotak_mid_2026_07
+    doc_type: factsheet
+    label: AUM
+    page: 1
+    source_line: '`69,282.83 crs'
+    value: ₹69,282.83 crs
+  benchmark:
+    doc_date: '2026-07-31'
+    doc_id: kotak_mid_2026_07
+    doc_type: factsheet
+    label: Benchmark
+    page: 1
+    source_line: 'Benchmark***:'
+    value: NIFTY Midcap 150 TRI (Tier 1), Nifty Midcap 100 TRI (Tier 2)
+  docs:
+  - kotak_mid_2026_07
+  exit_load:
+    doc_date: '2026-07-31'
+    doc_id: kotak_mid_2026_07
+    doc_type: factsheet
+    label: Exit Load
+    page: 1
+    source_line: 'Exit Load:'
+    value: '• For redemption / switch out of upto 10% of the initial investment amount
+      (limit) purchased or switched in within 1 year from the date of allotment: Nil.
+      • If units redeemed or switched out are in excess of the limit within 1 year
+      from the date of allotment: 1% • If units are redeemed or switched out on or
+      after 1 year from the date of allotment: NIL.'
+  fund_managers:
+    doc_date: '2026-07-31'
+    doc_id: kotak_mid_2026_07
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 1
+    source_line: 'Fund Manager*:  Mr. Atul Bhole'
+    value:
+    - Mr. Atul Bhole
+  inception_date:
+    doc_date: '2026-07-31'
+    doc_id: kotak_mid_2026_07
+    doc_type: factsheet
+    label: Scheme Inception
+    page: 1
+    source_line: 'Scheme Inception : - March 30, 2007. The returns are calculated
+      by XIRR approach assuming investment of `10,000/- on the 1st working day of
+      every month. Since Inception returns are assumed to be starting from the inception
+      date of the Scheme and calculated accordingly. XIRR'
+    value: March 30, 2007
+  investment_objective:
+    doc_date: '2026-07-31'
+    doc_id: kotak_mid_2026_07
+    doc_type: factsheet
+    label: Investment Objective
+    page: 1
+    source_line: Investment Objective
+    value: The investment objective of the scheme is to generate long-term capital
+      appreciation from a portfolio of equity and equity related securities, by investing
+      predominantly in mid companies. The scheme may also invest in Debt and Money
+      Market Instruments, as per the asset allocation table. However, there is no
+      assurance that the objective of the scheme will be achieved.
+  min_sip:
+    doc_date: '2026-07-31'
+    doc_id: kotak_mid_2026_07
+    doc_type: factsheet
+    label: Systematic Investment Plan (SIP)
+    page: 1
+    source_line: '`100 and any amount thereafter'
+    value: ₹100
+  riskometer:
+    doc_date: '2026-07-31'
+    doc_id: kotak_mid_2026_07
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 1
+    source_line: risk of the scheme is Very High
+    value: Very High risk
+  scheme_name: Kotak Mid Cap Fund
+  ter_direct:
+    doc_date: '2026-07-31'
+    doc_id: kotak_mid_2026_07
+    doc_type: factsheet
+    label: Expense Ratio
+    page: 1
+    source_line: 'Direct Plan:'
+    value: 0.39%
+120154:
+  aum:
+    doc_date: '2026-07-31'
+    doc_id: kotak_chf_2026_07
+    doc_type: factsheet
+    label: AUM
+    page: 1
+    source_line: '`2,860.04 crs'
+    value: ₹2,860.04 crs
+  benchmark:
+    doc_date: '2026-07-31'
+    doc_id: kotak_chf_2026_07
+    doc_type: factsheet
+    label: Benchmark
+    page: 1
+    source_line: 'Benchmark:'
+    value: CRISIL Hybrid 85+15 Conservative Index
+  docs:
+  - kotak_chf_2026_07
+  exit_load:
+    doc_date: '2026-07-31'
+    doc_id: kotak_chf_2026_07
+    doc_type: factsheet
+    label: Exit Load
+    page: 1
+    source_line: 'Exit Load:'
+    value: '• For redemption / switch out of upto 8% of the initial investment amount
+      (limit) purchased or switched in within 6 months from the date of allotment:
+      Nil. • If units redeemed or switched out are in excess of the limit within 6
+      months from the date of allotment: 1% • If units are redeemed or switched out
+      after 6 months from the date of allotment: NIL'
+  fund_managers:
+    doc_date: '2026-07-31'
+    doc_id: kotak_chf_2026_07
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 1
+    source_line: 'Fund Manager*: Ms. Shibani Sircar'
+    value:
+    - Ms. Shibani Sircar
+  inception_date:
+    doc_date: '2026-07-31'
+    doc_id: kotak_chf_2026_07
+    doc_type: factsheet
+    label: Allotment Date
+    page: 1
+    source_line: 'Allotment Date: December 02, 2003'
+    value: December 02, 2003
+  investment_objective:
+    doc_date: '2026-07-31'
+    doc_id: kotak_chf_2026_07
+    doc_type: factsheet
+    label: Investment Objective
+    page: 1
+    source_line: Investment Objective
+    value: The investment objective of the Scheme is to enhance returns over a portfolio
+      of debt instruments with a moderate exposure in equity and equity related instruments.
+      By investing in debt securities, the Scheme will aim at generating regular returns,
+      while enhancement of return is intended through investing in equity and equity
+      related securities. The Scheme may also use various derivative and hedging products
+      from time to time, in the manner permitted by SEBI. However, there is no assurance
+      that the objective of the scheme will be achieved.
+  min_sip:
+    doc_date: '2026-07-31'
+    doc_id: kotak_chf_2026_07
+    doc_type: factsheet
+    label: Systematic Investment Plan (SIP)
+    page: 1
+    source_line: '`100 and any amount thereafter'
+    value: ₹100
+  riskometer:
+    doc_date: '2026-07-31'
+    doc_id: kotak_chf_2026_07
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 2
+    source_line: risk of the scheme is High
+    value: High risk
+  scheme_name: Kotak Conservative Hybrid Fund
+  ter_direct:
+    doc_date: '2026-07-31'
+    doc_id: kotak_chf_2026_07
+    doc_type: factsheet
+    label: Expense Ratio
+    page: 1
+    source_line: 'Direct Plan:'
+    value: 0.57%
+120164:
+  aum:
+    doc_date: '2026-07-31'
+    doc_id: kotak_small_2026_07
+    doc_type: factsheet
+    label: AUM
+    page: 1
+    source_line: '`18,932.78 crs'
+    value: ₹18,932.78 crs
+  benchmark:
+    doc_date: '2026-07-31'
+    doc_id: kotak_small_2026_07
+    doc_type: factsheet
+    label: Benchmark
+    page: 1
+    source_line: 'Benchmark***:'
+    value: NIFTY Smallcap 250 TRI (Tier 1), NIFTY Smallcap 100 TRI (Tier 2)
+  docs:
+  - kotak_small_2026_07
+  exit_load:
+    doc_date: '2026-07-31'
+    doc_id: kotak_small_2026_07
+    doc_type: factsheet
+    label: Exit Load
+    page: 1
+    source_line: 'Exit Load:'
+    value: '• For redemption / switch out of upto 10% of the initial investment amount
+      (limit) purchased or switched in within 1 year from the date of allotment: Nil.
+      • If units redeemed or switched out are in excess of the limit within 1 year
+      from the date of allotment: 1% • If units are redeemed or switched out on or
+      after 1 year from the date of allotment: NIL.'
+  fund_managers:
+    doc_date: '2026-07-31'
+    doc_id: kotak_small_2026_07
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 1
+    source_line: 'Fund Manager*:  Mr. Harish Bihani'
+    value:
+    - Mr. Harish Bihani
+  inception_date:
+    doc_date: '2026-07-31'
+    doc_id: kotak_small_2026_07
+    doc_type: factsheet
+    label: Scheme Inception
+    page: 1
+    source_line: 'Scheme Inception : - February 24,2005. The returns are calculated
+      by XIRR approach assuming investment of `10,000/- on the 1st working day of
+      every month. Since Inception returns are assumed to be starting from the inception
+      date of the Scheme and calculated accordingly.'
+    value: February 24,2005
+  investment_objective:
+    doc_date: '2026-07-31'
+    doc_id: kotak_small_2026_07
+    doc_type: factsheet
+    label: Investment Objective
+    page: 1
+    source_line: Investment Objective
+    value: The investment objective of the scheme is to generate capital appreciation
+      from a diversified portfolio of equity and equity related securities by investing
+      predominantly in small cap companies. However, there is no assurance that the
+      objective of the scheme will be achieved.
+  min_sip:
+    doc_date: '2026-07-31'
+    doc_id: kotak_small_2026_07
+    doc_type: factsheet
+    label: Systematic Investment Plan (SIP)
+    page: 1
+    source_line: '`100 and any amount thereafter'
+    value: ₹100
+  riskometer:
+    doc_date: '2026-07-31'
+    doc_id: kotak_small_2026_07
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 1
+    source_line: risk of the scheme is Very High
+    value: Very High risk
+  scheme_name: Kotak Small Cap Fund
+  ter_direct:
+    doc_date: '2026-07-31'
+    doc_id: kotak_small_2026_07
+    doc_type: factsheet
+    label: Expense Ratio
+    page: 1
+    source_line: 'Direct Plan:'
+    value: 0.59%
+120166:
+  aum:
+    doc_date: '2026-07-31'
+    doc_id: kotak_flexi_2026_07
+    doc_type: factsheet
+    label: AUM
+    page: 1
+    source_line: '`56,118.90 crs'
+    value: ₹56,118.90 crs
+  benchmark:
+    doc_date: '2026-07-31'
+    doc_id: kotak_flexi_2026_07
+    doc_type: factsheet
+    label: Benchmark
+    page: 1
+    source_line: 'Benchmark***:'
+    value: Nifty 500 TRI (Tier 1) Nifty 200 TRI (Tier 2)
+  docs:
+  - kotak_flexi_2026_07
+  exit_load:
+    doc_date: '2026-07-31'
+    doc_id: kotak_flexi_2026_07
+    doc_type: factsheet
+    label: Exit Load
+    page: 1
+    source_line: 'Exit Load:'
+    value: '• For redemption / switch out of upto 10% of the initial investment amount
+      (limit) purchased or switched in within 1 year from the date of allotment: Nil.
+      • If units redeemed or switched out are in excess of the limit within 1 year
+      from the date of allotment: 1% • If units are redeemed or switched out on or
+      after 1 year from the date of allotment: NIL.'
+  fund_managers:
+    doc_date: '2026-07-31'
+    doc_id: kotak_flexi_2026_07
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 1
+    source_line: 'Fund Manager*:  Mr. Harsha Upadhyaya'
+    value:
+    - Mr. Harsha Upadhyaya
+  inception_date:
+    doc_date: '2026-07-31'
+    doc_id: kotak_flexi_2026_07
+    doc_type: factsheet
+    label: Scheme Inception
+    page: 1
+    source_line: 'Scheme Inception : - September 11, 2009. The returns are calculated
+      by XIRR approach assuming investment of `10,000/- on the 1st working day of
+      every month. Since Inception returns are assumed to be starting from the inception
+      date of the Scheme and calculated'
+    value: September 11, 2009
+  investment_objective:
+    doc_date: '2026-07-31'
+    doc_id: kotak_flexi_2026_07
+    doc_type: factsheet
+    label: Investment Objective
+    page: 1
+    source_line: Investment Objective
+    value: The investment objective of the scheme is to generate long-term capital
+      appreciation from a portfolio of equity and equity related securities, generally
+      focused on a few selected sectors. However, there is no assurance that the investment
+      objective of the scheme will be achieved.
+  min_sip:
+    doc_date: '2026-07-31'
+    doc_id: kotak_flexi_2026_07
+    doc_type: factsheet
+    label: Systematic Investment Plan (SIP)
+    page: 1
+    source_line: '`100 and any amount thereafter'
+    value: ₹100
+  riskometer:
+    doc_date: '2026-07-31'
+    doc_id: kotak_flexi_2026_07
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 1
+    source_line: risk of the scheme is Very High
+    value: Very High risk
+  scheme_name: Kotak Flexi Cap Fund
+  ter_direct:
+    doc_date: '2026-07-31'
+    doc_id: kotak_flexi_2026_07
+    doc_type: factsheet
+    label: Expense Ratio
+    page: 1
+    source_line: 'Direct Plan:'
+    value: 0.61%
+120389:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 59
+    source_line: 53,470.17Cr.
+    value: 53,470.17Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 59
+    source_line: NIFTY Liquid Index A-I
+    value: NIFTY Liquid Index A-I
+  docs:
+  - axis_fs_2026_09
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 59
+    source_line: FUND MANAGER
+    value:
+    - Mr. Sachin Jain
+    - Mr. Aditya Pagaria
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 59
+    source_line: 9th October, 2009
+    value: 9th October, 2009
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 59
+    source_line: Investment Objective
+    value: To provide a high level of liquidity with reasonable returns commensurating
+      with low risk through a portfolio of money market and debt securities.There
+      is no assurance that the investment objective of the Scheme will be achieved
+  scheme_name: Axis Liquid Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.13'
+    value: 0.13%
+120438:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 71
+    source_line: 11,962.14Cr.
+    value: 11,962.14Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 71
+    source_line: Nifty Banking & PSU Debt Index A-II
+    value: Nifty Banking & PSU Debt Index A-II
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 72
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 71
+    source_line: FUND MANAGER
+    value:
+    - Mr. Hardik Shah
+    - Mr. Aditya Pagaria
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 71
+    source_line: 8th June, 2012
+    value: 8th June, 2012
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 71
+    source_line: Investment Objective
+    value: To generate stable returns by investing predominantly in debt & money market
+      instruments issued by Banks,Public Sector Units (PSUs) & Public Financial Institutions
+      (PFIs).The Scheme shall endeavor to generate optimum returns with low credit
+      risk.There is no assurance that the investment objective of the Scheme will
+      be achieved.
+  scheme_name: Axis Banking and PSU Debt Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '0.36'
+    value: 0.36%
+120447:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 83
+    source_line: 336.40Cr.
+    value: 336.40Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 83
+    source_line: CRISIL Dynamic Gilt Index
+    value: CRISIL Dynamic Gilt Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 84
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 83
+    source_line: FUND MANAGER
+    value:
+    - Mr. Sachin Jain Net
+    - Mr. Devang Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 83
+    source_line: 23rd January, 2012
+    value: 23rd January, 2012
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 83
+    source_line: Investment Objective
+    value: The Scheme will aim to generate credit risk-free returns through investments
+      in sovereign securities issued by the Central Government and/or State Government.
+      There is no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Gilt Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.46'
+    value: 0.46%
+120451:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 77
+    source_line: 969.27Cr.
+    value: 969.27Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 77
+    source_line: NIFTY Composite Debt Index A-III
+    value: NIFTY Composite Debt Index A-III
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 78
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 77
+    source_line: FUND MANAGER
+    value:
+    - Mr. Hardik Shah
+    - Mr. Devang Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 77
+    source_line: 27th April, 2011
+    value: 27th April, 2011
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 77
+    source_line: Investment Objective
+    value: The scheme will endeavor to generate optimal returns while maintaining
+      liquidity through active management of a portfolio of debt and money market
+      instruments. There is no assurance that the investment objective of the Scheme
+      will be achieved.
+  scheme_name: Axis Dynamic Term Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '0.34'
+    value: 0.34%
+120465:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 31st august, 2026
+    page: 6
+    source_line: 31,375.66Cr.
+    value: 31,375.66Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 6
+    source_line: BSE 200, BSE 500, 10-Year G-sec.
+    value: BSE 200, BSE 500, 10-Year G-sec.
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 6
+    source_line: EXIT LOAD
+    value: Exit load is charged at the time an investor redeems the units of a mutual
+      fund. The exit load is deducted from the prevailing NAV at the time of redemption.
+      For instance, if the NAV is ₹100 and the exit load is 1%, the redemption price
+      would be ₹99 Per Unit. YEILD TO MATURITY The Yield to Maturity or the YTM is
+      the rate of return anticipated on a bond if held until maturity. YTM is expressed
+      as an annual rate. The YTM factors in the bond’s current market price, par value,
+      coupon interest rate and time to
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 6
+    source_line: FUND MANAGER
+    value:
+    - Ms. Krishnaa
+    - Mr. Shreyash Devalkar
+    - Mr. Jayesh Sundar
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OF ALLOTMENT
+    page: 6
+    source_line: 5th January, 2010
+    value: 5th January, 2010
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 6
+    source_line: Investment Objective
+    value: To achieve long term capital appreciation by investing in a diversified
+      portfolio predominantly consisting of equity and equity related securities of
+      Large cap companies including derivatives. There is no assurance that the investment
+      objective of the Scheme will be achieved.
+  min_sip:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: SIP
+    page: 6
+    source_line: deposit. For instance, an investor may opt for an SIP that invests  ₹500
+    value: ₹500
+  scheme_name: Axis Large Cap Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '0.94'
+    value: 0.94%
+120468:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 9
+    source_line: 10,476.42Cr.
+    value: 10,476.42Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 9
+    source_line: Nifty 500 TRI
+    value: Nifty 500 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 9
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 12 months from the date of allotment,For
+      10% of investments: Nil.For remaining'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 9
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal
+    - Ms. Krishnaa
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 9
+    source_line: 29th June, 2012
+    value: 29th June, 2012
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 9
+    source_line: Investment Objective
+    value: To generate long term capital appreciation by investing in a concentrated
+      portfolio of equity & equity related instruments of up to 30 companies.There
+      is no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Focused Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '1.05'
+    value: 1.05%
+120473:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 119
+    source_line: 3,133.74Cr.
+    value: 3,133.74Cr.
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 119
+    source_line: 'Exit Load:'
+    value: Exit Load of 1% is payable if Units are redeemed /
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 119
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal Current
+    - Mr. Aditya Pagaria
+    - Mr. Pratik Tibrewal
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 119
+    source_line: 20th October 2011
+    value: 20th October 2011
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 119
+    source_line: Investment Objective
+    value: To generate returns that closely correspond to returns generated by Axis
+      Gold ETF.There is no assurance that the investment objective of the Scheme will
+      be achieved.
+  scheme_name: Axis Gold Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.30'
+    value: 0.30%
+120475:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 79
+    source_line: 1,972.32Cr.
+    value: 1,972.32Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 79
+    source_line: NIFTY Medium Duration Debt Index A-III (AMFI
+    value: NIFTY Medium Duration Debt Index A-III (AMFI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 80
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 79
+    source_line: FUND MANAGER
+    value:
+    - Mr. Sachin Jain
+    - Mr. Akhil Thakker
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 79
+    source_line: 28th March, 2012
+    value: 28th March, 2012
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 79
+    source_line: Investment Objective
+    value: The scheme will endeavor to generate optimal returns in the medium term
+      while maintaining liquidity of the portfolio by investing in debt and money
+      market instruments. There is no assurance that the investment objective of the
+      Scheme will be achieved.
+  scheme_name: Axis Medium Term Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.71'
+    value: 0.71%
+120480:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 95
+    source_line: 217.15Cr.
+    value: 217.15Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 95
+    source_line: NIFTY 50 Hybrid Composite Debt 15:85 Index
+    value: NIFTY 50 Hybrid Composite Debt 15:85 Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 96
+    source_line: 'Exit Load:'
+    value: If redeemed/switch out within 1 month from the date of allotment
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 95
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal Grand
+    - Mr. Sachin Jain
+    - Mr. Jayesh Sundar
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 95
+    source_line: 16th July 2010
+    value: 16th July 2010
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 95
+    source_line: Investment Objective
+    value: The Scheme seeks to generate regular income through investments in debt
+      & money market instruments, along with capital appreciation through limited
+      exposure to equity and equity related instruments.There is no assurance that
+      the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Conservative Hybrid Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '1.16'
+    value: 1.16%
+120503:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 10
+    source_line: 30,269.11Cr.
+    value: 30,269.11Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 10
+    source_line: Nifty 500 TRI
+    value: Nifty 500 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 10
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 10
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal Company
+    - Mr. Ashish Naik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 10
+    source_line: 29th December, 2009
+    value: 29th December, 2009
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 10
+    source_line: Investment Objective
+    value: The investment objective of the Scheme is to generate income and long-term
+      capital appreciation from a diversified portfolio of predominantly equity and
+      equity-related Securities.There is no assurance that the investment objective
+      of the Scheme will be achieved.
+  scheme_name: Axis ELSS- Tax Saver Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 141
+    source_line: '1.06'
+    value: 1.06%
+120505:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 14
+    source_line: 33,527.80Cr.
+    value: 33,527.80Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 14
+    source_line: BSE Midcap 150 TRI
+    value: BSE Midcap 150 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 14
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 3 months from the date of allotment:
+      a) For 10% of investments: NIL b) For'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 14
+    source_line: FUND MANAGER
+    value:
+    - Ms. Krishnaa
+    - Mr. Pratik Tibrewal
+    - Mr. Nitin Arora
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 14
+    source_line: 18th February, 2011
+    value: 18th February, 2011
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 14
+    source_line: Investment Objective
+    value: To achieve long term capital appreciation by investing predominantly in
+      equity & equity related instruments of Mid Cap companies.There is no assurance
+      that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Midcap Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.84'
+    value: 0.84%
+120510:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 73
+    source_line: 7,424.52Cr.
+    value: 7,424.52Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 73
+    source_line: NIFTY Short Duration Debt Index A-II
+    value: NIFTY Short Duration Debt Index A-II
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 74
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 73
+    source_line: FUND MANAGER
+    value:
+    - Mr. Aditya Pagaria Certificate
+    - Mr. Devang Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 73
+    source_line: 22nd January, 2010
+    value: 22nd January, 2010
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 73
+    source_line: Investment Objective
+    value: To generate stable returns with a low risk strategy while maintaining liquidity
+      through a portfolio comprising of debt and money market instruments. There is
+      no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Short Term Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 141
+    source_line: '0.40'
+    value: 0.40%
+120513:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 65
+    source_line: 4,563.39Cr.
+    value: 4,563.39Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 65
+    source_line: NIFTY Low Duration Debt Index A-I
+    value: NIFTY Low Duration Debt Index A-I
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 66
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 65
+    source_line: FUND MANAGER
+    value:
+    - Mr. Aditya Pagaria
+    - Mr. Devang Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 65
+    source_line: 9th October, 2009
+    value: 9th October, 2009
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 65
+    source_line: Investment Objective
+    value: An open ended debt scheme investing in instruments such that the Macaulay
+      duration of the portfolio is between 6 months to 12 months. A relatively high
+      interest rate risk and moderate credit risk. There can be no assurance that
+      the investment objective of the scheme will be achieved.
+  scheme_name: Axis Ultra Short to Short Term Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 141
+    source_line: '0.37'
+    value: 0.37%
+120524:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 99
+    source_line: 2,616.47Cr.
+    value: 2,616.47Cr.
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 100
+    source_line: 'Exit Load:'
+    value: If redeemed/switch out within 12 months from the date of allotment
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 99
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik
+    - Ms. Krishnaa Alkem Laboratories
+    - Mr. Devang
+    - Mr. Hardik
+    - Mr. Aditya
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 99
+    source_line: 23rd August 2010
+    value: 23rd August 2010
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 99
+    source_line: Investment Objective
+    value: The Scheme seeks to generate long term capital appreciation by investing
+      in a diversified portfolio of equity and equity related instruments, debt and
+      money market instruments, Exchange Traded Commodity Derivatives/Units of Gold
+      ETFs, Silver ETF & units of REITs/InvITs.There is no assurance that the investment
+      objective of the Scheme will be achieved.
+  scheme_name: Axis Multi Asset Allocation Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 141
+    source_line: '1.23'
+    value: 1.23%
+122639:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on September 30, 2026
+    page: 2
+    source_line: '` 1,45,070.50 Crores'
+    value: ₹ 1,45,070.50 Crores
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 2
+    source_line: 'Benchmark Name:'
+    value: NIFTY 500 (TRI)
+  docs:
+  - ppfas_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 2
+    source_line: 'Exit Load: In respect of each purchase /'
+    value: 'In respect of each purchase / switch-in of Units, 10% of the units (“the
+      limit”) may be redeemed without any exit load from the date of allotment. Any
+      redemption or switch-out in excess of the limit shall be subject to the following
+      exit load: 2.00% if the investment is redeemed on or before 365 days from the
+      date of allotment of units.'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 2
+    source_line: 'Name of the Fund Managers:'
+    value:
+    - Mr. Rajeev Thakkar
+    - Mr. Raunak Onkar
+    - Mr. Raj Mehta
+    - Mr. Rukun Tarachandani
+    - Mr. Tejas Soman
+    - Ms. Mansi Kariya
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Date of Inception / Allotment
+    page: 2
+    source_line: May 24, 2013
+    value: May 24, 2013
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 2
+    source_line: Investment Objective
+    value: to seek to generate long-term capital growth from an actively managed portfolio
+      primarily of equity and Equity Related Securities. Scheme shall be investing
+      in Indian equities, foreign equities and related instruments and debt securities.
+      However, there is no assurance that the investment objective of the Scheme will
+      be achieved
+  manager_tenure_source: Mr. Rajeev Thakkar, managing since Since Inception (ppfas_fs_2026_09
+    p.2)
+  manager_tenure_years: 13.4
+  min_sip:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: 'Monthly SIP:  ` 1,000'
+    page: 2
+    source_line: 'Monthly SIP:  ` 1,000'
+    value: ₹ 1,000
+  riskometer:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 2
+    source_line: risk of the scheme is very high
+    value: Very High risk
+  scheme_name: Parag Parikh Flexi Cap Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Base Expense Ratio (As on last business day of the month)
+    page: 2
+    source_line: 'Direct Plan:'
+    value: 0.53%
+123693:
+  aum:
+    doc_date: '2026-07-31'
+    doc_id: kotak_bpsu_2026_07
+    doc_type: factsheet
+    label: AUM
+    page: 1
+    source_line: '`4,991.20 crs'
+    value: ₹4,991.20 crs
+  benchmark:
+    doc_date: '2026-07-31'
+    doc_id: kotak_bpsu_2026_07
+    doc_type: factsheet
+    label: Benchmark
+    page: 1
+    source_line: 'Benchmark:'
+    value: CRISIL Banking & PSU Debt A-II Index
+  docs:
+  - kotak_bpsu_2026_07
+  exit_load:
+    doc_date: '2026-07-31'
+    doc_id: kotak_bpsu_2026_07
+    doc_type: factsheet
+    label: Exit Load
+    page: 1
+    source_line: 'Exit Load:  Nil. (applicable for all plans)'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-07-31'
+    doc_id: kotak_bpsu_2026_07
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 1
+    source_line: 'Fund Manager*: Mr. Deepak Agrawal &'
+    value:
+    - Mr. Deepak Agrawal
+  inception_date:
+    doc_date: '2026-07-31'
+    doc_id: kotak_bpsu_2026_07
+    doc_type: factsheet
+    label: Allotment Date
+    page: 1
+    source_line: 'Allotment Date:  December 29,1998'
+    value: December 29,1998
+  investment_objective:
+    doc_date: '2026-07-31'
+    doc_id: kotak_bpsu_2026_07
+    doc_type: factsheet
+    label: Investment Objective
+    page: 1
+    source_line: Investment Objective
+    value: To generate income by predominantly investing in debt & money market securities
+      issued by Banks, Public Sector Undertaking (PSUs), Public Financial Institutions
+      (PFI), Municipal Bonds and Reverse repos in such securities, sovereign securities
+      issued by the Central Government and State Governments, and / or any security
+      unconditionally guaranteed by the Govt. of India. There is no assurance that
+      or guarantee that the investment objective of the scheme will be achieved.
+  min_sip:
+    doc_date: '2026-07-31'
+    doc_id: kotak_bpsu_2026_07
+    doc_type: factsheet
+    label: Systematic Investment Plan (SIP)
+    page: 1
+    source_line: '`100 and any amount thereafter'
+    value: ₹100
+  riskometer:
+    doc_date: '2026-07-31'
+    doc_id: kotak_bpsu_2026_07
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 2
+    source_line: risk of the scheme is Moderate
+    value: Moderate risk
+  scheme_name: Kotak Banking and PSU Debt Fund
+  ter_direct:
+    doc_date: '2026-07-31'
+    doc_id: kotak_bpsu_2026_07
+    doc_type: factsheet
+    label: Expense Ratio
+    page: 1
+    source_line: 'Direct Plan:'
+    value: 0.40%
+125354:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 16
+    source_line: 30,677.53Cr.
+    value: 30,677.53Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 16
+    source_line: Nifty Smallcap 250 TRI
+    value: Nifty Smallcap 250 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 16
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 12 months from the date of allotment:For
+      10% of investments: NIL.For'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 16
+    source_line: FUND MANAGER
+    value:
+    - Ms. Krishnaa
+    - Mr. Pratik Kirloskar Oil
+    - Mr. Mayank Hyanki
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 16
+    source_line: 29th November, 2013
+    value: 29th November, 2013
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 16
+    source_line: Investment Objective
+    value: To generate long-term capital appreciation from a diversified portfolio
+      of predominantly equity & equity related instruments of small cap companies.
+      There is no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Small Cap Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.72'
+    value: 0.72%
+130314:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 75
+    source_line: 378.33Cr.
+    value: 378.33Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 75
+    source_line: CRISIL Credit Risk Debt B-II Index
+    value: CRISIL Credit Risk Debt B-II Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 76
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 1 month from the date of allotment:
+      a) For 10% of investment: Nil. b) For remaining investment: 1%. If'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 75
+    source_line: FUND MANAGER
+    value:
+    - Mr. Akhil Thakker Aditya
+    - Mr. Devang Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 75
+    source_line: 15th July, 2014
+    value: 15th July, 2014
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 75
+    source_line: Investment Objective
+    value: To generate stable returns by investing in debt & money market instruments
+      across the yield curve & credit spectrum.There is no assurance that the investment
+      objective of the Scheme will be achieved.
+  scheme_name: Axis Credit Risk Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.82'
+    value: 0.82%
+130773:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 107
+    source_line: 10,167.62Cr.
+    value: 10,167.62Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 107
+    source_line: Nifty 50 Arbitrage Index
+    value: Nifty 50 Arbitrage Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 108
+    source_line: 'Exit Load:'
+    value: 'If redeemed/switched out within 15 days from the date of investment/allotment:
+      0.25%. If redeemed/switched out after 15 days from the date of'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 107
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal
+    - Mr. Sachin Jain
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 107
+    source_line: 14th August 2014
+    value: 14th August 2014
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 107
+    source_line: Investment Objective
+    value: To generate income through investments predominantly in low volatility
+      absolute return strategies that take advantage of opportunities in the cash
+      and the derivative segments of the equity markets including the arbitrage opportunities
+      available within the derivative segment, by using other derivative based strategies.
+      There is no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Arbitrage Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '1.41'
+    value: 1.41%
+133791:
+  aum:
+    doc_date: '2026-07-31'
+    doc_id: kotak_cbf_2026_07
+    doc_type: factsheet
+    label: AUM
+    page: 1
+    source_line: '`15,170.62 crs'
+    value: ₹15,170.62 crs
+  benchmark:
+    doc_date: '2026-07-31'
+    doc_id: kotak_cbf_2026_07
+    doc_type: factsheet
+    label: Benchmark
+    page: 1
+    source_line: 'Benchmark:'
+    value: Nifty Corporate Bond Index A-II
+  docs:
+  - kotak_cbf_2026_07
+  exit_load:
+    doc_date: '2026-07-31'
+    doc_id: kotak_cbf_2026_07
+    doc_type: factsheet
+    label: Exit Load
+    page: 1
+    source_line: 'Exit Load:  Nil. (applicable for all plans)'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-07-31'
+    doc_id: kotak_cbf_2026_07
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 1
+    source_line: 'Fund Manager*:  Mr. Deepak Agrawal &'
+    value:
+    - Mr. Deepak Agrawal
+  inception_date:
+    doc_date: '2026-07-31'
+    doc_id: kotak_cbf_2026_07
+    doc_type: factsheet
+    label: Scheme Inception
+    page: 1
+    source_line: 'Scheme Inception : - September 21, 2007. The returns are calculated
+      by XIRR approach assuming investment of `10,000/- on the 1st working day of
+      every month. Since Inception returns are assumed to be starting from the inception
+      date of the Scheme and calculated accordingly. XIRR'
+    value: September 21, 2007
+  investment_objective:
+    doc_date: '2026-07-31'
+    doc_id: kotak_cbf_2026_07
+    doc_type: factsheet
+    label: Investment Objective
+    page: 1
+    source_line: Investment Objective
+    value: The investment objective of the scheme is to generate income by investing
+      in debt /and money market securities across the yield curve and predominantly
+      in AA+ and above rated corporate securities. The scheme would also seek to maintain
+      reasonable liquidity within the fund. There is no assurance or guarantee that
+      the investment objective of the scheme will be achieved.
+  min_sip:
+    doc_date: '2026-07-31'
+    doc_id: kotak_cbf_2026_07
+    doc_type: factsheet
+    label: Systematic Investment Plan (SIP)
+    page: 1
+    source_line: '`100 and any amount thereafter'
+    value: ₹100
+  riskometer:
+    doc_date: '2026-07-31'
+    doc_id: kotak_cbf_2026_07
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 1
+    source_line: risk of the scheme is Moderate
+    value: Moderate risk
+  scheme_name: Kotak Corporate Bond Fund
+  ter_direct:
+    doc_date: '2026-07-31'
+    doc_id: kotak_cbf_2026_07
+    doc_type: factsheet
+    label: Expense Ratio
+    page: 1
+    source_line: 'Direct Plan:'
+    value: 0.37%
+135120:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 97
+    source_line: 854.90Cr.
+    value: 854.90Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 97
+    source_line: NIFTY Equity Savings Index
+    value: NIFTY Equity Savings Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 98
+    source_line: 'Exit Load:'
+    value: 'If redeemed/switch out within 1 month from the date of allotment - For
+      10% of investment : Nil - For remaining investment : 1% If redeemed/switch out'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 97
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Embassy Office
+    - Mr. Devang Shah
+    - Mr. Hardik Shah
+    - Ms. Krishnaa
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 97
+    source_line: 14th August 2015
+    value: 14th August 2015
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 97
+    source_line: Investment Objective
+    value: The investment objective of the scheme is to provide capital appreciation
+      and income distribution to the investors by using equity and equity related
+      instruments, arbitrage opportunities, and investments in debt and money market
+      instruments.There is no assurance that the investment objective of the Scheme
+      will be achieved.
+  scheme_name: Axis Equity Savings Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '1.58'
+    value: 1.58%
+135762:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 103
+    source_line: 862.61Cr.
+    value: 862.61Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 103
+    source_line: NIFTY 50 Hybrid Composite Debt 65:35 Index
+    value: NIFTY 50 Hybrid Composite Debt 65:35 Index
+  docs:
+  - axis_fs_2026_09
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 103
+    source_line: FUND MANAGER
+    value:
+    - Ms. Krishnaa
+    - Mr. Devang Shah
+    - Mr. Hardik Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 103
+    source_line: 8th December 2015
+    value: 8th December 2015
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 103
+    source_line: Investment Objective
+    value: To generate income by investing in debt & money market instruments along
+      with long-term capital appreciation through investments in equity & equity related
+      instruments.There is no assurance that the investment objective of the Scheme
+      will be achieved.
+  scheme_name: Axis Children's Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '1.49'
+    value: 1.49%
+135764:
+  docs:
+  - axis_fs_2026_09
+  scheme_name: Axis Children's Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '1.49'
+    value: 1.49%
+141588:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 69
+    source_line: 7,453.33Cr.
+    value: 7,453.33Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 69
+    source_line: NIFTY Corporate Bond Index A-II
+    value: NIFTY Corporate Bond Index A-II
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 70
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 69
+    source_line: FUND MANAGER
+    value:
+    - Mr. Hardik Shah
+    - Mr. Devang Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 69
+    source_line: 13th July, 2017
+    value: 13th July, 2017
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 69
+    source_line: Investment Objective
+    value: The Scheme seeks to provide steady income and capital appreciation by investing
+      in corporate debt. There is no assurance that the investment objective of the
+      Scheme will be achieved.
+  scheme_name: AXIS Corporate Bond Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '0.36'
+    value: 0.36%
+141642:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 105
+    source_line: 3,651.14Cr.
+    value: 3,651.14Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 105
+    source_line: NIFTY 50 Hybrid Composite Debt 50:50 Index
+    value: NIFTY 50 Hybrid Composite Debt 50:50 Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 106
+    source_line: 'Exit Load:'
+    value: If redeemed / switched-out within 12 months from the date of allotment,For
+      10% of
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 105
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Corporate Bond
+    - Mr. Devang Shah
+    - Mr. Hardik Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 105
+    source_line: 1st August 2017
+    value: 1st August 2017
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 105
+    source_line: Investment Objective
+    value: To achieve the dual objective of capital appreciation by investing in a
+      portfolio of equity related instruments and generating income through investments
+      in debt and money market instruments. It also aims to manage risk through active
+      asset allocation.There is no assurance that the investment objective of the
+      Scheme will be achieved.
+  scheme_name: Axis Balanced Advantage Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '1.07'
+    value: 1.07%
+141925:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 12
+    source_line: 13,241.73Cr.
+    value: 13,241.73Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 12
+    source_line: Nifty 500 TRI
+    value: Nifty 500 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 12
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 12
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal
+    - Ms. Krishnaa
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 12
+    source_line: 20th November, 2017
+    value: 20th November, 2017
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 12
+    source_line: Investment Objective
+    value: To generate long term capital appreciation by investing in a dynamic mix
+      of equity and equity related instruments across market capitalizations.There
+      is no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Flexi Cap Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.85'
+    value: 0.85%
+143269:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on September 30, 2026
+    page: 24
+    source_line: '` 5,228.31 Crores'
+    value: ₹ 5,228.31 Crores
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 24
+    source_line: 'Benchmark Name:'
+    value: CRISIL Liquid Debt A-I Index
+  docs:
+  - ppfas_fs_2026_09
+  - ppfas_liquid_kim
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 24
+    source_line: 'Name of the Fund Managers:'
+    value:
+    - Mr. Tejas Soman
+    - Ms. Mansi Kariya
+    - Ms. Aishwarya Dhar
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Date of Inception / Allotment
+    page: 24
+    source_line: May 11, 2018
+    value: May 11, 2018
+  investment_objective:
+    doc_date: '2025-11-27'
+    doc_id: ppfas_liquid_kim
+    doc_type: KIM
+    label: Investment Objective
+    page: 2
+    source_line: Investment Objective
+    value: The primary investment objective of the Scheme is to deliver reasonable
+      market related returns with lower risk and high liquidity through judicious
+      investments in money market and debt instruments. However, there is no assurance
+      that the investment objective of the scheme will be achieved
+  manager_tenure_source: Ms. Mansi Kariya, managing since December 22, 2023 (ppfas_fs_2026_09
+    p.24)
+  manager_tenure_years: 2.8
+  min_sip:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: 'Monthly SIP:  ` 1,000'
+    page: 24
+    source_line: 'Monthly SIP:  ` 1,000'
+    value: ₹ 1,000
+  riskometer:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 24
+    source_line: risk of the scheme is low to moderate
+    value: Low To Moderate risk
+  scheme_name: Parag Parikh Liquid Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Base Expense Ratio (As on last business day of the month)
+    page: 24
+    source_line: 'Direct Plan:'
+    value: 0.09%
+144394:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 101
+    source_line: 1,405.96Cr.
+    value: 1,405.96Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 101
+    source_line: CRISIL Hybrid 35+65 - Aggressive Index
+    value: CRISIL Hybrid 35+65 - Aggressive Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 102
+    source_line: 'Exit Load:'
+    value: 'If redeemed/switched out on or before 12 months from the date of allotment:For
+      10% of investment: Nil.For remaining investment: 1%.If'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 101
+    source_line: FUND MANAGER
+    value:
+    - Ms. Krishnaa
+    - Mr. Pratik Varun Beverages
+    - Mr. Devang
+    - Mr. Aditya
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 101
+    source_line: 9th August 2018
+    value: 9th August 2018
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 101
+    source_line: Investment Objective
+    value: To generate long term capital appreciation by investing predominantly in
+      Equity and Equity related Instruments along with current income through limited
+      investments in debt Instruments and money market instruments. There is no assurance
+      that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Aggressive Hybrid Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '1.19'
+    value: 1.19%
+144754:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 61
+    source_line: 4,996.13Cr.
+    value: 4,996.13Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 61
+    source_line: NIFTY Ultra Short Duration Debt Index A-I
+    value: NIFTY Ultra Short Duration Debt Index A-I
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 62
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 61
+    source_line: FUND MANAGER
+    value:
+    - Mr. Hardik Shah
+    - Mr. Sachin Jain
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 61
+    source_line: 10th September, 2018
+    value: 10th September, 2018
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 61
+    source_line: Investment Objective
+    value: The investment objective of the Scheme is to generate regular income and
+      capital appreciation by investing in a portfolio of short term debt and money
+      market instruments with relatively lower interest rate risk such that Macaulay
+      duration of the portfolio is between 3 months and 6 months.There is no assurance
+      that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Ultra Short Term Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 141
+    source_line: '0.36'
+    value: 0.36%
+145110:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 11
+    source_line: 16,438.30Cr.
+    value: 16,438.30Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 11
+    source_line: NIFTY Large Midcap 250 TRI
+    value: NIFTY Large Midcap 250 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 11
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 11
+    source_line: FUND MANAGER
+    value:
+    - Ms. Krishnaa
+    - Mr. Pratik Coforge
+    - Mr. Mayank Hyanki
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 11
+    source_line: 22nd October, 2018
+    value: 22nd October, 2018
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 11
+    source_line: Investment Objective
+    value: To generate long term capital appreciation by investing in a diversified
+      portfolio of equity & equity related instruments both in India as well as overseas.There
+      is no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Large & Mid Cap Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.83'
+    value: 0.83%
+146675:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 57
+    source_line: 10,854.78Cr.
+    value: 10,854.78Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 57
+    source_line: NIFTY 1D Rate Index
+    value: NIFTY 1D Rate Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 58
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 57
+    source_line: FUND MANAGER
+    value:
+    - Mr. Hardik Satra
+    - Mr. Sachin Jain
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 57
+    source_line: 15th March, 2019
+    value: 15th March, 2019
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 57
+    source_line: Investment Objective
+    value: The investment objective of the Scheme is to provide reasonable returns
+      commensurate with very low interest rate risk and providing a high level of
+      liquidity, through investments made primarily in overnight securities having
+      maturity/residual maturity of 1 business day.There is no assurance that the
+      investment objective of the Scheme will be achieved.
+  scheme_name: Axis Overnight Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.09'
+    value: 0.09%
+147481:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on September 30, 2026
+    page: 6
+    source_line: '` 5,400.57 Crores'
+    value: ₹ 5,400.57 Crores
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 6
+    source_line: 'Benchmark Name:'
+    value: NIFTY 500 (TRI)
+  docs:
+  - ppfas_fs_2026_09
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 6
+    source_line: 'Name of the Fund Managers:'
+    value:
+    - Mr. Rajeev Thakkar
+    - Mr. Raunak Onkar
+    - Mr. Raj Mehta
+    - Mr. Rukun Tarachandani
+    - Mr. Tejas Soman
+    - Ms. Aishwarya Dhar
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Date of Inception / Allotment
+    page: 6
+    source_line: July 24, 2019
+    value: July 24, 2019
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 6
+    source_line: Investment Objective
+    value: to generate long-term capital appreciation through a diversified portfolio
+      of equity and equity related instruments. (80% of total assets in accordance
+      with Equity Linked Saving Scheme, 2005 notified by Ministry of Finance) However,
+      there can be no assurance or guarantee that the investment objective of the
+      Scheme would be achieved.
+  manager_tenure_source: Mr. Rajeev Thakkar, managing since Since Inception (ppfas_fs_2026_09
+    p.6)
+  manager_tenure_years: 7.2
+  min_sip:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: SIP Amount
+    page: 6
+    source_line: 'Monthly SIP:  ` 1,000'
+    value: ₹ 1,000
+  riskometer:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 6
+    source_line: risk of the scheme is very high
+    value: Very High risk
+  scheme_name: Parag Parikh ELSS Tax Saver Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Base Expense Ratio (As on last business day of the month)
+    page: 6
+    source_line: 'Direct Plan:'
+    value: 0.54%
+147567:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 67
+    source_line: 19,012.30Cr.
+    value: 19,012.30Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 67
+    source_line: NIFTY Money Market Index A-I
+    value: NIFTY Money Market Index A-I
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 68
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 67
+    source_line: FUND MANAGER
+    value:
+    - Mr. Sachin Jain Godrej
+    - Mr. Aditya Pagaria
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 67
+    source_line: 6th August 2019
+    value: 6th August 2019
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 67
+    source_line: Investment Objective
+    value: To generate regular income through investment in a portfolio comprising
+      of money market instruments.There is no assurance that the investment objective
+      of the Scheme will be achieved.
+  scheme_name: Axis Money Market Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.18'
+    value: 0.18%
+147666:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 33
+    source_line: 1,989.03Cr.
+    value: 1,989.03Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 33
+    source_line: NIFTY 100 TRI
+    value: NIFTY 100 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 33
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 33
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam Maruti
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 33
+    source_line: 18th October, 2019
+    value: 18th October, 2019
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 33
+    source_line: Investment Objective
+    value: To provide returns before expenses that closely corresponds to the total
+      returns of the NIFTY 100 TRI subject to tracking errors. There is no assurance
+      that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Nifty 100 Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.25'
+    value: 0.25%
+147825:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 109
+    source_line: 665.98Cr.
+    value: 665.98Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 109
+    source_line: CRISIL Hybrid 25+75 - Aggressive Index
+    value: CRISIL Hybrid 25+75 - Aggressive Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 110
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 109
+    source_line: FUND MANAGER
+    value:
+    - Mr. Hardik Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 109
+    source_line: 20th December 2019
+    value: 20th December 2019
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 109
+    source_line: Investment Objective
+    value: The investment objective of the Investment Plan(s) under the Scheme is
+      to provide long-term capital appreciation / income by investing in a mix of
+      equity, debt, and other instruments to help investors meet their retirement
+      goals. There is no assurance that the investment objective of the Scheme will
+      be achieved.
+  scheme_name: Axis Retirement Fund - Aggressive Plan
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '1.27'
+    value: 1.27%
+147826:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 111
+    source_line: 268.84Cr.
+    value: 268.84Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 111
+    source_line: CRISIL Hybrid 35+65 - Aggressive Index
+    value: CRISIL Hybrid 35+65 - Aggressive Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 112
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 111
+    source_line: FUND MANAGER
+    value:
+    - Mr. Hardik Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 111
+    source_line: 20th December 2019
+    value: 20th December 2019
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 111
+    source_line: Investment Objective
+    value: The investment objective of the Investment Plan(s) under the Scheme is
+      to provide long-term capital appreciation / income by investing in a mix of
+      equity, debt and other instruments to help investors meet their retirement goals.
+      There is no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Retirement Fund - Dynamic Plan
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '1.35'
+    value: 1.35%
+147830:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 113
+    source_line: 44.70Cr.
+    value: 44.70Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 113
+    source_line: CRISIL Hybrid 75+25 - Conservative Index
+    value: CRISIL Hybrid 75+25 - Conservative Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 114
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 113
+    source_line: FUND MANAGER
+    value:
+    - Mr. Hardik Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 113
+    source_line: 20th December 2019
+    value: 20th December 2019
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 113
+    source_line: Investment Objective
+    value: The investment objective of the Investment Plan(s) under the Scheme is
+      to provide long-term capital appreciation / income by investing in a mix of
+      equity, debt and other instruments to help investors meet their retirement goals.
+      There is no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Retirement Fund - Conservative Plan
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '1.27'
+    value: 1.27%
+147889:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 115
+    source_line: 2,222.05Cr.
+    value: 2,222.05Cr.
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 115
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 115
+    source_line: FUND MANAGER
+    value:
+    - Ms. Anagha Darade Grand
+    - Mr. Hardik Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 115
+    source_line: 28th January 2020
+    value: 28th January 2020
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 115
+    source_line: Investment Objective
+    value: To generate optimal returns over medium term by investing primarily in
+      active and pssive debt oriented mutual fund schemes and arbitrage funds.There
+      is no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Income Plus Arbitrage Omni FOF
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '0.06'
+    value: 0.06%
+147928:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 17
+    source_line: 993.24Cr.
+    value: 993.24Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 17
+    source_line: Nifty 100 ESG TRI
+    value: Nifty 100 ESG TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 17
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 12 months - For 10% of investment: Nil.For
+      remaining investment: 1%.If'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 17
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal
+    - Ms. Krishnaa
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 17
+    source_line: 12th February, 2020
+    value: 12th February, 2020
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 17
+    source_line: Investment Objective
+    value: To generate long term capital appreciation by investing in a diversified
+      portfolio of companies demonstrating sustainable practices across Environmental,
+      Social and Governance (ESG) parameters using an ESG-Integration approach. There
+      is no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis ESG Integration Strategy Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '1.84'
+    value: 1.84%
+148485:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 52
+    source_line: 2,485.86Cr.
+    value: 2,485.86Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 52
+    source_line: MSCI World (Net TRI)
+    value: MSCI World (Net TRI)
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 52
+    source_line: 'Exit Load:'
+    value: 'If redeemed/switched - out within 12 months from the date of allotment:For
+      10% of investment: Nil.For'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 52
+    source_line: FUND MANAGER
+    value:
+    - Ms. Krishnaa
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 52
+    source_line: 24th September, 2020
+    value: 24th September, 2020
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 52
+    source_line: Investment Objective
+    value: To provide long term capital appreciation by predominantly investing in
+      Schroder International Selection Fund Global Equity Alpha, a fund that aims
+      to provide capital growth by investing in equity and equity related securities
+      of companies worldwide. The Scheme may also invest a part of corpus in debt,
+      money market instruments and / or units of liquid schemes in order to meet liquidity
+      requirements from time to time. There is no assurance that the investmentobjectiveof
+      the Scheme willbe achieved.
+  scheme_name: Axis Global Equity Alpha Fund of Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.80'
+    value: 0.80%
+148634:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 15
+    source_line: 1,345.33Cr.
+    value: 1,345.33Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 15
+    source_line: Nifty 500 TRI
+    value: Nifty 500 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 15
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 12 months from the date of allotment:
+      a) For 20% of investments: Nil. b) For'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 15
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal Neogen
+    - Ms. Krishnaa
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 15
+    source_line: 24th December, 2020
+    value: 24th December, 2020
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 15
+    source_line: Investment Objective
+    value: To generate long term capital appreciation by investing in equity & equity
+      related securities of companies that are benefiting from innovative change (innovators,
+      enablers, adaptors) There is no assurance that the investment objective of the
+      Scheme will be achieved.
+  scheme_name: Axis Innovation Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 141
+    source_line: '1.35'
+    value: 1.35%
+148699:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 53
+    source_line: 3,987.55Cr.
+    value: 3,987.55Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 53
+    source_line: MSCI GOLDEN
+    value: MSCI GOLDEN
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 53
+    source_line: 'Exit Load:'
+    value: If redeemed / switched-out within 12 months from the date of allotment,
+      For 10% of investment - Nil For
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 53
+    source_line: FUND MANAGER
+    value:
+    - Ms. Krishnaa
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 53
+    source_line: 10th February, 2021
+    value: 10th February, 2021
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 53
+    source_line: Investment Objective
+    value: To provide long term capital appreciation by predominatingly investing
+      in units of Schroder International Selection Fund Greater China, a fund that
+      aims to provide capital growth by investing in equity and equity relatedsecuritiesof
+      Peoples Republic ofChina, HongKong SARand Taiwan companies.The Scheme may alsoinvesta
+      partof itscorpus indebt, money marketinstrumentsand / orunits of liquidschemes
+      in order to meet liquidity requirements from timeto time.Thereisno assurance
+      that the investmentobjectiveofthe Scheme willbe achieved.
+  scheme_name: Axis Greater China Equity Fund of Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.57'
+    value: 0.57%
+148954:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 54
+    source_line: 929.11Cr.
+    value: 929.11Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 54
+    source_line: MSCI AC World Net
+    value: MSCI AC World Net
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 54
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 12 months from the date of allotment
+      -For 10% of investment: Nil.For'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 54
+    source_line: FUND MANAGER
+    value:
+    - Ms. Krishnaa
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 54
+    source_line: 28th May, 2021
+    value: 28th May, 2021
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 54
+    source_line: Investment Objective
+    value: To provide long term capital appreciation by predominantly investing in
+      units of Schroder International Selection Fund Global innovation, an equity
+      fund that aims to provide capital growth by investing companies worldwide which
+      benefit from disruptive innovation and to invest a part of corpus in debt money
+      market instruments and or units of liquid schemes in order to meet liquidity
+      requirements from time to time. There is no assurance that the investmentobjectiveofthe
+      Scheme willbe achieved.
+  scheme_name: Axis Global Innovation Fund of Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.85'
+    value: 0.85%
+148958:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on September 30, 2026
+    page: 17
+    source_line: '` 3,453.72 Crores'
+    value: ₹ 3,453.72 Crores
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 17
+    source_line: 'Benchmark Name:'
+    value: CRISIL Hybrid 85+15 Conservative
+  docs:
+  - ppfas_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 17
+    source_line: 'Exit Load: In respect of each purchase'
+    value: 'In respect of each purchase / switch-in of Units, 10% of the units (“the
+      limit”) may be redeemed without any exit load from the date of allotment. Any
+      redemption or switch-out in excess of the limit shall be subject to the following
+      exit load: Exit load of 1.00% is payable if Units are redeemed / switched-out
+      within 1 year from the date of allotment of units. No Exit Load is payable if
+      Units are redeemed / switched-out after 1 year'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 17
+    source_line: 'Name of the Fund Managers:'
+    value:
+    - Mr. Rajeev Thakkar
+    - Mr. Raunak Onkar
+    - Mr. Raj Mehta
+    - Mr. Rukun Tarachandani
+    - Mr. Tejas Soman
+    - Ms. Mansi Kariya
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Date of Inception / Allotment
+    page: 17
+    source_line: May 26, 2021
+    value: May 26, 2021
+  manager_tenure_source: Mr. Rajeev Thakkar, managing since Since Inception (ppfas_fs_2026_09
+    p.17)
+  manager_tenure_years: 5.3
+  min_sip:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: 'Monthly SIP:  ` 1,000'
+    page: 17
+    source_line: 'Monthly SIP:  ` 1,000'
+    value: ₹ 1,000
+  riskometer:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 17
+    source_line: risk of the scheme is moderately high
+    value: Moderately High risk
+  scheme_name: Parag Parikh Conservative Hybrid Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Base Expense Ratio (As on last business day of the month)
+    page: 17
+    source_line: 'Direct Plan:'
+    value: 0.24%
+148978:
+  aum:
+    doc_date: '2026-07-31'
+    doc_id: kotak_n50_2026_07
+    doc_type: factsheet
+    label: AUM
+    page: 1
+    source_line: '`1,172.49 crs'
+    value: ₹1,172.49 crs
+  benchmark:
+    doc_date: '2026-07-31'
+    doc_id: kotak_n50_2026_07
+    doc_type: factsheet
+    label: Benchmark
+    page: 1
+    source_line: 'Benchmark:'
+    value: Nifty 50 Index TRI
+  docs:
+  - kotak_n50_2026_07
+  exit_load:
+    doc_date: '2026-07-31'
+    doc_id: kotak_n50_2026_07
+    doc_type: factsheet
+    label: Exit Load
+    page: 1
+    source_line: 'Exit Load: Nil. (applicable for all plans)'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-07-31'
+    doc_id: kotak_n50_2026_07
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 1
+    source_line: 'Fund Manager*:  Mr. Satish Dondapati,'
+    value:
+    - Mr. Satish Dondapati
+  inception_date:
+    doc_date: '2026-07-31'
+    doc_id: kotak_n50_2026_07
+    doc_type: factsheet
+    label: Allotment Date
+    page: 1
+    source_line: 'Allotment Date:  June 21, 2021'
+    value: June 21, 2021
+  investment_objective:
+    doc_date: '2026-07-31'
+    doc_id: kotak_n50_2026_07
+    doc_type: factsheet
+    label: Investment Objective
+    page: 1
+    source_line: Investment Objective
+    value: The investment objective of the scheme is to replicate the composition
+      of the Nifty 50 and to generate returns that are commensurate with the performance
+      of the NIFTY 50 Index, subject to tracking errors. There is no assurance or
+      guarantee that the investment objective of the scheme would be achieved.
+  min_sip:
+    doc_date: '2026-07-31'
+    doc_id: kotak_n50_2026_07
+    doc_type: factsheet
+    label: Systematic Investment Plan (SIP)
+    page: 1
+    source_line: '`100 and any amount thereafter'
+    value: ₹100
+  riskometer:
+    doc_date: '2026-07-31'
+    doc_id: kotak_n50_2026_07
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 1
+    source_line: risk of the scheme is Very High
+    value: Very High risk
+  scheme_name: Kotak Nifty 50 Index Fund
+  ter_direct:
+    doc_date: '2026-07-31'
+    doc_id: kotak_n50_2026_07
+    doc_type: factsheet
+    label: Expense Ratio
+    page: 1
+    source_line: 'Direct Plan:'
+    value: 0.07%
+148993:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 18
+    source_line: 768.06Cr.
+    value: 768.06Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 18
+    source_line: BSE 200 TRI
+    value: BSE 200 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 18
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 3 months from the date of allotment
+      - For 10% of investment: Nil For'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 18
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal Company
+    - Ms. Krishnaa
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 18
+    source_line: 1st July, 2021
+    value: 1st July, 2021
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 18
+    source_line: Investment Objective
+    value: To generate long-term capital appreciation by investing primarily in equity
+      and equity related instruments selected based on a quantitative model. There
+      is no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Quant Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '2.73'
+    value: 2.73%
+149049:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 63
+    source_line: 149.18Cr.
+    value: 149.18Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 63
+    source_line: NIFTY Medium to Long Duration Debt Index A-III
+    value: NIFTY Medium to Long Duration Debt Index A-III
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 64
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 63
+    source_line: FUND MANAGER
+    value:
+    - Mr. Hardik Shah Inv
+    - Mr. Aditya Pagaria
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 63
+    source_line: 29th July, 2021
+    value: 29th July, 2021
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 63
+    source_line: Investment Objective
+    value: To generate regular income through investment in a portfolio comprising
+      predominantly of floating rate instruments and fixed rate instruments swapped
+      for floating rate returns. The Scheme may also invest a portion of its net assets
+      in fixed rate debt and money market instruments.There can be no assurance that
+      the investment objective of the scheme would be achieved.
+  scheme_name: Axis Floating Interest Rates Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.22'
+    value: 0.22%
+149166:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 19
+    source_line: 1,836.08Cr.
+    value: 1,836.08Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 19
+    source_line: NIFTY 500 TRI
+    value: NIFTY 500 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 19
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 12 months from the date of allotment:
+      a) For 20% of investments: Nil. b) For'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 19
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal Sun
+    - Ms. Krishnaa
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 19
+    source_line: 22nd September, 2021
+    value: 22nd September, 2021
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 19
+    source_line: Investment Objective
+    value: To generate consistent long-term capital appreciation by investing predominantly
+      in equity and equity related securities by following value investing strategy.
+      There is no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Value Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 141
+    source_line: '0.94'
+    value: 0.94%
+149373:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 34
+    source_line: 992.71Cr.
+    value: 992.71Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 34
+    source_line: Nifty 50 TRI
+    value: Nifty 50 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 34
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 34
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 34
+    source_line: 3rd December, 2021
+    value: 3rd December, 2021
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 34
+    source_line: Investment Objective
+    value: To provide returns before expenses that closely corresponds to the total
+      returns of the NIFTY 50 subject to tracking errors. There is no assurance that
+      the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Nifty 50 Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.16'
+    value: 0.16%
+149383:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 13
+    source_line: 11,972.26Cr.
+    value: 11,972.26Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 13
+    source_line: NIFTY 500 Multicap
+    value: NIFTY 500 Multicap
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 13
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 12 months,For 10% of investment: Nil
+      For remaining investment: 1%, If'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 13
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik
+    - Mr. Shreyash
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 13
+    source_line: 17th December, 2021
+    value: 17th December, 2021
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 13
+    source_line: Investment Objective
+    value: To generate long term capital appreciation by investing in a diversified
+      portfolio of equity and equity related instruments across market capitalization.There
+      is no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Multicap Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '1.03'
+    value: 1.03%
+149466:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 36
+    source_line: 532.33Cr.
+    value: 532.33Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 36
+    source_line: Nifty Next 50 Index TRI
+    value: Nifty Next 50 Index TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 36
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 36
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam Avenue
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 36
+    source_line: 28th January, 2022
+    value: 28th January, 2022
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 36
+    source_line: Investment Objective
+    value: To provide returns before expenses that closely corresponds to the total
+      returns of the NIFTY NEXT 50 subject to tracking errors. There is no assurance
+      that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Nifty Next 50 Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.21'
+    value: 0.21%
+149847:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 51
+    source_line: 33.17Cr.
+    value: 33.17Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 51
+    source_line: Nifty 500 TRI
+    value: Nifty 500 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 51
+    source_line: 'Exit Load:'
+    value: If redeemed / switched-out within 15 days from the date of allotment -
+      1% If redeemed/switched out after 15 days
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 51
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 51
+    source_line: 24th February, 2022
+    value: 24th February, 2022
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 51
+    source_line: Investment Objective
+    value: To provide long-term capital appreciation from a portfolio investing predominantly
+      in units of domestic equity ETFs falling under the factor theme.There is no
+      assurance that the investment objective of the Scheme will be realized.
+  scheme_name: Axis Multi Factor Passive FoF
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '0.06'
+    value: 0.06%
+149873:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 86
+    source_line: 1,710.01Cr.
+    value: 1,710.01Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 86
+    source_line: CRISIL IBX SDL Index – May 2027
+    value: CRISIL IBX SDL Index –
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 87
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 86
+    source_line: FUND MANAGER
+    value:
+    - Mr. Aditya Pagaria Grand
+    - Mr. Hardik Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 86
+    source_line: 23rd February, 2022
+    value: 23rd February, 2022
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 86
+    source_line: Investment Objective
+    value: The investment objective of the scheme is to provide investment returns
+      closely corresponding to the total returns of the securities as represented
+      by the CRISIL IBX SDL-May 2027 before expenses, subject to tracking errors.There
+      is no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis CRISIL IBX SDL May 2027 Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '0.15'
+    value: 0.15%
+149894:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 37
+    source_line: 777.66Cr.
+    value: 777.66Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 37
+    source_line: Nifty Smallcap 50 Index
+    value: Nifty Smallcap 50 Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 37
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 37
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam City
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 37
+    source_line: 10th March, 2022
+    value: 10th March, 2022
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 37
+    source_line: Investment Objective
+    value: To provide returns before expenses that closely corresponds to the total
+      returns of the NIFTY SMALLCAP 50 subject to tracking errors. There is no assurance
+      that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Nifty Smallcap 50 Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.34'
+    value: 0.34%
+149936:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 38
+    source_line: 731.52Cr.
+    value: 731.52Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 38
+    source_line: Nifty Midcap 50 Index
+    value: Nifty Midcap 50 Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 38
+    source_line: 'Exit Load:'
+    value: 0.25% if redeemed / switched out within 7 days from the date of allotment/Investment.
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 38
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam Bharat
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 38
+    source_line: 28th March, 2022
+    value: 28th March, 2022
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 38
+    source_line: Investment Objective
+    value: To provide returns before expenses that closely corresponds to the total
+      returns of the NIFTY MIDCAP 50 subject to tracking errors.There is no assurance
+      that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Nifty Midcap 50 Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.29'
+    value: 0.29%
+150615:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 122
+    source_line: 1,253.05Cr.
+    value: 1,253.05Cr.
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 122
+    source_line: 'Exit Load:'
+    value: If redeemed / switched-out within 7 Days from the
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 122
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal Current
+    - Mr. Aditya Pagaria
+    - Mr. Pratik Tibrewal
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 122
+    source_line: 21st September 2022
+    value: 21st September 2022
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 122
+    source_line: Investment Objective
+    value: To track returns generated by Axis Silver ETF. There is no assurance that
+      the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Silver Fund of Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.14'
+    value: 0.14%
+150751:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 55
+    source_line: 224.68Cr.
+    value: 224.68Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 55
+    source_line: NASDAQ 100 TRI (INR)
+    value: NASDAQ 100 TRI (INR)
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 55
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 7 days from the date of allotment: 1%,
+      If redeemed / switched-out after 7 days'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 55
+    source_line: FUND MANAGER
+    value:
+    - Ms. Krishnaa
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 55
+    source_line: 1st November, 2022
+    value: 1st November, 2022
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 55
+    source_line: Investment Objective
+    value: To replicate the performance of the Nasdaq 100 TRI by investing ETFs whose
+      primary objective is to track/replicate the performance of the Nasdaq 100 TRI,
+      subject to tracking errors.There is no assurance that the investment objective
+      of the Scheme will be achieved.
+  scheme_name: Axis NASDAQ 100 US Specific Equity Passive FOF
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.29'
+    value: 0.29%
+150854:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 88
+    source_line: 65.67Cr.
+    value: 65.67Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 88
+    source_line: Nifty SDL Sep 2026 Index
+    value: Nifty SDL Sep 2026 Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 88
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 88
+    source_line: FUND MANAGER
+    value:
+    - Mr. Sachin Jain
+    - Mr. Aditya Pagaria
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 88
+    source_line: 22nd November, 2022
+    value: 22nd November, 2022
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 88
+    source_line: Investment Objective
+    value: The investment objective of the scheme is to provide investment returns
+      corresponding to the total returns of the securities as represented by the Nifty
+      SDL Sep 2026 Index before expenses, subject to tracking error. There is no assurance
+      that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Nifty SDL September 2026 Debt Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.16'
+    value: 0.16%
+151179:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 81
+    source_line: 154.44Cr.
+    value: 154.44Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 81
+    source_line: NIFTY Long Duration Debt Index A-III
+    value: NIFTY Long Duration Debt Index A-III
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 82
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 81
+    source_line: FUND MANAGER
+    value:
+    - Mr. Hardik Shah
+    - Mr. Devang Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 81
+    source_line: 27th December, 2022
+    value: 27th December, 2022
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 81
+    source_line: Investment Objective
+    value: To generate optimal returns consistent with moderate levels of risk. This
+      income may be complemented by capital appreciation of the portfolio. Accordingly,
+      investments shall predominantly be made in Debt & Money Market Instruments.There
+      is no assurance that the investment objective of the scheme will be achieved.
+  scheme_name: Axis Long Term Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.33'
+    value: 0.33%
+151300:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 89
+    source_line: 337.19Cr.
+    value: 337.19Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 89
+    source_line: CRISIL IBX 50:50 Gilt Plus SDL Index  June 2028
+    value: CRISIL IBX 50:50 Gilt Plus SDL Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 89
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 89
+    source_line: FUND MANAGER
+    value:
+    - Mr. Hardik Shah
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 89
+    source_line: 24th January, 2023
+    value: 24th January, 2023
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 89
+    source_line: Investment Objective
+    value: The investment objective of the scheme is to provide investment returns
+      corresponding to the total returns of the securities as represented by the CRISIL
+      IBX 50:50 Gilt Plus SDL Index-June 2028 before expenses, subject to tracking
+      errors.There is no assurance that the investment objective of the Scheme will
+      be achieved.
+  scheme_name: Axis CRISIL IBX 50 50 Gilt Plus SDL June 2028 Index Fund
+151368:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 20
+    source_line: 2,039.20Cr.
+    value: 2,039.20Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 20
+    source_line: Nifty 500 TRI
+    value: Nifty 500 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 20
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 12 months from the date of allotment
+      - For 10% of investment: Nil.For remaining'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 20
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal Jindal
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 20
+    source_line: 22nd February, 2023
+    value: 22nd February, 2023
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 20
+    source_line: Investment Objective
+    value: To provide long term capital appreciation by investing predominantly in
+      equity and equity related securities with a focus on riding business cycles
+      through dynamic allocation between various sectors and stocks at different stages
+      of business cycles in the economy. There is no assurance that the investment
+      objective of the Scheme will be achieved.
+  scheme_name: Axis Business Cycles Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '1.60'
+    value: 1.60%
+151435:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 90
+    source_line: 36.26Cr.
+    value: 36.26Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 90
+    source_line: CRISIL IBX 50:50 Gilt Plus SDL Index – September
+    value: CRISIL IBX 50:50 Gilt Plus SDL Index –
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 90
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 90
+    source_line: FUND MANAGER
+    value:
+    - Mr. Sachin Jain
+    - Mr. Aditya Pagaria
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 90
+    source_line: 27th February, 2023
+    value: 27th February, 2023
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 90
+    source_line: Investment Objective
+    value: The investment objective of the scheme is to provide investment returns
+      corresponding to the total returns of the securities as represented by the CRISIL
+      IBX 50:50 Gilt Plus SDL Index-September 2027 before expenses,subject to tracking
+      errors.There is no assurance that the investment objective of the Scheme will
+      be achieved.
+  scheme_name: Axis Crisil IBX 50 50 Gilt Plus SDL September 2027 Index Fund
+151785:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 39
+    source_line: 123.32Cr.
+    value: 123.32Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 39
+    source_line: NIFTY IT TRI
+    value: NIFTY IT TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 39
+    source_line: 'Exit Load:'
+    value: 'If redeemed or switched out within 7 days from the date of allotment:
+      0.25%, If redeemed / switched out after'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 39
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam Grand
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 39
+    source_line: 14th July, 2023
+    value: 14th July, 2023
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 39
+    source_line: Investment Objective
+    value: To provide returns before expenses that corresponds to the total returns
+      of the NIFTY IT TRI subject to tracking errors.There can be no assurance or
+      guarantee that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Nifty IT Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.42'
+    value: 0.42%
+152109:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on September 30, 2026
+    page: 21
+    source_line: '` 2,749.88 Crores'
+    value: ₹ 2,749.88 Crores
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 21
+    source_line: 'Benchmark Name:'
+    value: Nifty 50 Arbitrage (TRI)
+  docs:
+  - ppfas_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 21
+    source_line: 'Exit Load: In respect of each purchase / switch-in of'
+    value: In respect of each purchase / switch-in of units, an Exit Load of 0.25%
+      is payable if Units are redeemed / switched-out within 30 days from the date
+      of allotment. No Exit Load is payable if Units are redeemed / switched- out
+      after 30 days from the date of allotment. Any exit load charged (net off GST,
+      if any) shall be credited back to the Scheme. No exit load will be charged,
+      in case of switch transactions between Plans. i.e Regular Plan and Direct Plan
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 21
+    source_line: 'Name of the Fund Managers:'
+    value:
+    - Mr. Rajeev Thakkar
+    - Mr. Raunak Onkar
+    - Mr. Raj Mehta
+    - Mr. Rukun Tarachandani
+    - Mr. Tejas Soman
+    - Ms. Aishwarya Dhar
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Date of Inception / Allotment
+    page: 21
+    source_line: 'NAV as on September 30, 2026:'
+    value: September 30, 2026
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 21
+    source_line: Investment Objective
+    value: to generate capital appreciation and income by predominantly investing
+      in arbitrage opportunities in the cash and derivatives segment of the equity
+      market, and by investing the balance in debt and money market instruments. However,
+      there is no assurance that the investment objective of the Scheme will be achieved
+  manager_tenure_source: Mr. Raj Mehta, managing since September 1, 2025 (ppfas_fs_2026_09
+    p.21)
+  manager_tenure_years: 1.1
+  min_sip:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: 'Monthly SIP:  ` 1,000'
+    page: 21
+    source_line: 'Monthly SIP:  ` 1,000'
+    value: ₹ 1,000
+  riskometer:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 21
+    source_line: risk of the scheme is low
+    value: Low risk
+  scheme_name: Parag Parikh Arbitrage Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Base Expense Ratio (As on last business
+    page: 21
+    source_line: 'Direct Plan:'
+    value: 0.19%
+152202:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 21
+    source_line: 5,540.32Cr.
+    value: 5,540.32Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 21
+    source_line: Nifty India
+    value: Nifty India
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 21
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 90 days from the date of allotment:
+      For 10% of investment: Nil For remaining'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 21
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal Welspun
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 21
+    source_line: 21st December, 2023
+    value: 21st December, 2023
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 21
+    source_line: Investment Objective
+    value: To provide long term capital appreciation by investing in equity and equity
+      related securities of companies engaged in manufacturing theme. There can be
+      no assurance that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis India Manufacturing Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.92'
+    value: 0.92%
+152240:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 85
+    source_line: 36.36Cr.
+    value: 36.36Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 85
+    source_line: Bloomberg US Intermediate Treasury TRI
+    value: Bloomberg US Intermediate Treasury TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 85
+    source_line: 'Exit Load:'
+    value: If redeemed / switched-out within 1 month from the date of allotment
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 85
+    source_line: FUND MANAGER
+    value:
+    - Ms. Krishnaa
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 85
+    source_line: 22nd December, 2023
+    value: 22nd December, 2023
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 85
+    source_line: Investment Objective
+    value: The primary investment objective of the Scheme is to provide regular income
+      by investing in units of overseas Index Funds and/or ETFs where the investment
+      mandate is to invest in US treasury securities across duration.There is no assurance
+      that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis US Specific Treasury Dynamic Debt Passive FOF
+152422:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 35
+    source_line: 51.12Cr.
+    value: 51.12Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 35
+    source_line: BSE Sensex TRI
+    value: BSE Sensex TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 35
+    source_line: 'Exit Load:'
+    value: 'If redeemed/switched out within 7 days from the date of investment/allotment:
+      0.25%, If redeemed/switched out'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 35
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 35
+    source_line: 27th February, 2024
+    value: 27th February, 2024
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 35
+    source_line: Investment Objective
+    value: To provide returns before expenses that corresponds to the total returns
+      of the BSE Sensex TRI subject to tracking errors. There is no assurance that
+      the investment objective of the Scheme will be achieved.
+  scheme_name: Axis BSE Sensex Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.22'
+    value: 0.22%
+152468:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on September 30, 2026
+    page: 13
+    source_line: '` 2,532.94 Crores'
+    value: ₹ 2,532.94 Crores
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 13
+    source_line: 'Benchmark Name:'
+    value: CRISIL Hybrid 50+50 Moderate Index
+  docs:
+  - ppfas_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 13
+    source_line: 'Exit Load: In respect of each purchase /'
+    value: 'In respect of each purchase / switch-in of Units, 10% of the units (“the
+      limit”) may be redeemed without any exit load from the date of allotment. Any
+      redemption or switch-out in excess of the limit shall be subject to the following
+      exit load: Exit load of 1.00% is payable if Units are redeemed / switched-out
+      within 1 year from the date of allotment of units. No Exit Load is payable if
+      Units are'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 13
+    source_line: 'Name of the Fund Managers:'
+    value:
+    - Mr. Rajeev Thakkar
+    - Mr. Raunak Onkar
+    - Mr. Raj Mehta
+    - Mr. Rukun Tarachandani
+    - Mr. Tejas Soman
+    - Ms. Mansi Kariya
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Date of Inception / Allotment
+    page: 13
+    source_line: 'NAV as on September 30, 2026:'
+    value: September 30, 2026
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 13
+    source_line: Investment Objective
+    value: to generate income/long-term capital appreciation by investing in equity,
+      equity derivatives, fixed income instruments. The allocation between equity
+      instruments and fixed income will be managed dynamically so as to provide investors
+      with long term capital appreciation while managing downside risk. However, there
+      is no assurance that the investment objective of the Scheme will be achieved
+  manager_tenure_source: Mr. Raj Mehta, managing since September 1, 2025 (ppfas_fs_2026_09
+    p.13)
+  manager_tenure_years: 1.1
+  min_sip:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: 'Monthly SIP:  ` 1,000'
+    page: 13
+    source_line: 'Monthly SIP:  ` 1,000'
+    value: ₹ 1,000
+  riskometer:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 13
+    source_line: risk of the scheme is moderately high
+    value: Moderately High risk
+  scheme_name: Parag Parikh Dynamic Asset Allocation Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Base Expense Ratio (As on last business day of the month)
+    page: 13
+    source_line: 'Direct Plan:'
+    value: 0.23%
+152629:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 40
+    source_line: 174.75Cr.
+    value: 174.75Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 40
+    source_line: Nifty Bank TRI
+    value: Nifty Bank TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 40
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 7 days from the date of allotment: 0.25%,
+      If redeemed / switched-out after 7 days'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 40
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam Punjab
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 40
+    source_line: 24th May, 2024
+    value: 24th May, 2024
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 40
+    source_line: Investment Objective
+    value: To provide returns before expenses that corresponds to the total returns
+      of the Nifty Bank TRI subject to tracking errors.There is no assurance that
+      the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Nifty Bank Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.24'
+    value: 0.24%
+152731:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 41
+    source_line: 313.59Cr.
+    value: 313.59Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 41
+    source_line: Nifty 500 TRI
+    value: Nifty 500 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 41
+    source_line: 'Exit Load:'
+    value: 'If redeemed/ switched out within 15 days from the date of allotment: 0.25%,
+      if redeemed/ switched'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 41
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam Sun
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 41
+    source_line: 12th July, 2024
+    value: 12th July, 2024
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 41
+    source_line: Investment Objective
+    value: To provide returns before expenses that closely correspond to the total
+      returns of the Nifty 500 TRI, subject to tracking errors. There is no assurance
+      that the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Nifty 500 Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '0.16'
+    value: 0.16%
+152805:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 22
+    source_line: 2,360.37Cr.
+    value: 2,360.37Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 22
+    source_line: Nifty India
+    value: Nifty India
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 22
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 90 days from the date of allotment:
+      For 10% of investments: NIL For remaining'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 22
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal The
+    - Ms. Krishnaa
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 22
+    source_line: 12th September, 2024
+    value: 12th September, 2024
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 22
+    source_line: Investment Objective
+    value: To provide long term capital appreciation from an actively managed portfolio
+      of equity and equity related securities of companies engaged in consumption
+      and consumption related sector or allied sectors. There is no assurance that
+      the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Consumption Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '0.89'
+    value: 0.89%
+152887:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 91
+    source_line: 2,397.91Cr.
+    value: 2,397.91Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 91
+    source_line: CRISIL-IBX AAA NBFC Index  Jun 2027
+    value: CRISIL-IBX AAA NBFC Index Jun
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 91
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 91
+    source_line: FUND MANAGER
+    value:
+    - Mr. Aditya Pagaria
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 91
+    source_line: 24th September, 2024
+    value: 24th September, 2024
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 91
+    source_line: Investment Objective
+    value: The investment objective of the scheme is to provide investment returns
+      before fees and expenses that closely corresponds to the total returns of the
+      securities as represented by the CRISIL-IBX AAA NBFC Index-Jun 2027, subject
+      to tracking errors.There is no assurance that the investment objective of the
+      Scheme will be achieved.
+  scheme_name: Axis CRISIL-IBX AAA Bond NBFC - Jun 2027 Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '0.15'
+    value: 0.15%
+152949:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 42
+    source_line: 233.67Cr.
+    value: 233.67Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 42
+    source_line: NIFTY 500 Value 50
+    value: NIFTY 500 Value
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 42
+    source_line: 'Exit Load:'
+    value: 'If redeemed/ switched out within 15 days from the date of allotment: 0.25%,
+      If redeemed/ switched'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 42
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam Hindustan
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 42
+    source_line: 24th October, 2024
+    value: 24th October, 2024
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 42
+    source_line: Investment Objective
+    value: To provide returns before expenses that correspond to the Nifty500 Value
+      50 TRI subject to tracking error.There is no assurance that the investment objective
+      of the scheme will be achieved.
+  scheme_name: Axis Nifty500 Value 50 Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 141
+    source_line: '0.41'
+    value: 0.41%
+153083:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 23
+    source_line: 841.17Cr.
+    value: 841.17Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 23
+    source_line: Nifty 500 TRI
+    value: Nifty 500 TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 23
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 12 months from the date of allotment,
+      For 10% of investments: NIL and'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 23
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 23
+    source_line: 12th December, 2024
+    value: 12th December, 2024
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 23
+    source_line: Investment Objective
+    value: The Scheme aims to provide long-term capital growth from an actively managed
+      diversified portfolio of equity & equity-related securities of companies that
+      exhibit strong momentum. The selection of securities will be based on a quantitative
+      model that will aim to maximize momentum exposure based on various parameters.There
+      is no assurance that the investment objective of the scheme will be achieved.
+  scheme_name: Axis Momentum Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '2.40'
+    value: 2.40%
+153244:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 43
+    source_line: 175.36Cr.
+    value: 175.36Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 43
+    source_line: Nifty500 Momentum
+    value: Nifty500 Momentum
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 43
+    source_line: 'Exit Load:'
+    value: 'If redeemed/ switched out within 15 days from the date of allotment: 0.25%,
+      If redeemed/ switched out after 15 days'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 43
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam Torrent
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 43
+    source_line: 13th February, 2025
+    value: 13th February, 2025
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 43
+    source_line: Investment Objective
+    value: To provide returns before expenses that correspond to the Nifty500 Momentum
+      50 TRI subject to tracking errors. There is no assurance that the investment
+      objective of the scheme will be achieved.
+  scheme_name: Axis Nifty500 Momentum 50 Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.65'
+    value: 0.65%
+153624:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 24
+    source_line: 1,308.23Cr.
+    value: 1,308.23Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 24
+    source_line: Nifty Services Sector
+    value: Nifty Services Sector
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 24
+    source_line: 'Exit Load:'
+    value: 'If redeemed / switched-out within 12 months from the date of allotment:
+      For 10% of investments: NIL, For remaining'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 24
+    source_line: FUND MANAGER
+    value:
+    - Mr. Pratik Tibrewal The
+    - Ms. Krishnaa
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 24
+    source_line: 24th July, 2025
+    value: 24th July, 2025
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 24
+    source_line: Investment Objective
+    value: To provide long term capital appreciation from an actively managed portfolio
+      of equity and equity related securities of companies belonging to the services
+      industry. There is no assurance that the investment objective of the Scheme
+      will be achieved.
+  scheme_name: Axis Services Opportunities Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 141
+    source_line: '0.94'
+    value: 0.94%
+153829:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 44
+    source_line: 75.91Cr.
+    value: 75.91Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 44
+    source_line: Nifty500 Quality 50
+    value: Nifty500 Quality
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 44
+    source_line: 'Exit Load:'
+    value: 'If redeemed/ switched out within 15 days from the date of allotment: 0.25%,
+      If redeemed/ switched out after 15 days'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 44
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam Persistent
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 44
+    source_line: 10th September, 2025
+    value: 10th September, 2025
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 44
+    source_line: Investment Objective
+    value: To provide returns before expenses that correspond to the Nifty500 Quality
+      50 TRI subject to tracking error There is no assurance that the investment objective
+      of the scheme will be achieved
+  scheme_name: Axis Nifty500 Quality 50 Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.34'
+    value: 0.34%
+153879:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 92
+    source_line: 218.37Cr.
+    value: 218.37Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 92
+    source_line: CRISIL-IBX Financial Services 3-6 Months Debt
+    value: CRISIL-IBX Financial Services 3-6 Months Debt
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 92
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 92
+    source_line: FUND MANAGER
+    value:
+    - Mr. Aditya Pagaria
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 92
+    source_line: 24th September, 2025
+    value: 24th September, 2025
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 92
+    source_line: Investment Objective
+    value: The investment objective of the Scheme is to provide returns corresponding
+      to the total returns of the securities as represented by the CRISIL IBX Financial
+      Services 3 to 6 Months Debt Index before expenses, subject to tracking errors
+      or tracking difference.There is no assurance that the investment objective of
+      the Scheme will be achieved.
+  scheme_name: Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund
+153924:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 116
+    source_line: 113.79Cr.
+    value: 113.79Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 169
+    source_line: 'Benchmark: NIFTY 500 TRI (45%), NIFTY Composite Debt Index (45%),'
+    value: NIFTY 500 TRI (45%), NIFTY Composite Debt Index (45%),
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 116
+    source_line: 'Exit Load:'
+    value: Nil
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 116
+    source_line: FUND MANAGER
+    value:
+    - Mr. Hardik Satra
+    - Mr. Aditya Pagaria
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 116
+    source_line: 12th November 2025
+    value: 12th November 2025
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 116
+    source_line: Investment Objective
+    value: To generate optimal returns over medium term by investing in passive debt
+      oriented mutual fund schemes and arbitrage funds. There is no assurance that
+      the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Income Plus Arbitrage Passive FOF
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.06'
+    value: 0.06%
+153960:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 117
+    source_line: 1,321.09Cr.
+    value: 1,321.09Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 117
+    source_line: NIFTY 500 TRI (45%), NIFTY Composite Debt Index
+    value: NIFTY 500 TRI (45%), NIFTY Composite Debt Index
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 117
+    source_line: 'Exit Load:'
+    value: a). If redeemed / switched-out within 12 months from
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 117
+    source_line: FUND MANAGER
+    value:
+    - Mr. Shreyash
+    - Mr. Mayank Devalkar Hyanki
+    - Mr. Aditya
+    - Mr. Akhil
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 117
+    source_line: 11th December 2025
+    value: 11th December 2025
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 117
+    source_line: Investment Objective
+    value: The investment objective of the Scheme is to provide long term capital
+      appreciation by actively managing a portfolio of equity oriented and debt oriented
+      mutual fund schemes and commodity based ETFs. There can be no assurance that
+      the investment objective of the Scheme will be achieved.
+  scheme_name: Axis Multi-Asset Omni FoF
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.16'
+    value: 0.16%
+154078:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 118
+    source_line: 550.63Cr.
+    value: 550.63Cr.
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 118
+    source_line: 'Exit Load:'
+    value: a)If redeemed/ switched out within15 days from the
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 118
+    source_line: FUND MANAGER
+    value:
+    - Mr. Aditya Pagaria
+    - Mr. Pratik Tibrewal
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 118
+    source_line: 29th December 2025
+    value: 29th December 2025
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 118
+    source_line: Investment Objective
+    value: The investment objective of the scheme is to generate returns by investing
+      in units of Gold ETFs and Silver ETFs. However, the performance of the scheme
+      may differ from that of the underlying gold and silver ETFs due to tracking
+      error in the underlying exchange traded funds. There is no assurance that the
+      investment objective of the Scheme will be achieved.
+  scheme_name: Axis Gold and Silver Passive FOF
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.12'
+    value: 0.12%
+154155:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on September 30, 2026
+    page: 10
+    source_line: '` 866.24 Crores'
+    value: ₹ 866.24 Crores
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 10
+    source_line: 'Benchmark Name:'
+    value: NIFTY 100 (TRI)
+  docs:
+  - ppfas_fs_2026_09
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 10
+    source_line: 'Name of the Fund Managers:'
+    value:
+    - Mr. Rajeev Thakkar
+    - Mr. Raunak Onkar
+    - Mr. Raj Mehta
+    - Mr. Rukun Tarachandani
+    - Mr. Tejas Soman
+    - Ms. Aishwarya Dhar
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Date of Inception / Allotment
+    page: 10
+    source_line: 'NAV as on September 30, 2026:'
+    value: September 30, 2026
+  manager_tenure_source: Mr. Rajeev Thakkar, managing since Since Inception (ppfas_fs_2026_09
+    p.10)
+  manager_tenure_years: 0.0
+  min_sip:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: 'Monthly SIP:  ` 1,000'
+    page: 10
+    source_line: 'Monthly SIP:  ` 1,000'
+    value: ₹ 1,000
+  riskometer:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Scheme riskometer
+    page: 10
+    source_line: risk of the scheme is very high
+    value: Very High risk
+  scheme_name: Parag Parikh Large Cap Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: ppfas_fs_2026_09
+    doc_type: factsheet
+    label: Base Expense Ratio (As on last business day of the month)
+    page: 10
+    source_line: 'Direct Plan:'
+    value: 0.14%
+154171:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 45
+    source_line: 27.73Cr.
+    value: 27.73Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 45
+    source_line: BSE India Sector
+    value: BSE India Sector
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 45
+    source_line: 'Exit Load:'
+    value: 'If redeemed/ switched out within 15 days from the date of allotment: 0.25%.
+      If redeemed/ switched out after 15 days'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 45
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam Bharat
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 45
+    source_line: 11th February, 2026
+    value: 11th February, 2026
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 45
+    source_line: Investment Objective
+    value: To provide returns before expenses that correspond with the performance
+      of the BSE India Sector Leaders TRI subject to tracking error. There is no assurance
+      that the investment objective of the scheme will be achieved.
+  scheme_name: Axis BSE India Sector Leaders Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 138
+    source_line: '0.28'
+    value: 0.28%
+154326:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 46
+    source_line: 367.59Cr.
+    value: 367.59Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 46
+    source_line: Nifty India Defence TRI
+    value: Nifty India Defence TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 46
+    source_line: 'Exit Load:'
+    value: 'If redeemed/ switched out within 15 days from the date of allotment: 0.25%.
+      If redeemed/ switched out after 15 days'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 46
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam Bharat
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 46
+    source_line: 29th April, 2026
+    value: 29th April, 2026
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 46
+    source_line: Investment Objective
+    value: To provide returns before expenses that correspond to the performance of
+      Nifty India Defence TRI subjectto tracking error. There is no assurance thatthe
+      investment objective of the scheme will be achieved
+  scheme_name: Axis Nifty India Defence Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '0.69'
+    value: 0.69%
+154460:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 48
+    source_line: 86.55Cr.
+    value: 86.55Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 48
+    source_line: Nifty50 Equal Weight
+    value: Nifty50 Equal Weight
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 48
+    source_line: 'Exit Load:'
+    value: 'If redeemed/ switched out within 15 days from the date of allotment: 0.25%.
+      If redeemed/ switched out after 15 days'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 48
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 48
+    source_line: 23rd July, 2026
+    value: 23rd July, 2026
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 48
+    source_line: Investment Objective
+    value: To provide returns before expenses that correspond to the performance of
+      Nifty50 Equal Weight TRI subject to tracking error. There is no assurance that
+      the investment objective of the scheme will be achieved.
+  scheme_name: Axis Nifty50 Equal Weight Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '1.53'
+    value: 1.53%
+154594:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 49
+    source_line: 89.24Cr.
+    value: 89.24Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 49
+    source_line: Nifty Energy TRI
+    value: Nifty Energy TRI
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 49
+    source_line: 'Exit Load:'
+    value: 'If redeemed/ switched out within 15 days from the date of allotment: 0.25%.
+      If redeemed/ switched out after 15 days'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 49
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 49
+    source_line: 27th August 2026
+    value: 27th August 2026
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 49
+    source_line: Investment Objective
+    value: 'Main Objective: To provide returns before expenses that correspond to
+      the performance of Nifty Energy TRI subject to tracking error.There is no assurance
+      that the investment objective of the Scheme will be achieved.'
+  scheme_name: Axis Nifty Energy Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 140
+    source_line: '9.38'
+    value: 9.38%
+154738:
+  aum:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: AUM as on 30th september, 2026
+    page: 50
+    source_line: 29.13Cr.
+    value: 29.13Cr.
+  benchmark:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Benchmark
+    page: 50
+    source_line: Nifty500 Low Volatility
+    value: Nifty500 Low Volatility
+  docs:
+  - axis_fs_2026_09
+  exit_load:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Exit Load
+    page: 50
+    source_line: 'Exit Load:'
+    value: 'If redeemed/ switched out within 15 days from the date of allotment: 0.25%.
+      If redeemed/ switched out after 15 days'
+  fund_managers:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Fund Manager(s)
+    page: 50
+    source_line: FUND MANAGER
+    value:
+    - Mr. Rohit Gautam Asian
+    - Mr. Nandik Malik
+  inception_date:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: DATE OFALLOTMENT
+    page: 50
+    source_line: 28th September, 2026
+    value: 28th September, 2026
+  investment_objective:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Investment Objective
+    page: 50
+    source_line: Investment Objective
+    value: To provide returns before expenses that correspond to the performance of
+      Nifty500 Low Volatility 50 TRI subject to tracking error. There is no assurance
+      that the investment objective of the scheme will be achieved.
+  scheme_name: Axis Nifty500 Low Volatility 50 Index Fund
+  ter_direct:
+    doc_date: '2026-09-30'
+    doc_id: axis_fs_2026_09
+    doc_type: factsheet
+    label: Total Expense Ratio - Direct (TER disclosure table)
+    page: 139
+    source_line: '0.24'
+    value: 0.24%

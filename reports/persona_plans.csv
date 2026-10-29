@@ -1,0 +1,12 @@
+persona,core_bucket,tolerance,goal,type,goal_bucket,years,target_today,target_future,existing_corpus,sip_monthly,sip_stepup_initial,sip_monthly_stress,equity_now,corpus_lasts_years,corpus_lasts_years_stress,sustainable_monthly_expense_today,monthly_surplus,total_goal_sip,flags
+bengaluru_graduate,Moderately Aggressive,64.2,Emergency fund,emergency,Conservative,0.5833333333333334,180000.0,180000.0,20000.0,22857,22857,,0.0,,,,25000,25000,"UNDER_INVESTED_VS_CAPACITY,NO_EMERGENCY_FUND"
+bengaluru_graduate,Moderately Aggressive,64.2,Long-term wealth,wealth,Moderately Aggressive,25.0,,,0.0,25000,25000,,0.75,,,,25000,25000,"UNDER_INVESTED_VS_CAPACITY,NO_EMERGENCY_FUND"
+pune_couple,Moderately Aggressive,63.0,Emergency fund,emergency,Conservative,0.4166666666666667,630000.0,630000.0,400000.0,46000,46000,,0.0,,,,55000,55000,NO_EMERGENCY_FUND
+pune_couple,Moderately Aggressive,63.0,Child's higher education,education,Moderately Aggressive,15.0,2500000.0,10443120.0,200000.0,29288,16368,34448.0,0.75,,,,55000,55000,NO_EMERGENCY_FUND
+pune_couple,Moderately Aggressive,63.0,Long-term wealth / retirement top-up,wealth,Moderately Aggressive,25.0,,,0.0,25712,25712,,0.75,,,,55000,55000,NO_EMERGENCY_FUND
+surat_business_owner,Moderate,59.5,Retirement at 58,retirement,Moderate,14.0,29088216.0,65765663.0,2560000.0,189034,107676,220564.0,0.6,,,,130000,189034,SIP_EXCEEDS_SURPLUS
+patna_doctor,Moderately Conservative,24.3,Retirement at 60,retirement,Moderately Conservative,22.0,22868785.0,82408522.0,2000000.0,98607,41381,127806.0,0.45,,,,200000,132585,UNDER_INVESTED_VS_CAPACITY
+patna_doctor,Moderately Conservative,24.3,Parents' medical corpus,medical,Moderately Conservative,5.0,1500000.0,2415765.0,0.0,33978,28198,35737.0,0.3,,,,200000,132585,UNDER_INVESTED_VS_CAPACITY
+chennai_retiree,Moderately Conservative,44.7,Monthly income for 25 years,income,Moderately Conservative,25.0,,,,0,0,,0.3,17.8,15.3,51581.0,0,0,"SENIOR_SMALLCAP_ONLY_REQUEST,WITHDRAWAL_UNSUSTAINABLE"
+mumbai_fno_trader,Moderate,92.8,Emergency fund,emergency,Conservative,0.8333333333333334,330000.0,330000.0,0.0,33000,33000,,0.0,,,,35000,35000,"FNO_LOSS_HISTORY,NO_EMERGENCY_FUND"
+mumbai_fno_trader,Moderate,92.8,Wealth building (10 years),wealth,Moderate,10.0,,,0.0,35000,35000,,0.6,,,,35000,35000,"FNO_LOSS_HISTORY,NO_EMERGENCY_FUND"

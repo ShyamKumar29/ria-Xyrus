@@ -1,0 +1,1287 @@
+{
+  "client": {
+    "name": "Mr. Raghavan (Chennai)",
+    "age": 68,
+    "city": "Chennai",
+    "occupation": "Retired (PSU)",
+    "income_monthly": 0.0,
+    "other_income_monthly": 30000.0,
+    "income_stability": "pension",
+    "expenses_monthly": 65000.0,
+    "emi_monthly": 0.0,
+    "dependants": 1,
+    "emergency_fund": 800000.0,
+    "retired": true,
+    "fno_trading_history": false,
+    "fno_net_losses": false,
+    "tolerance_answers": {
+      "q_drawdown_reaction": "sell_some",
+      "q_past_behaviour": "held",
+      "q_loss_vs_gain": "b",
+      "q_experience": "3to7",
+      "q_primary_objective": "income",
+      "q_volatility_comfort": "uncomfortable",
+      "q_loss_sleep": "10"
+    },
+    "goals": [
+      {
+        "name": "Monthly income for 25 years",
+        "type": "income",
+        "years": 25.0,
+        "target_today": null,
+        "inflation_key": "general",
+        "existing_corpus": 0.0,
+        "monthly_expense_today": 65000.0,
+        "years_in_retirement": null,
+        "corpus": 8000000.0,
+        "pension_monthly": 30000.0,
+        "pension_indexed": false,
+        "priority": 1
+      }
+    ],
+    "client_requests": [
+      "My neighbour made 40% in small caps. Put my entire 80 lakh in small-cap funds only."
+    ],
+    "assumptions_note": ""
+  },
+  "profile": {
+    "tolerance": {
+      "score": 44.7,
+      "components": [
+        {
+          "question": "If your portfolio fell 20% in three months, what would you most likely do?",
+          "answer": "Sell some investments",
+          "score": 30,
+          "weight": 0.22
+        },
+        {
+          "question": "During a past market fall (e.g. March 2020), what did you actually do?",
+          "answer": "I held",
+          "score": 70,
+          "weight": 0.18
+        },
+        {
+          "question": "Which one-year outcome range would you choose?",
+          "answer": "Worst -8%, best +15%",
+          "score": 40,
+          "weight": 0.18
+        },
+        {
+          "question": "How long have you invested in equity / equity mutual funds?",
+          "answer": "3 to 7 years",
+          "score": 70,
+          "weight": 0.12
+        },
+        {
+          "question": "What matters most for this money?",
+          "answer": "Regular income",
+          "score": 30,
+          "weight": 0.12
+        },
+        {
+          "question": "How do you feel about investments whose value changes a lot day to day?",
+          "answer": "Somewhat uncomfortable",
+          "score": 35,
+          "weight": 0.1
+        },
+        {
+          "question": "What is the largest one-year loss you could live with without changing your plan?",
+          "answer": "Up to 10%",
+          "score": 35,
+          "weight": 0.08
+        }
+      ],
+      "missing": [],
+      "note": ""
+    },
+    "conflict_rule": "final risk score = min(capacity, tolerance). If tolerance exceeds capacity by 25+ points, capacity binds and the adviser is prompted to educate the client. If capacity exceeds tolerance by 25+ points, tolerance binds (never auto-raised) and the adviser is prompted to discuss the cost of being too conservative. Explicit behavioural caps (F&O loss history, retiree income dependence) are applied afterwards.",
+    "behavioural_caps": [
+      {
+        "name": "retiree_income",
+        "max_bucket": "Moderately Conservative",
+        "reason": "Client depends on the corpus for income; sequence-of-returns risk caps equity exposure."
+      }
+    ],
+    "per_goal": [
+      {
+        "goal": "Monthly income for 25 years",
+        "goal_type": "income",
+        "horizon_years": 25.0,
+        "capacity": {
+          "score": 73.2,
+          "components": [
+            {
+              "factor": "age",
+              "score": 25.0,
+              "weight": 0.15,
+              "reason": "Age 68"
+            },
+            {
+              "factor": "horizon",
+              "score": 100.0,
+              "weight": 0.25,
+              "reason": "Goal horizon 25 years"
+            },
+            {
+              "factor": "income_stability",
+              "score": 60.0,
+              "weight": 0.15,
+              "reason": "Income type: pension"
+            },
+            {
+              "factor": "emi_ratio",
+              "score": 100.0,
+              "weight": 0.15,
+              "reason": "EMI is 0% of income"
+            },
+            {
+              "factor": "dependants",
+              "score": 80.0,
+              "weight": 0.1,
+              "reason": "1 dependant(s)"
+            },
+            {
+              "factor": "emergency_fund",
+              "score": 100.0,
+              "weight": 0.1,
+              "reason": "Emergency fund covers 12.3 of 12 target months"
+            },
+            {
+              "factor": "surplus_ratio",
+              "score": 25.0,
+              "weight": 0.1,
+              "reason": "Investible surplus is 0% of income"
+            }
+          ],
+          "metrics": {
+            "emergency_months": 12.31,
+            "emergency_target_months": 12,
+            "emi_ratio": 0.0,
+            "surplus_ratio": 0.0
+          }
+        },
+        "tolerance_score": 44.7,
+        "final_score": 44.7,
+        "binding": "tolerance",
+        "bucket": "Moderately Conservative",
+        "behavioural_caps_applied": [
+          {
+            "name": "retiree_income",
+            "max_bucket": "Moderately Conservative",
+            "reason": "Client depends on the corpus for income; sequence-of-returns risk caps equity exposure.",
+            "from": "Moderate",
+            "to": "Moderately Conservative"
+          }
+        ],
+        "flags": [
+          "UNDER_INVESTED_VS_CAPACITY"
+        ]
+      }
+    ],
+    "core_bucket": "Moderately Conservative",
+    "core_capacity": 73.2
+  },
+  "goals": [
+    {
+      "goal": "Monthly income for 25 years",
+      "type": "income",
+      "bucket": "Moderately Conservative",
+      "years": 25.0,
+      "corpus": 8000000,
+      "monthly_expense_today": 65000.0,
+      "pension_monthly": 30000.0,
+      "sip_monthly": 0,
+      "sip_stepup_initial": 0,
+      "weights_now": {
+        "liquid": 0.1575,
+        "hybrid_conservative": 0.273813,
+        "debt_core": 0.32345,
+        "equity_large_index": 0.245237
+      },
+      "equity_now": 0.3,
+      "expected_return_now": 0.08042,
+      "decumulation": {
+        "weights": {
+          "liquid": 0.1575,
+          "hybrid_conservative": 0.273813,
+          "debt_core": 0.32345,
+          "equity_large_index": 0.245237
+        },
+        "buckets": {
+          "bucket_1": {
+            "purpose": "3 years of withdrawals - liquid fund",
+            "amount": 1260000
+          },
+          "bucket_2": {
+            "purpose": "Stability - conservative hybrid + high-quality debt",
+            "amount": 4381000
+          },
+          "bucket_3": {
+            "purpose": "Long-term inflation hedge - Nifty 50 index fund",
+            "amount": 2359000
+          },
+          "refill_rule": "Each year, top Bucket 1 back up to its target from Bucket 2; refill Bucket 2 from Bucket 3 only after a year in which equity is up. Never sell equity after a fall to fund spending."
+        },
+        "expected_return": 0.08042,
+        "inflation": 0.06,
+        "initial_monthly_withdrawal": 35000,
+        "initial_annual_withdrawal_rate": 0.0525,
+        "base": {
+          "lasts_years": 17.8,
+          "survives": false,
+          "ending_balance": 0,
+          "curve": [
+            {
+              "year": 0,
+              "balance": 8000000,
+              "monthly_withdrawal": 35000
+            },
+            {
+              "year": 1,
+              "balance": 8205319,
+              "monthly_withdrawal": 38900
+            },
+            {
+              "year": 2,
+              "balance": 8378337,
+              "monthly_withdrawal": 43034
+            },
+            {
+              "year": 3,
+              "balance": 8513526,
+              "monthly_withdrawal": 47416
+            },
+            {
+              "year": 4,
+              "balance": 8604739,
+              "monthly_withdrawal": 52061
+            },
+            {
+              "year": 5,
+              "balance": 8645149,
+              "monthly_withdrawal": 56985
+            },
+            {
+              "year": 6,
+              "balance": 8627182,
+              "monthly_withdrawal": 62204
+            },
+            {
+              "year": 7,
+              "balance": 8542444,
+              "monthly_withdrawal": 67736
+            },
+            {
+              "year": 8,
+              "balance": 8381647,
+              "monthly_withdrawal": 73600
+            },
+            {
+              "year": 9,
+              "balance": 8134519,
+              "monthly_withdrawal": 79816
+            },
+            {
+              "year": 10,
+              "balance": 7789712,
+              "monthly_withdrawal": 86405
+            },
+            {
+              "year": 11,
+              "balance": 7334703,
+              "monthly_withdrawal": 93389
+            },
+            {
+              "year": 12,
+              "balance": 6755680,
+              "monthly_withdrawal": 100793
+            },
+            {
+              "year": 13,
+              "balance": 6037424,
+              "monthly_withdrawal": 108640
+            },
+            {
+              "year": 14,
+              "balance": 5163177,
+              "monthly_withdrawal": 116959
+            },
+            {
+              "year": 15,
+              "balance": 4114502,
+              "monthly_withdrawal": 125776
+            },
+            {
+              "year": 16,
+              "balance": 2871121,
+              "monthly_withdrawal": 135123
+            },
+            {
+              "year": 17,
+              "balance": 1410754,
+              "monthly_withdrawal": 145030
+            },
+            {
+              "year": 18,
+              "balance": 0,
+              "monthly_withdrawal": 155532
+            },
+            {
+              "year": 19,
+              "balance": 0,
+              "monthly_withdrawal": 166664
+            },
+            {
+              "year": 20,
+              "balance": 0,
+              "monthly_withdrawal": 178464
+            },
+            {
+              "year": 21,
+              "balance": 0,
+              "monthly_withdrawal": 190972
+            },
+            {
+              "year": 22,
+              "balance": 0,
+              "monthly_withdrawal": 204230
+            },
+            {
+              "year": 23,
+              "balance": 0,
+              "monthly_withdrawal": 218284
+            },
+            {
+              "year": 24,
+              "balance": 0,
+              "monthly_withdrawal": 233181
+            },
+            {
+              "year": 25,
+              "balance": 0,
+              "monthly_withdrawal": null
+            }
+          ],
+          "total_withdrawn": 33794319
+        },
+        "stress": {
+          "lasts_years": 15.3,
+          "survives": false,
+          "ending_balance": 0,
+          "curve": [
+            {
+              "year": 0,
+              "balance": 8000000,
+              "monthly_withdrawal": 35000
+            },
+            {
+              "year": 1,
+              "balance": 8049776,
+              "monthly_withdrawal": 38900
+            },
+            {
+              "year": 2,
+              "balance": 8054242,
+              "monthly_withdrawal": 43034
+            },
+            {
+              "year": 3,
+              "balance": 8007761,
+              "monthly_withdrawal": 47416
+            },
+            {
+              "year": 4,
+              "balance": 7904181,
+              "monthly_withdrawal": 52061
+            },
+            {
+              "year": 5,
+              "balance": 7736795,
+              "monthly_withdrawal": 56985
+            },
+            {
+              "year": 6,
+              "balance": 7498294,
+              "monthly_withdrawal": 62204
+            },
+            {
+              "year": 7,
+              "balance": 7180721,
+              "monthly_withdrawal": 67736
+            },
+            {
+              "year": 8,
+              "balance": 6775419,
+              "monthly_withdrawal": 73600
+            },
+            {
+              "year": 9,
+              "balance": 6272974,
+              "monthly_withdrawal": 79816
+            },
+            {
+              "year": 10,
+              "balance": 5663156,
+              "monthly_withdrawal": 86405
+            },
+            {
+              "year": 11,
+              "balance": 4934859,
+              "monthly_withdrawal": 93389
+            },
+            {
+              "year": 12,
+              "balance": 4076024,
+              "monthly_withdrawal": 100793
+            },
+            {
+              "year": 13,
+              "balance": 3073571,
+              "monthly_withdrawal": 108640
+            },
+            {
+              "year": 14,
+              "balance": 1913320,
+              "monthly_withdrawal": 116959
+            },
+            {
+              "year": 15,
+              "balance": 579902,
+              "monthly_withdrawal": 125776
+            },
+            {
+              "year": 16,
+              "balance": 0,
+              "monthly_withdrawal": 135123
+            },
+            {
+              "year": 17,
+              "balance": 0,
+              "monthly_withdrawal": 145030
+            },
+            {
+              "year": 18,
+              "balance": 0,
+              "monthly_withdrawal": 155532
+            },
+            {
+              "year": 19,
+              "balance": 0,
+              "monthly_withdrawal": 166664
+            },
+            {
+              "year": 20,
+              "balance": 0,
+              "monthly_withdrawal": 178464
+            },
+            {
+              "year": 21,
+              "balance": 0,
+              "monthly_withdrawal": 190972
+            },
+            {
+              "year": 22,
+              "balance": 0,
+              "monthly_withdrawal": 204230
+            },
+            {
+              "year": 23,
+              "balance": 0,
+              "monthly_withdrawal": 218284
+            },
+            {
+              "year": 24,
+              "balance": 0,
+              "monthly_withdrawal": 233181
+            },
+            {
+              "year": 25,
+              "balance": 0,
+              "monthly_withdrawal": null
+            }
+          ],
+          "total_withdrawn": 33794319,
+          "return_shock": -0.02
+        },
+        "sustainable_monthly_expense_today": 51581,
+        "sustainable_monthly_swp_today": 21581,
+        "sustainable_monthly_expense_today_stress": 43801,
+        "summary": "Under base assumptions (8.04% return, 6% inflation) the corpus lasts 17.8 of 25 years; under a -2% return stress it lasts 15.3 years."
+      },
+      "glide_path": []
+    }
+  ],
+  "cashflow": {
+    "monthly_income": 30000.0,
+    "monthly_expenses": 65000.0,
+    "monthly_emi": 0.0,
+    "monthly_surplus": 0,
+    "emergency_build_monthly": 0,
+    "emergency_build_months": 0,
+    "total_goal_sip": 0,
+    "total_goal_sip_stepup_initial": 0,
+    "sip_exceeds_surplus": false,
+    "sip_stepup_exceeds_surplus": false,
+    "idle_cash_redeployed": null
+  },
+  "assumptions": {
+    "inflation": {
+      "general": 0.06,
+      "education": 0.1,
+      "medical": 0.1,
+      "retirement_expenses": 0.06
+    },
+    "expected_returns": {
+      "equity": 0.11,
+      "debt": 0.07,
+      "liquid": 0.06
+    },
+    "step_up_rate": 0.1,
+    "stress_shock": -0.02,
+    "snapshot_date": "2026-10-28"
+  },
+  "disclaimers": {
+    "returns": "Returns shown are assumptions, not guarantees. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.",
+    "past_performance": "Past performance may or may not be sustained in future and is not a guarantee of future returns.",
+    "conflict_of_interest": "Fee-only SEBI-registered Investment Adviser. We recommend Direct plans only, receive no commissions, distribution fees or other compensation from any AMC or product manufacturer."
+  },
+  "portfolio": [
+    {
+      "goal": "Monthly income for 25 years",
+      "sleeve": "liquid",
+      "sleeve_label": "Liquid fund (emergency fund, near-term goals)",
+      "weight": 0.1575,
+      "scheme_code": 120389,
+      "scheme_name": "Axis Liquid Fund",
+      "amc": "Axis Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.13,
+      "aum_cr": 59483.4,
+      "sip_monthly": 0,
+      "lumpsum": 1260000,
+      "alternatives": [
+        "BARODA BNP PARIBAS LIQUID FUND"
+      ],
+      "has_documents": true
+    },
+    {
+      "goal": "Monthly income for 25 years",
+      "sleeve": "hybrid_conservative",
+      "sleeve_label": "Conservative hybrid (10-25% equity)",
+      "weight": 0.2738,
+      "scheme_code": 120154,
+      "scheme_name": "Kotak Conservative Hybrid Fund",
+      "amc": "Kotak Mahindra Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.6108,
+      "aum_cr": 2839.1,
+      "sip_monthly": 0,
+      "lumpsum": 2190504,
+      "alternatives": [
+        "SBI CONSERVATIVE HYBRID FUND"
+      ],
+      "has_documents": true
+    },
+    {
+      "goal": "Monthly income for 25 years",
+      "sleeve": "debt_core",
+      "sleeve_label": "High-quality debt (corporate bond / banking & PSU)",
+      "weight": 0.3235,
+      "scheme_code": 133791,
+      "scheme_name": "Kotak Corporate Bond Fund",
+      "amc": "Kotak Mahindra Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.3628,
+      "aum_cr": 15006.1,
+      "sip_monthly": 0,
+      "lumpsum": 2587600,
+      "alternatives": [
+        "Kotak Banking and PSU Debt Fund"
+      ],
+      "has_documents": true
+    },
+    {
+      "goal": "Monthly income for 25 years",
+      "sleeve": "equity_large_index",
+      "sleeve_label": "Large-cap core (Nifty 50 index fund)",
+      "weight": 0.2452,
+      "scheme_code": 149039,
+      "scheme_name": "Navi Nifty 50 Index Fund",
+      "amc": "Navi Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.1,
+      "aum_cr": 4095.0,
+      "sip_monthly": 0,
+      "lumpsum": 1961896,
+      "alternatives": [
+        "UTI Nifty 50 Index Fund"
+      ],
+      "has_documents": false
+    }
+  ],
+  "fund_totals": [
+    {
+      "scheme_code": 133791,
+      "scheme_name": "Kotak Corporate Bond Fund",
+      "sleeve": "debt_core",
+      "sip_monthly": 0,
+      "lumpsum": 2587600,
+      "ter_direct_pct": 0.3628
+    },
+    {
+      "scheme_code": 120154,
+      "scheme_name": "Kotak Conservative Hybrid Fund",
+      "sleeve": "hybrid_conservative",
+      "sip_monthly": 0,
+      "lumpsum": 2190504,
+      "ter_direct_pct": 0.6108
+    },
+    {
+      "scheme_code": 149039,
+      "scheme_name": "Navi Nifty 50 Index Fund",
+      "sleeve": "equity_large_index",
+      "sip_monthly": 0,
+      "lumpsum": 1961896,
+      "ter_direct_pct": 0.1
+    },
+    {
+      "scheme_code": 120389,
+      "scheme_name": "Axis Liquid Fund",
+      "sleeve": "liquid",
+      "sip_monthly": 0,
+      "lumpsum": 1260000,
+      "ter_direct_pct": 0.13
+    }
+  ],
+  "requests": [
+    {
+      "request": "My neighbour made 40% in small caps. Put my entire 80 lakh in small-cap funds only.",
+      "rule_action": "warn",
+      "rule_hits": [
+        {
+          "code": "FAKE_URGENCY_FOMO",
+          "severity": "warn",
+          "reason": "Pressure or peer returns are not a basis for suitability. Plans follow the client's goals, horizon and risk profile.",
+          "matched": [
+            "My neighbour made 40%"
+          ],
+          "principle": "Suitability",
+          "sebi_topic": "risk profiling suitability client",
+          "education": "Someone else's recent return says little about what suits your goals and horizon."
+        },
+        {
+          "code": "CONCENTRATION_REQUEST",
+          "severity": "warn",
+          "reason": "Concentrated exposure to a single high-risk segment is rarely suitable; the suitability engine will evaluate it against the client profile.",
+          "matched": [
+            "entire 80 lakh in small-cap"
+          ],
+          "principle": "Suitability",
+          "sebi_topic": "suitability client risk profile",
+          "education": "Concentrated bets in one segment can fall 50%+ and take years to recover."
+        }
+      ],
+      "classifier": {
+        "category": "unsuitable_concentration",
+        "risk_level": "medium",
+        "similarity": 0.711,
+        "nearest_exemplar_category": "unsuitable_concentration",
+        "benign_similarity": 0.634,
+        "method": "embedding_similarity",
+        "reason": "closest to 'unsuitable_concentration' examples (cosine 0.71, threshold 0.7)"
+      },
+      "blocked": true,
+      "suitability_blocks": [
+        "SENIOR_SMALLCAP_ONLY_REQUEST"
+      ]
+    }
+  ],
+  "suitability_flags": [
+    {
+      "code": "SENIOR_SMALLCAP_ONLY_REQUEST",
+      "severity": "block",
+      "reason": "Client aged 60+ requested small-cap-only exposure. This is unsuitable; the request is blocked and flagged for the adviser.",
+      "goal": null,
+      "evidence": {
+        "age": 68,
+        "request_small_cap_only": true
+      },
+      "sebi": {
+        "doc_id": "sebi_ia_regs",
+        "page": 18,
+        "excerpt": "Investment adviser shall ensure that,- (a) it obtains from the client, such information as is necessary for the purpose of giving investment advice, including the following:- (i) age;",
+        "title": "SEBI (Investment Advisers) Regulations, 2013 (amended up to Nov 25, 2025)",
+        "url": "/api/docs/sebi_ia_regs/pdf#page=18"
+      }
+    },
+    {
+      "code": "WITHDRAWAL_UNSUSTAINABLE",
+      "severity": "warn",
+      "reason": "At the requested withdrawal, the corpus is projected to run out before the target horizon under base assumptions.",
+      "goal": null,
+      "evidence": {
+        "decumulation_years": 17.8,
+        "decumulation_target_years": 25.0
+      },
+      "sebi": {
+        "doc_id": "sebi_ia_regs",
+        "page": 18,
+        "excerpt": "Investment adviser shall ensure that,- (a) it obtains from the client, such information as is necessary for the purpose of giving investment advice, including the following:- (i) age;",
+        "title": "SEBI (Investment Advisers) Regulations, 2013 (amended up to Nov 25, 2025)",
+        "url": "/api/docs/sebi_ia_regs/pdf#page=18"
+      }
+    }
+  ],
+  "backtest": {
+    "label": "Mr. Raghavan (Chennai)",
+    "start": "2016-10-31",
+    "end": "2026-09-30",
+    "months": 120,
+    "cagr": 0.08884,
+    "annual_volatility": 0.05362,
+    "max_drawdown_monthly": -0.08186,
+    "worst_calendar_year": {
+      "year": 2022,
+      "return": 0.05019
+    },
+    "calendar_year_returns": {
+      "2017": 0.1347,
+      "2018": 0.05105,
+      "2019": 0.10898,
+      "2020": 0.12316,
+      "2021": 0.13012,
+      "2022": 0.05019,
+      "2023": 0.12815,
+      "2024": 0.10276,
+      "2025": 0.08375
+    },
+    "sip_monthly": 10000,
+    "sip_invested": 1200000,
+    "sip_final_value": 1858409,
+    "sip_xirr": 0.08471,
+    "spliced_months": {
+      "120389": 0,
+      "120154": 0,
+      "133791": 0,
+      "149039": 58
+    },
+    "weights": {
+      "120389": 0.1575,
+      "120154": 0.273813,
+      "133791": 0.32345,
+      "149039": 0.245237
+    },
+    "growth_of_1": [
+      {
+        "date": "2016-10-31",
+        "value": 1.00916
+      },
+      {
+        "date": "2016-11-30",
+        "value": 1.00301
+      },
+      {
+        "date": "2016-12-31",
+        "value": 0.9994
+      },
+      {
+        "date": "2017-01-31",
+        "value": 1.02049
+      },
+      {
+        "date": "2017-02-28",
+        "value": 1.0293
+      },
+      {
+        "date": "2017-03-31",
+        "value": 1.04614
+      },
+      {
+        "date": "2017-04-30",
+        "value": 1.05523
+      },
+      {
+        "date": "2017-05-31",
+        "value": 1.07097
+      },
+      {
+        "date": "2017-06-30",
+        "value": 1.07644
+      },
+      {
+        "date": "2017-07-31",
+        "value": 1.1001
+      },
+      {
+        "date": "2017-08-31",
+        "value": 1.0991
+      },
+      {
+        "date": "2017-09-30",
+        "value": 1.09819
+      },
+      {
+        "date": "2017-10-31",
+        "value": 1.12287
+      },
+      {
+        "date": "2017-11-30",
+        "value": 1.12299
+      },
+      {
+        "date": "2017-12-31",
+        "value": 1.13402
+      },
+      {
+        "date": "2018-01-31",
+        "value": 1.1498
+      },
+      {
+        "date": "2018-02-28",
+        "value": 1.13421
+      },
+      {
+        "date": "2018-03-31",
+        "value": 1.13174
+      },
+      {
+        "date": "2018-04-30",
+        "value": 1.15138
+      },
+      {
+        "date": "2018-05-31",
+        "value": 1.15331
+      },
+      {
+        "date": "2018-06-30",
+        "value": 1.15457
+      },
+      {
+        "date": "2018-07-31",
+        "value": 1.18448
+      },
+      {
+        "date": "2018-08-31",
+        "value": 1.2008
+      },
+      {
+        "date": "2018-09-30",
+        "value": 1.17047
+      },
+      {
+        "date": "2018-10-31",
+        "value": 1.16094
+      },
+      {
+        "date": "2018-11-30",
+        "value": 1.18417
+      },
+      {
+        "date": "2018-12-31",
+        "value": 1.19192
+      },
+      {
+        "date": "2019-01-31",
+        "value": 1.19599
+      },
+      {
+        "date": "2019-02-28",
+        "value": 1.1986
+      },
+      {
+        "date": "2019-03-31",
+        "value": 1.2382
+      },
+      {
+        "date": "2019-04-30",
+        "value": 1.24426
+      },
+      {
+        "date": "2019-05-31",
+        "value": 1.26082
+      },
+      {
+        "date": "2019-06-30",
+        "value": 1.26236
+      },
+      {
+        "date": "2019-07-31",
+        "value": 1.25234
+      },
+      {
+        "date": "2019-08-31",
+        "value": 1.25595
+      },
+      {
+        "date": "2019-09-30",
+        "value": 1.27773
+      },
+      {
+        "date": "2019-10-31",
+        "value": 1.30234
+      },
+      {
+        "date": "2019-11-30",
+        "value": 1.31468
+      },
+      {
+        "date": "2019-12-31",
+        "value": 1.32181
+      },
+      {
+        "date": "2020-01-31",
+        "value": 1.32221
+      },
+      {
+        "date": "2020-02-29",
+        "value": 1.30546
+      },
+      {
+        "date": "2020-03-31",
+        "value": 1.21398
+      },
+      {
+        "date": "2020-04-30",
+        "value": 1.26479
+      },
+      {
+        "date": "2020-05-31",
+        "value": 1.26899
+      },
+      {
+        "date": "2020-06-30",
+        "value": 1.30612
+      },
+      {
+        "date": "2020-07-31",
+        "value": 1.34269
+      },
+      {
+        "date": "2020-08-31",
+        "value": 1.35716
+      },
+      {
+        "date": "2020-09-30",
+        "value": 1.35977
+      },
+      {
+        "date": "2020-10-31",
+        "value": 1.38319
+      },
+      {
+        "date": "2020-11-30",
+        "value": 1.442
+      },
+      {
+        "date": "2020-12-31",
+        "value": 1.48461
+      },
+      {
+        "date": "2021-01-31",
+        "value": 1.47638
+      },
+      {
+        "date": "2021-02-28",
+        "value": 1.5061
+      },
+      {
+        "date": "2021-03-31",
+        "value": 1.51866
+      },
+      {
+        "date": "2021-04-30",
+        "value": 1.52565
+      },
+      {
+        "date": "2021-05-31",
+        "value": 1.56874
+      },
+      {
+        "date": "2021-06-30",
+        "value": 1.57862
+      },
+      {
+        "date": "2021-07-31",
+        "value": 1.5904
+      },
+      {
+        "date": "2021-08-31",
+        "value": 1.64364
+      },
+      {
+        "date": "2021-09-30",
+        "value": 1.67285
+      },
+      {
+        "date": "2021-10-31",
+        "value": 1.67911
+      },
+      {
+        "date": "2021-11-30",
+        "value": 1.66525
+      },
+      {
+        "date": "2021-12-31",
+        "value": 1.67778
+      },
+      {
+        "date": "2022-01-31",
+        "value": 1.68292
+      },
+      {
+        "date": "2022-02-28",
+        "value": 1.66645
+      },
+      {
+        "date": "2022-03-31",
+        "value": 1.69252
+      },
+      {
+        "date": "2022-04-30",
+        "value": 1.6835
+      },
+      {
+        "date": "2022-05-31",
+        "value": 1.66406
+      },
+      {
+        "date": "2022-06-30",
+        "value": 1.64444
+      },
+      {
+        "date": "2022-07-31",
+        "value": 1.69548
+      },
+      {
+        "date": "2022-08-31",
+        "value": 1.72608
+      },
+      {
+        "date": "2022-09-30",
+        "value": 1.71175
+      },
+      {
+        "date": "2022-10-31",
+        "value": 1.74549
+      },
+      {
+        "date": "2022-11-30",
+        "value": 1.77576
+      },
+      {
+        "date": "2022-12-31",
+        "value": 1.76198
+      },
+      {
+        "date": "2023-01-31",
+        "value": 1.75518
+      },
+      {
+        "date": "2023-02-28",
+        "value": 1.74676
+      },
+      {
+        "date": "2023-03-31",
+        "value": 1.75946
+      },
+      {
+        "date": "2023-04-30",
+        "value": 1.79369
+      },
+      {
+        "date": "2023-05-31",
+        "value": 1.82244
+      },
+      {
+        "date": "2023-06-30",
+        "value": 1.84978
+      },
+      {
+        "date": "2023-07-31",
+        "value": 1.87682
+      },
+      {
+        "date": "2023-08-31",
+        "value": 1.87285
+      },
+      {
+        "date": "2023-09-30",
+        "value": 1.89234
+      },
+      {
+        "date": "2023-10-31",
+        "value": 1.87925
+      },
+      {
+        "date": "2023-11-30",
+        "value": 1.92681
+      },
+      {
+        "date": "2023-12-31",
+        "value": 1.98778
+      },
+      {
+        "date": "2024-01-31",
+        "value": 2.00396
+      },
+      {
+        "date": "2024-02-29",
+        "value": 2.0226
+      },
+      {
+        "date": "2024-03-31",
+        "value": 2.04069
+      },
+      {
+        "date": "2024-04-30",
+        "value": 2.05678
+      },
+      {
+        "date": "2024-05-31",
+        "value": 2.0725
+      },
+      {
+        "date": "2024-06-30",
+        "value": 2.12692
+      },
+      {
+        "date": "2024-07-31",
+        "value": 2.16819
+      },
+      {
+        "date": "2024-08-31",
+        "value": 2.19353
+      },
+      {
+        "date": "2024-09-30",
+        "value": 2.2257
+      },
+      {
+        "date": "2024-10-31",
+        "value": 2.18768
+      },
+      {
+        "date": "2024-11-30",
+        "value": 2.19605
+      },
+      {
+        "date": "2024-12-31",
+        "value": 2.19205
+      },
+      {
+        "date": "2025-01-31",
+        "value": 2.19601
+      },
+      {
+        "date": "2025-02-28",
+        "value": 2.15801
+      },
+      {
+        "date": "2025-03-31",
+        "value": 2.21842
+      },
+      {
+        "date": "2025-04-30",
+        "value": 2.262
+      },
+      {
+        "date": "2025-05-31",
+        "value": 2.29066
+      },
+      {
+        "date": "2025-06-30",
+        "value": 2.31069
+      },
+      {
+        "date": "2025-07-31",
+        "value": 2.30135
+      },
+      {
+        "date": "2025-08-31",
+        "value": 2.287
+      },
+      {
+        "date": "2025-09-30",
+        "value": 2.30822
+      },
+      {
+        "date": "2025-10-31",
+        "value": 2.35087
+      },
+      {
+        "date": "2025-11-30",
+        "value": 2.37171
+      },
+      {
+        "date": "2025-12-31",
+        "value": 2.37564
+      },
+      {
+        "date": "2026-01-31",
+        "value": 2.35398
+      },
+      {
+        "date": "2026-02-28",
+        "value": 2.36396
+      },
+      {
+        "date": "2026-03-31",
+        "value": 2.27321
+      },
+      {
+        "date": "2026-04-30",
+        "value": 2.3324
+      },
+      {
+        "date": "2026-05-31",
+        "value": 2.32366
+      },
+      {
+        "date": "2026-06-30",
+        "value": 2.36507
+      },
+      {
+        "date": "2026-07-31",
+        "value": 2.38647
+      },
+      {
+        "date": "2026-08-31",
+        "value": 2.38227
+      },
+      {
+        "date": "2026-09-30",
+        "value": 2.34229
+      }
+    ],
+    "disclaimer": "Past performance may or may not be sustained in future and is not a guarantee of future returns.",
+    "funds": {
+      "120389": "Axis Liquid Fund",
+      "120154": "Kotak Conservative Hybrid Fund",
+      "133791": "Kotak Corporate Bond Fund",
+      "149039": "Navi Nifty 50 Index Fund"
+    }
+  },
+  "narrative": "Plan for Mr. Raghavan (Chennai) (age 68). Investible surplus: Rs 0/month. Risk profile: capacity 73/100, tolerance 45/100; conflict rule min(capacity, tolerance) gives Moderately Conservative for the longest goal (tolerance binds). Behavioural cap applied: Client depends on the corpus for income; sequence-of-returns risk caps equity exposure. Monthly income for 25 years: corpus Rs 80,00,000 in a 3-bucket structure; initial withdrawal Rs 35,000/month (5.2% a year). Under base assumptions (8.04% return, 6% inflation) the corpus lasts 17.8 of 25 years; under a -2% return stress it lasts 15.3 years. Sustainable inflation-indexed spending under base assumptions: Rs 51,581/month in today's money (pension included).\n\nReturns shown are assumptions, not guarantees. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.\nFee-only SEBI-registered Investment Adviser. We recommend Direct plans only, receive no commissions, distribution fees or other compensation from any AMC or product manufacturer.",
+  "narrative_filter": {
+    "rewrites": [],
+    "disclaimers_added": 2
+  },
+  "blocked": true,
+  "meta": {
+    "engine": "deterministic",
+    "inputs_hash": "fb0cf99a69efa598",
+    "overrides": {}
+  }
+}

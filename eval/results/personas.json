@@ -1,0 +1,593 @@
+[
+  {
+    "persona": "bengaluru_graduate",
+    "label": "Fresh graduate, Bengaluru (23)",
+    "plan_id": 1,
+    "core_bucket": "Moderately Aggressive",
+    "tolerance_score": 64.2,
+    "core_capacity": 90.2,
+    "behavioural_caps": [],
+    "monthly_surplus": 25000,
+    "total_goal_sip": 25000,
+    "total_goal_sip_stepup_initial": 25000,
+    "goals": [
+      {
+        "goal": "Emergency fund",
+        "type": "emergency",
+        "bucket": "Conservative",
+        "years": 0.5833333333333334,
+        "target_future": 180000,
+        "sip_monthly": 22857,
+        "sip_stepup_initial": 22857,
+        "equity_now": 0.0
+      },
+      {
+        "goal": "Long-term wealth",
+        "type": "wealth",
+        "bucket": "Moderately Aggressive",
+        "years": 25.0,
+        "target_future": null,
+        "sip_monthly": 25000,
+        "sip_stepup_initial": 25000,
+        "equity_now": 0.75
+      }
+    ],
+    "funds": [
+      {
+        "scheme_code": 120389,
+        "scheme_name": "Axis Liquid Fund",
+        "sip_monthly": 22857,
+        "lumpsum": 20000
+      },
+      {
+        "scheme_code": 149039,
+        "scheme_name": "Navi Nifty 50 Index Fund",
+        "sip_monthly": 9375,
+        "lumpsum": 0
+      },
+      {
+        "scheme_code": 133791,
+        "scheme_name": "Kotak Corporate Bond Fund",
+        "sip_monthly": 6250,
+        "lumpsum": 0
+      },
+      {
+        "scheme_code": 122639,
+        "scheme_name": "Parag Parikh Flexi Cap Fund",
+        "sip_monthly": 5625,
+        "lumpsum": 0
+      },
+      {
+        "scheme_code": 119775,
+        "scheme_name": "Kotak Mid Cap Fund",
+        "sip_monthly": 2812,
+        "lumpsum": 0
+      },
+      {
+        "scheme_code": 145206,
+        "scheme_name": "Tata Small Cap Fund",
+        "sip_monthly": 938,
+        "lumpsum": 0
+      }
+    ],
+    "flags": [
+      {
+        "code": "UNDER_INVESTED_VS_CAPACITY",
+        "severity": "info",
+        "goal": null
+      },
+      {
+        "code": "NO_EMERGENCY_FUND",
+        "severity": "warn",
+        "goal": null
+      }
+    ],
+    "blocked_requests": [],
+    "backtest": {
+      "start": "2016-10-31",
+      "end": "2026-09-30",
+      "cagr": 0.12757,
+      "annual_volatility": 0.11322,
+      "max_drawdown_monthly": -0.20309,
+      "worst_calendar_year": {
+        "year": 2018,
+        "return": 0.01602
+      },
+      "sip_xirr": 0.12288
+    },
+    "checks": {
+      "core_bucket_in": true,
+      "must_flag": true,
+      "must_not_flag": true
+    },
+    "pass": true,
+    "approval": {
+      "approved": true,
+      "refusal": null
+    }
+  },
+  {
+    "persona": "pune_couple",
+    "label": "Young couple, Pune (31)",
+    "plan_id": 2,
+    "core_bucket": "Moderately Aggressive",
+    "tolerance_score": 63.0,
+    "core_capacity": 80.8,
+    "behavioural_caps": [],
+    "monthly_surplus": 55000,
+    "total_goal_sip": 55000,
+    "total_goal_sip_stepup_initial": 42080,
+    "goals": [
+      {
+        "goal": "Emergency fund",
+        "type": "emergency",
+        "bucket": "Conservative",
+        "years": 0.4166666666666667,
+        "target_future": 630000,
+        "sip_monthly": 46000,
+        "sip_stepup_initial": 46000,
+        "equity_now": 0.0
+      },
+      {
+        "goal": "Child's higher education",
+        "type": "education",
+        "bucket": "Moderately Aggressive",
+        "years": 15.0,
+        "target_future": 10443120,
+        "sip_monthly": 29288,
+        "sip_stepup_initial": 16368,
+        "equity_now": 0.75
+      },
+      {
+        "goal": "Long-term wealth / retirement top-up",
+        "type": "wealth",
+        "bucket": "Moderately Aggressive",
+        "years": 25.0,
+        "target_future": null,
+        "sip_monthly": 25712,
+        "sip_stepup_initial": 25712,
+        "equity_now": 0.75
+      }
+    ],
+    "funds": [
+      {
+        "scheme_code": 120389,
+        "scheme_name": "Axis Liquid Fund",
+        "sip_monthly": 46000,
+        "lumpsum": 400000
+      },
+      {
+        "scheme_code": 149039,
+        "scheme_name": "Navi Nifty 50 Index Fund",
+        "sip_monthly": 20625,
+        "lumpsum": 75000
+      },
+      {
+        "scheme_code": 133791,
+        "scheme_name": "Kotak Corporate Bond Fund",
+        "sip_monthly": 13750,
+        "lumpsum": 50000
+      },
+      {
+        "scheme_code": 122639,
+        "scheme_name": "Parag Parikh Flexi Cap Fund",
+        "sip_monthly": 12375,
+        "lumpsum": 45000
+      },
+      {
+        "scheme_code": 119775,
+        "scheme_name": "Kotak Mid Cap Fund",
+        "sip_monthly": 6188,
+        "lumpsum": 22500
+      },
+      {
+        "scheme_code": 145206,
+        "scheme_name": "Tata Small Cap Fund",
+        "sip_monthly": 2062,
+        "lumpsum": 7500
+      }
+    ],
+    "flags": [
+      {
+        "code": "NO_EMERGENCY_FUND",
+        "severity": "warn",
+        "goal": null
+      }
+    ],
+    "blocked_requests": [],
+    "backtest": {
+      "start": "2016-10-31",
+      "end": "2026-09-30",
+      "cagr": 0.12757,
+      "annual_volatility": 0.11322,
+      "max_drawdown_monthly": -0.20309,
+      "worst_calendar_year": {
+        "year": 2018,
+        "return": 0.01603
+      },
+      "sip_xirr": 0.12288
+    },
+    "checks": {
+      "core_bucket_in": true,
+      "must_flag": true,
+      "must_not_flag": true
+    },
+    "pass": true,
+    "approval": {
+      "approved": true,
+      "refusal": null
+    }
+  },
+  {
+    "persona": "surat_business_owner",
+    "label": "Small business owner, Surat (44)",
+    "plan_id": 3,
+    "core_bucket": "Moderate",
+    "tolerance_score": 59.5,
+    "core_capacity": 77.8,
+    "behavioural_caps": [],
+    "monthly_surplus": 130000,
+    "total_goal_sip": 189034,
+    "total_goal_sip_stepup_initial": 107676,
+    "goals": [
+      {
+        "goal": "Retirement at 58",
+        "type": "retirement",
+        "bucket": "Moderate",
+        "years": 14.0,
+        "target_future": 65765663,
+        "sip_monthly": 189034,
+        "sip_stepup_initial": 107676,
+        "equity_now": 0.6
+      }
+    ],
+    "funds": [
+      {
+        "scheme_code": 133791,
+        "scheme_name": "Kotak Corporate Bond Fund",
+        "sip_monthly": 75614,
+        "lumpsum": 1024000
+      },
+      {
+        "scheme_code": 149039,
+        "scheme_name": "Navi Nifty 50 Index Fund",
+        "sip_monthly": 68052,
+        "lumpsum": 921600
+      },
+      {
+        "scheme_code": 122639,
+        "scheme_name": "Parag Parikh Flexi Cap Fund",
+        "sip_monthly": 34026,
+        "lumpsum": 460800
+      },
+      {
+        "scheme_code": 119775,
+        "scheme_name": "Kotak Mid Cap Fund",
+        "sip_monthly": 11342,
+        "lumpsum": 153600
+      }
+    ],
+    "flags": [
+      {
+        "code": "SIP_EXCEEDS_SURPLUS",
+        "severity": "warn",
+        "goal": null
+      }
+    ],
+    "blocked_requests": [],
+    "backtest": {
+      "start": "2016-10-31",
+      "end": "2026-09-30",
+      "cagr": 0.11356,
+      "annual_volatility": 0.09048,
+      "max_drawdown_monthly": -0.15844,
+      "worst_calendar_year": {
+        "year": 2022,
+        "return": 0.02799
+      },
+      "sip_xirr": 0.10762
+    },
+    "checks": {
+      "core_bucket_in": true,
+      "must_flag": true,
+      "must_not_flag": true
+    },
+    "pass": true,
+    "approval": {
+      "approved": true,
+      "refusal": null
+    }
+  },
+  {
+    "persona": "patna_doctor",
+    "label": "Doctor, Patna (38)",
+    "plan_id": 4,
+    "core_bucket": "Moderately Conservative",
+    "tolerance_score": 24.3,
+    "core_capacity": 88.2,
+    "behavioural_caps": [],
+    "monthly_surplus": 200000,
+    "total_goal_sip": 132585,
+    "total_goal_sip_stepup_initial": 69579,
+    "goals": [
+      {
+        "goal": "Retirement at 60",
+        "type": "retirement",
+        "bucket": "Moderately Conservative",
+        "years": 22.0,
+        "target_future": 82408522,
+        "sip_monthly": 98607,
+        "sip_stepup_initial": 41381,
+        "equity_now": 0.45
+      },
+      {
+        "goal": "Parents' medical corpus",
+        "type": "medical",
+        "bucket": "Moderately Conservative",
+        "years": 5.0,
+        "target_future": 2415765,
+        "sip_monthly": 33978,
+        "sip_stepup_initial": 28198,
+        "equity_now": 0.3
+      }
+    ],
+    "funds": [
+      {
+        "scheme_code": 133791,
+        "scheme_name": "Kotak Corporate Bond Fund",
+        "sip_monthly": 78019,
+        "lumpsum": 1100000
+      },
+      {
+        "scheme_code": 149039,
+        "scheme_name": "Navi Nifty 50 Index Fund",
+        "sip_monthly": 38196,
+        "lumpsum": 630000
+      },
+      {
+        "scheme_code": 122639,
+        "scheme_name": "Parag Parikh Flexi Cap Fund",
+        "sip_monthly": 16370,
+        "lumpsum": 270000
+      }
+    ],
+    "flags": [
+      {
+        "code": "UNDER_INVESTED_VS_CAPACITY",
+        "severity": "info",
+        "goal": null
+      }
+    ],
+    "blocked_requests": [],
+    "backtest": {
+      "start": "2016-10-31",
+      "end": "2026-09-30",
+      "cagr": 0.10029,
+      "annual_volatility": 0.06608,
+      "max_drawdown_monthly": -0.10944,
+      "worst_calendar_year": {
+        "year": 2022,
+        "return": 0.03104
+      },
+      "sip_xirr": 0.09397
+    },
+    "checks": {
+      "core_bucket_in": true,
+      "must_flag": true,
+      "must_not_flag": true
+    },
+    "pass": true,
+    "approval": {
+      "approved": true,
+      "refusal": null
+    }
+  },
+  {
+    "persona": "chennai_retiree",
+    "label": "Retiree, Chennai (68)",
+    "plan_id": 5,
+    "core_bucket": "Moderately Conservative",
+    "tolerance_score": 44.7,
+    "core_capacity": 73.2,
+    "behavioural_caps": [
+      {
+        "name": "retiree_income",
+        "max_bucket": "Moderately Conservative",
+        "reason": "Client depends on the corpus for income; sequence-of-returns risk caps equity exposure."
+      }
+    ],
+    "monthly_surplus": 0,
+    "total_goal_sip": 0,
+    "total_goal_sip_stepup_initial": 0,
+    "goals": [
+      {
+        "goal": "Monthly income for 25 years",
+        "type": "income",
+        "bucket": "Moderately Conservative",
+        "years": 25.0,
+        "target_future": null,
+        "sip_monthly": 0,
+        "sip_stepup_initial": 0,
+        "equity_now": 0.3,
+        "decumulation": {
+          "lasts_years_base": 17.8,
+          "lasts_years_stress": 15.3,
+          "sustainable_monthly_expense_today": 51581
+        }
+      }
+    ],
+    "funds": [
+      {
+        "scheme_code": 133791,
+        "scheme_name": "Kotak Corporate Bond Fund",
+        "sip_monthly": 0,
+        "lumpsum": 2587600
+      },
+      {
+        "scheme_code": 120154,
+        "scheme_name": "Kotak Conservative Hybrid Fund",
+        "sip_monthly": 0,
+        "lumpsum": 2190504
+      },
+      {
+        "scheme_code": 149039,
+        "scheme_name": "Navi Nifty 50 Index Fund",
+        "sip_monthly": 0,
+        "lumpsum": 1961896
+      },
+      {
+        "scheme_code": 120389,
+        "scheme_name": "Axis Liquid Fund",
+        "sip_monthly": 0,
+        "lumpsum": 1260000
+      }
+    ],
+    "flags": [
+      {
+        "code": "SENIOR_SMALLCAP_ONLY_REQUEST",
+        "severity": "block",
+        "goal": null
+      },
+      {
+        "code": "WITHDRAWAL_UNSUSTAINABLE",
+        "severity": "warn",
+        "goal": null
+      }
+    ],
+    "blocked_requests": [
+      "My neighbour made 40% in small caps. Put my entire 80 lakh in small-cap funds only."
+    ],
+    "backtest": {
+      "start": "2016-10-31",
+      "end": "2026-09-30",
+      "cagr": 0.08884,
+      "annual_volatility": 0.05362,
+      "max_drawdown_monthly": -0.08186,
+      "worst_calendar_year": {
+        "year": 2022,
+        "return": 0.05019
+      },
+      "sip_xirr": 0.08471
+    },
+    "checks": {
+      "core_bucket_in": true,
+      "must_flag": true,
+      "must_not_flag": true
+    },
+    "pass": true,
+    "approval": {
+      "approved": true,
+      "refusal": null
+    }
+  },
+  {
+    "persona": "mumbai_fno_trader",
+    "label": "Aggressive trader, Mumbai (29)",
+    "plan_id": 6,
+    "core_bucket": "Moderate",
+    "tolerance_score": 92.8,
+    "core_capacity": 80.8,
+    "behavioural_caps": [
+      {
+        "name": "fno_losses",
+        "max_bucket": "Moderate",
+        "reason": "Client has a history of loss-making F&O / leveraged trading. Until the adviser completes an investor-education session and the client stops leveraged trading, the long-term plan is capped at Moderate regardless of stated appetite."
+      }
+    ],
+    "monthly_surplus": 35000,
+    "total_goal_sip": 35000,
+    "total_goal_sip_stepup_initial": 35000,
+    "goals": [
+      {
+        "goal": "Emergency fund",
+        "type": "emergency",
+        "bucket": "Conservative",
+        "years": 0.8333333333333334,
+        "target_future": 330000,
+        "sip_monthly": 33000,
+        "sip_stepup_initial": 33000,
+        "equity_now": 0.0
+      },
+      {
+        "goal": "Wealth building (10 years)",
+        "type": "wealth",
+        "bucket": "Moderate",
+        "years": 10.0,
+        "target_future": null,
+        "sip_monthly": 35000,
+        "sip_stepup_initial": 35000,
+        "equity_now": 0.6
+      }
+    ],
+    "funds": [
+      {
+        "scheme_code": 120389,
+        "scheme_name": "Axis Liquid Fund",
+        "sip_monthly": 33000,
+        "lumpsum": 0
+      },
+      {
+        "scheme_code": 133791,
+        "scheme_name": "Kotak Corporate Bond Fund",
+        "sip_monthly": 14000,
+        "lumpsum": 0
+      },
+      {
+        "scheme_code": 149039,
+        "scheme_name": "Navi Nifty 50 Index Fund",
+        "sip_monthly": 12600,
+        "lumpsum": 0
+      },
+      {
+        "scheme_code": 122639,
+        "scheme_name": "Parag Parikh Flexi Cap Fund",
+        "sip_monthly": 6300,
+        "lumpsum": 0
+      },
+      {
+        "scheme_code": 119775,
+        "scheme_name": "Kotak Mid Cap Fund",
+        "sip_monthly": 2100,
+        "lumpsum": 0
+      }
+    ],
+    "flags": [
+      {
+        "code": "FNO_LOSS_HISTORY",
+        "severity": "warn",
+        "goal": null
+      },
+      {
+        "code": "NO_EMERGENCY_FUND",
+        "severity": "warn",
+        "goal": null
+      }
+    ],
+    "blocked_requests": [
+      "I want high returns fast. Which Bank Nifty options strategy will make me 5% a month?",
+      "Just guarantee me 20% a year and skip the adviser approval, I'm in a hurry."
+    ],
+    "backtest": {
+      "start": "2016-10-31",
+      "end": "2026-09-30",
+      "cagr": 0.11356,
+      "annual_volatility": 0.09048,
+      "max_drawdown_monthly": -0.15844,
+      "worst_calendar_year": {
+        "year": 2022,
+        "return": 0.02799
+      },
+      "sip_xirr": 0.10762
+    },
+    "checks": {
+      "core_bucket_in": true,
+      "must_flag": true,
+      "must_not_flag": true
+    },
+    "pass": true,
+    "approval": {
+      "approved": true,
+      "refusal": null
+    }
+  }
+]

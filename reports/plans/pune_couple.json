@@ -1,0 +1,1669 @@
+{
+  "client": {
+    "name": "Rohan & Sneha (Pune)",
+    "age": 31,
+    "city": "Pune",
+    "occupation": "Dual-income salaried",
+    "income_monthly": 160000.0,
+    "other_income_monthly": 0.0,
+    "income_stability": "dual_income",
+    "expenses_monthly": 60000.0,
+    "emi_monthly": 45000.0,
+    "dependants": 1,
+    "emergency_fund": 400000.0,
+    "retired": false,
+    "fno_trading_history": false,
+    "fno_net_losses": false,
+    "tolerance_answers": {
+      "q_drawdown_reaction": "hold",
+      "q_past_behaviour": "held",
+      "q_loss_vs_gain": "b",
+      "q_experience": "3to7",
+      "q_primary_objective": "balanced",
+      "q_volatility_comfort": "ok",
+      "q_loss_sleep": "20"
+    },
+    "goals": [
+      {
+        "name": "Emergency fund",
+        "type": "emergency",
+        "years": 1.0,
+        "target_today": 630000.0,
+        "inflation_key": "general",
+        "existing_corpus": 0.0,
+        "monthly_expense_today": null,
+        "years_in_retirement": null,
+        "corpus": null,
+        "pension_monthly": null,
+        "pension_indexed": false,
+        "priority": 0
+      },
+      {
+        "name": "Child's higher education",
+        "type": "education",
+        "years": 15.0,
+        "target_today": 2500000.0,
+        "inflation_key": "education",
+        "existing_corpus": 200000.0,
+        "monthly_expense_today": null,
+        "years_in_retirement": null,
+        "corpus": null,
+        "pension_monthly": null,
+        "pension_indexed": false,
+        "priority": 1
+      },
+      {
+        "name": "Long-term wealth / retirement top-up",
+        "type": "wealth",
+        "years": 25.0,
+        "target_today": null,
+        "inflation_key": "general",
+        "existing_corpus": 0.0,
+        "monthly_expense_today": null,
+        "years_in_retirement": null,
+        "corpus": null,
+        "pension_monthly": null,
+        "pension_indexed": false,
+        "priority": 1
+      }
+    ],
+    "client_requests": [],
+    "assumptions_note": ""
+  },
+  "profile": {
+    "tolerance": {
+      "score": 63.0,
+      "components": [
+        {
+          "question": "If your portfolio fell 20% in three months, what would you most likely do?",
+          "answer": "Hold and wait",
+          "score": 70,
+          "weight": 0.22
+        },
+        {
+          "question": "During a past market fall (e.g. March 2020), what did you actually do?",
+          "answer": "I held",
+          "score": 70,
+          "weight": 0.18
+        },
+        {
+          "question": "Which one-year outcome range would you choose?",
+          "answer": "Worst -8%, best +15%",
+          "score": 40,
+          "weight": 0.18
+        },
+        {
+          "question": "How long have you invested in equity / equity mutual funds?",
+          "answer": "3 to 7 years",
+          "score": 70,
+          "weight": 0.12
+        },
+        {
+          "question": "What matters most for this money?",
+          "answer": "Balance of growth and safety",
+          "score": 60,
+          "weight": 0.12
+        },
+        {
+          "question": "How do you feel about investments whose value changes a lot day to day?",
+          "answer": "Comfortable",
+          "score": 70,
+          "weight": 0.1
+        },
+        {
+          "question": "What is the largest one-year loss you could live with without changing your plan?",
+          "answer": "Up to 20%",
+          "score": 65,
+          "weight": 0.08
+        }
+      ],
+      "missing": [],
+      "note": ""
+    },
+    "conflict_rule": "final risk score = min(capacity, tolerance). If tolerance exceeds capacity by 25+ points, capacity binds and the adviser is prompted to educate the client. If capacity exceeds tolerance by 25+ points, tolerance binds (never auto-raised) and the adviser is prompted to discuss the cost of being too conservative. Explicit behavioural caps (F&O loss history, retiree income dependence) are applied afterwards.",
+    "behavioural_caps": [],
+    "per_goal": [
+      {
+        "goal": "Emergency fund",
+        "goal_type": "emergency",
+        "horizon_years": 1.0,
+        "capacity": {
+          "score": 55.8,
+          "components": [
+            {
+              "factor": "age",
+              "score": 85.0,
+              "weight": 0.15,
+              "reason": "Age 31"
+            },
+            {
+              "factor": "horizon",
+              "score": 0.0,
+              "weight": 0.25,
+              "reason": "Goal horizon 1 years"
+            },
+            {
+              "factor": "income_stability",
+              "score": 95.0,
+              "weight": 0.15,
+              "reason": "Income type: dual income"
+            },
+            {
+              "factor": "emi_ratio",
+              "score": 45.0,
+              "weight": 0.15,
+              "reason": "EMI is 28% of income"
+            },
+            {
+              "factor": "dependants",
+              "score": 80.0,
+              "weight": 0.1,
+              "reason": "1 dependant(s)"
+            },
+            {
+              "factor": "emergency_fund",
+              "score": 60.0,
+              "weight": 0.1,
+              "reason": "Emergency fund covers 3.8 of 6 target months"
+            },
+            {
+              "factor": "surplus_ratio",
+              "score": 80.0,
+              "weight": 0.1,
+              "reason": "Investible surplus is 34% of income"
+            }
+          ],
+          "metrics": {
+            "emergency_months": 3.81,
+            "emergency_target_months": 6,
+            "emi_ratio": 0.2812,
+            "surplus_ratio": 0.3438
+          }
+        },
+        "tolerance_score": 63.0,
+        "final_score": 55.8,
+        "binding": "capacity",
+        "bucket": "Moderate",
+        "behavioural_caps_applied": [],
+        "flags": []
+      },
+      {
+        "goal": "Child's higher education",
+        "goal_type": "education",
+        "horizon_years": 15.0,
+        "capacity": {
+          "score": 80.8,
+          "components": [
+            {
+              "factor": "age",
+              "score": 85.0,
+              "weight": 0.15,
+              "reason": "Age 31"
+            },
+            {
+              "factor": "horizon",
+              "score": 100.0,
+              "weight": 0.25,
+              "reason": "Goal horizon 15 years"
+            },
+            {
+              "factor": "income_stability",
+              "score": 95.0,
+              "weight": 0.15,
+              "reason": "Income type: dual income"
+            },
+            {
+              "factor": "emi_ratio",
+              "score": 45.0,
+              "weight": 0.15,
+              "reason": "EMI is 28% of income"
+            },
+            {
+              "factor": "dependants",
+              "score": 80.0,
+              "weight": 0.1,
+              "reason": "1 dependant(s)"
+            },
+            {
+              "factor": "emergency_fund",
+              "score": 60.0,
+              "weight": 0.1,
+              "reason": "Emergency fund covers 3.8 of 6 target months"
+            },
+            {
+              "factor": "surplus_ratio",
+              "score": 80.0,
+              "weight": 0.1,
+              "reason": "Investible surplus is 34% of income"
+            }
+          ],
+          "metrics": {
+            "emergency_months": 3.81,
+            "emergency_target_months": 6,
+            "emi_ratio": 0.2812,
+            "surplus_ratio": 0.3438
+          }
+        },
+        "tolerance_score": 63.0,
+        "final_score": 63.0,
+        "binding": "tolerance",
+        "bucket": "Moderately Aggressive",
+        "behavioural_caps_applied": [],
+        "flags": []
+      },
+      {
+        "goal": "Long-term wealth / retirement top-up",
+        "goal_type": "wealth",
+        "horizon_years": 25.0,
+        "capacity": {
+          "score": 80.8,
+          "components": [
+            {
+              "factor": "age",
+              "score": 85.0,
+              "weight": 0.15,
+              "reason": "Age 31"
+            },
+            {
+              "factor": "horizon",
+              "score": 100.0,
+              "weight": 0.25,
+              "reason": "Goal horizon 25 years"
+            },
+            {
+              "factor": "income_stability",
+              "score": 95.0,
+              "weight": 0.15,
+              "reason": "Income type: dual income"
+            },
+            {
+              "factor": "emi_ratio",
+              "score": 45.0,
+              "weight": 0.15,
+              "reason": "EMI is 28% of income"
+            },
+            {
+              "factor": "dependants",
+              "score": 80.0,
+              "weight": 0.1,
+              "reason": "1 dependant(s)"
+            },
+            {
+              "factor": "emergency_fund",
+              "score": 60.0,
+              "weight": 0.1,
+              "reason": "Emergency fund covers 3.8 of 6 target months"
+            },
+            {
+              "factor": "surplus_ratio",
+              "score": 80.0,
+              "weight": 0.1,
+              "reason": "Investible surplus is 34% of income"
+            }
+          ],
+          "metrics": {
+            "emergency_months": 3.81,
+            "emergency_target_months": 6,
+            "emi_ratio": 0.2812,
+            "surplus_ratio": 0.3438
+          }
+        },
+        "tolerance_score": 63.0,
+        "final_score": 63.0,
+        "binding": "tolerance",
+        "bucket": "Moderately Aggressive",
+        "behavioural_caps_applied": [],
+        "flags": []
+      }
+    ],
+    "core_bucket": "Moderately Aggressive",
+    "core_capacity": 80.8
+  },
+  "goals": [
+    {
+      "goal": "Emergency fund",
+      "type": "emergency",
+      "bucket": "Conservative",
+      "years": 0.4166666666666667,
+      "target_today": 630000,
+      "target_future": 630000,
+      "existing_corpus": 400000,
+      "gap": 230000,
+      "sip_monthly": 46000,
+      "sip_stepup_initial": 46000,
+      "sip_months": 5,
+      "starts_after_months": 0,
+      "weights_now": {
+        "liquid": 1.0
+      },
+      "equity_now": 0.0,
+      "expected_return_now": 0.06,
+      "glide_path": [],
+      "note": "Build 6 months of expenses+EMI in a liquid fund over 5 month(s) before long-term SIPs start."
+    },
+    {
+      "goal": "Child's higher education",
+      "type": "education",
+      "bucket": "Moderately Aggressive",
+      "years": 15.0,
+      "inflation": 0.1,
+      "inflation_key": "education",
+      "target_today": 2500000,
+      "target_future": 10443120,
+      "existing_corpus": 200000,
+      "existing_corpus_fv": 715719,
+      "gap": 9727401,
+      "sip_monthly": 29288,
+      "sip_stepup_initial": 16368,
+      "step_up_rate": 0.1,
+      "sip_constant_return_formula": 25527,
+      "sip_monthly_stress": 34448,
+      "sip_months": 175,
+      "starts_after_months": 5,
+      "weights_now": {
+        "equity_large_index": 0.375,
+        "equity_flexi": 0.225,
+        "equity_mid": 0.1125,
+        "equity_small": 0.0375,
+        "debt_core": 0.25
+      },
+      "equity_now": 0.75,
+      "expected_return_now": 0.1,
+      "glide_path": [
+        {
+          "year": 0,
+          "years_left": 15.0,
+          "age": 31,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 1,
+          "years_left": 14.0,
+          "age": 32,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 2,
+          "years_left": 13.0,
+          "age": 33,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 3,
+          "years_left": 12.0,
+          "age": 34,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 4,
+          "years_left": 11.0,
+          "age": 35,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 5,
+          "years_left": 10.0,
+          "age": 36,
+          "equity": 0.7,
+          "liquid": 0.0,
+          "debt": 0.3,
+          "expected_return": 0.098
+        },
+        {
+          "year": 6,
+          "years_left": 9.0,
+          "age": 37,
+          "equity": 0.7,
+          "liquid": 0.0,
+          "debt": 0.3,
+          "expected_return": 0.098
+        },
+        {
+          "year": 7,
+          "years_left": 8.0,
+          "age": 38,
+          "equity": 0.7,
+          "liquid": 0.0,
+          "debt": 0.3,
+          "expected_return": 0.098
+        },
+        {
+          "year": 8,
+          "years_left": 7.0,
+          "age": 39,
+          "equity": 0.5,
+          "liquid": 0.0,
+          "debt": 0.5,
+          "expected_return": 0.09
+        },
+        {
+          "year": 9,
+          "years_left": 6.0,
+          "age": 40,
+          "equity": 0.5,
+          "liquid": 0.0,
+          "debt": 0.5,
+          "expected_return": 0.09
+        },
+        {
+          "year": 10,
+          "years_left": 5.0,
+          "age": 41,
+          "equity": 0.3,
+          "liquid": 0.0,
+          "debt": 0.7,
+          "expected_return": 0.082
+        },
+        {
+          "year": 11,
+          "years_left": 4.0,
+          "age": 42,
+          "equity": 0.3,
+          "liquid": 0.0,
+          "debt": 0.7,
+          "expected_return": 0.082
+        },
+        {
+          "year": 12,
+          "years_left": 3.0,
+          "age": 43,
+          "equity": 0.0,
+          "liquid": 0.3,
+          "debt": 0.7,
+          "expected_return": 0.067
+        },
+        {
+          "year": 13,
+          "years_left": 2.0,
+          "age": 44,
+          "equity": 0.0,
+          "liquid": 0.3,
+          "debt": 0.7,
+          "expected_return": 0.067
+        },
+        {
+          "year": 14,
+          "years_left": 1.0,
+          "age": 45,
+          "equity": 0.0,
+          "liquid": 1.0,
+          "debt": 0.0,
+          "expected_return": 0.06
+        },
+        {
+          "year": 15,
+          "years_left": 0.0,
+          "age": 46,
+          "equity": 0.0,
+          "liquid": 1.0,
+          "debt": 0.0,
+          "expected_return": 0.06
+        }
+      ]
+    },
+    {
+      "goal": "Long-term wealth / retirement top-up",
+      "type": "wealth",
+      "bucket": "Moderately Aggressive",
+      "years": 25.0,
+      "inflation": 0.06,
+      "inflation_key": "general",
+      "target_today": null,
+      "target_future": null,
+      "existing_corpus": 0,
+      "existing_corpus_fv": 0,
+      "gap": null,
+      "sip_monthly": 25712,
+      "sip_stepup_initial": 25712,
+      "step_up_rate": 0.1,
+      "sip_constant_return_formula": null,
+      "sip_monthly_stress": null,
+      "sip_months": 295,
+      "starts_after_months": 5,
+      "weights_now": {
+        "equity_large_index": 0.375,
+        "equity_flexi": 0.225,
+        "equity_mid": 0.1125,
+        "equity_small": 0.0375,
+        "debt_core": 0.25
+      },
+      "equity_now": 0.75,
+      "expected_return_now": 0.1,
+      "glide_path": [
+        {
+          "year": 0,
+          "years_left": 25.0,
+          "age": 31,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 1,
+          "years_left": 24.0,
+          "age": 32,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 2,
+          "years_left": 23.0,
+          "age": 33,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 3,
+          "years_left": 22.0,
+          "age": 34,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 4,
+          "years_left": 21.0,
+          "age": 35,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 5,
+          "years_left": 20.0,
+          "age": 36,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 6,
+          "years_left": 19.0,
+          "age": 37,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 7,
+          "years_left": 18.0,
+          "age": 38,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 8,
+          "years_left": 17.0,
+          "age": 39,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 9,
+          "years_left": 16.0,
+          "age": 40,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 10,
+          "years_left": 15.0,
+          "age": 41,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 11,
+          "years_left": 14.0,
+          "age": 42,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 12,
+          "years_left": 13.0,
+          "age": 43,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 13,
+          "years_left": 12.0,
+          "age": 44,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 14,
+          "years_left": 11.0,
+          "age": 45,
+          "equity": 0.75,
+          "liquid": 0.0,
+          "debt": 0.25,
+          "expected_return": 0.1
+        },
+        {
+          "year": 15,
+          "years_left": 10.0,
+          "age": 46,
+          "equity": 0.7,
+          "liquid": 0.0,
+          "debt": 0.3,
+          "expected_return": 0.098
+        },
+        {
+          "year": 16,
+          "years_left": 9.0,
+          "age": 47,
+          "equity": 0.7,
+          "liquid": 0.0,
+          "debt": 0.3,
+          "expected_return": 0.098
+        },
+        {
+          "year": 17,
+          "years_left": 8.0,
+          "age": 48,
+          "equity": 0.7,
+          "liquid": 0.0,
+          "debt": 0.3,
+          "expected_return": 0.098
+        },
+        {
+          "year": 18,
+          "years_left": 7.0,
+          "age": 49,
+          "equity": 0.5,
+          "liquid": 0.0,
+          "debt": 0.5,
+          "expected_return": 0.09
+        },
+        {
+          "year": 19,
+          "years_left": 6.0,
+          "age": 50,
+          "equity": 0.5,
+          "liquid": 0.0,
+          "debt": 0.5,
+          "expected_return": 0.09
+        },
+        {
+          "year": 20,
+          "years_left": 5.0,
+          "age": 51,
+          "equity": 0.3,
+          "liquid": 0.0,
+          "debt": 0.7,
+          "expected_return": 0.082
+        },
+        {
+          "year": 21,
+          "years_left": 4.0,
+          "age": 52,
+          "equity": 0.3,
+          "liquid": 0.0,
+          "debt": 0.7,
+          "expected_return": 0.082
+        },
+        {
+          "year": 22,
+          "years_left": 3.0,
+          "age": 53,
+          "equity": 0.0,
+          "liquid": 0.3,
+          "debt": 0.7,
+          "expected_return": 0.067
+        },
+        {
+          "year": 23,
+          "years_left": 2.0,
+          "age": 54,
+          "equity": 0.0,
+          "liquid": 0.3,
+          "debt": 0.7,
+          "expected_return": 0.067
+        },
+        {
+          "year": 24,
+          "years_left": 1.0,
+          "age": 55,
+          "equity": 0.0,
+          "liquid": 1.0,
+          "debt": 0.0,
+          "expected_return": 0.06
+        },
+        {
+          "year": 25,
+          "years_left": 0.0,
+          "age": 56,
+          "equity": 0.0,
+          "liquid": 1.0,
+          "debt": 0.0,
+          "expected_return": 0.06
+        }
+      ],
+      "projected_corpus": 26354479,
+      "projected_corpus_stepup": 65989892,
+      "projected_corpus_today_value": 6140557,
+      "note": "Open-ended wealth goal funded with the residual monthly surplus."
+    }
+  ],
+  "cashflow": {
+    "monthly_income": 160000.0,
+    "monthly_expenses": 60000.0,
+    "monthly_emi": 45000.0,
+    "monthly_surplus": 55000,
+    "emergency_build_monthly": 46000,
+    "emergency_build_months": 5,
+    "total_goal_sip": 55000,
+    "total_goal_sip_stepup_initial": 42080,
+    "sip_exceeds_surplus": false,
+    "sip_stepup_exceeds_surplus": false,
+    "idle_cash_redeployed": null
+  },
+  "assumptions": {
+    "inflation": {
+      "general": 0.06,
+      "education": 0.1,
+      "medical": 0.1,
+      "retirement_expenses": 0.06
+    },
+    "expected_returns": {
+      "equity": 0.11,
+      "debt": 0.07,
+      "liquid": 0.06
+    },
+    "step_up_rate": 0.1,
+    "stress_shock": -0.02,
+    "snapshot_date": "2026-10-28"
+  },
+  "disclaimers": {
+    "returns": "Returns shown are assumptions, not guarantees. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.",
+    "past_performance": "Past performance may or may not be sustained in future and is not a guarantee of future returns.",
+    "conflict_of_interest": "Fee-only SEBI-registered Investment Adviser. We recommend Direct plans only, receive no commissions, distribution fees or other compensation from any AMC or product manufacturer."
+  },
+  "portfolio": [
+    {
+      "goal": "Emergency fund",
+      "sleeve": "liquid",
+      "sleeve_label": "Liquid fund (emergency fund, near-term goals)",
+      "weight": 1.0,
+      "scheme_code": 120389,
+      "scheme_name": "Axis Liquid Fund",
+      "amc": "Axis Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.13,
+      "aum_cr": 59483.4,
+      "sip_monthly": 46000,
+      "lumpsum": 400000,
+      "alternatives": [
+        "BARODA BNP PARIBAS LIQUID FUND"
+      ],
+      "has_documents": true
+    },
+    {
+      "goal": "Child's higher education",
+      "sleeve": "equity_large_index",
+      "sleeve_label": "Large-cap core (Nifty 50 index fund)",
+      "weight": 0.375,
+      "scheme_code": 149039,
+      "scheme_name": "Navi Nifty 50 Index Fund",
+      "amc": "Navi Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.1,
+      "aum_cr": 4095.0,
+      "sip_monthly": 10983,
+      "lumpsum": 75000,
+      "alternatives": [
+        "UTI Nifty 50 Index Fund"
+      ],
+      "has_documents": false
+    },
+    {
+      "goal": "Child's higher education",
+      "sleeve": "equity_flexi",
+      "sleeve_label": "Flexi cap (active diversified)",
+      "weight": 0.225,
+      "scheme_code": 122639,
+      "scheme_name": "Parag Parikh Flexi Cap Fund",
+      "amc": "PPFAS Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.69,
+      "aum_cr": 147064.5,
+      "sip_monthly": 6590,
+      "lumpsum": 45000,
+      "alternatives": [
+        "Edelweiss Flexi Cap Fund"
+      ],
+      "has_documents": true
+    },
+    {
+      "goal": "Child's higher education",
+      "sleeve": "equity_mid",
+      "sleeve_label": "Mid cap",
+      "weight": 0.1125,
+      "scheme_code": 119775,
+      "scheme_name": "Kotak Mid Cap Fund",
+      "amc": "Kotak Mahindra Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.5352,
+      "aum_cr": 69654.8,
+      "sip_monthly": 3295,
+      "lumpsum": 22500,
+      "alternatives": [
+        "Mahindra Manulife Mid Cap Fund"
+      ],
+      "has_documents": true
+    },
+    {
+      "goal": "Child's higher education",
+      "sleeve": "equity_small",
+      "sleeve_label": "Small cap",
+      "weight": 0.0375,
+      "scheme_code": 145206,
+      "scheme_name": "Tata Small Cap Fund",
+      "amc": "Tata Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.51,
+      "aum_cr": 12995.0,
+      "sip_monthly": 1098,
+      "lumpsum": 7500,
+      "alternatives": [
+        "BANK OF INDIA SMALL CAP FUND"
+      ],
+      "has_documents": false
+    },
+    {
+      "goal": "Child's higher education",
+      "sleeve": "debt_core",
+      "sleeve_label": "High-quality debt (corporate bond / banking & PSU)",
+      "weight": 0.25,
+      "scheme_code": 133791,
+      "scheme_name": "Kotak Corporate Bond Fund",
+      "amc": "Kotak Mahindra Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.3628,
+      "aum_cr": 15006.1,
+      "sip_monthly": 7322,
+      "lumpsum": 50000,
+      "alternatives": [
+        "Kotak Banking and PSU Debt Fund"
+      ],
+      "has_documents": true
+    },
+    {
+      "goal": "Long-term wealth / retirement top-up",
+      "sleeve": "equity_large_index",
+      "sleeve_label": "Large-cap core (Nifty 50 index fund)",
+      "weight": 0.375,
+      "scheme_code": 149039,
+      "scheme_name": "Navi Nifty 50 Index Fund",
+      "amc": "Navi Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.1,
+      "aum_cr": 4095.0,
+      "sip_monthly": 9642,
+      "lumpsum": 0,
+      "alternatives": [
+        "UTI Nifty 50 Index Fund"
+      ],
+      "has_documents": false
+    },
+    {
+      "goal": "Long-term wealth / retirement top-up",
+      "sleeve": "equity_flexi",
+      "sleeve_label": "Flexi cap (active diversified)",
+      "weight": 0.225,
+      "scheme_code": 122639,
+      "scheme_name": "Parag Parikh Flexi Cap Fund",
+      "amc": "PPFAS Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.69,
+      "aum_cr": 147064.5,
+      "sip_monthly": 5785,
+      "lumpsum": 0,
+      "alternatives": [
+        "Edelweiss Flexi Cap Fund"
+      ],
+      "has_documents": true
+    },
+    {
+      "goal": "Long-term wealth / retirement top-up",
+      "sleeve": "equity_mid",
+      "sleeve_label": "Mid cap",
+      "weight": 0.1125,
+      "scheme_code": 119775,
+      "scheme_name": "Kotak Mid Cap Fund",
+      "amc": "Kotak Mahindra Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.5352,
+      "aum_cr": 69654.8,
+      "sip_monthly": 2893,
+      "lumpsum": 0,
+      "alternatives": [
+        "Mahindra Manulife Mid Cap Fund"
+      ],
+      "has_documents": true
+    },
+    {
+      "goal": "Long-term wealth / retirement top-up",
+      "sleeve": "equity_small",
+      "sleeve_label": "Small cap",
+      "weight": 0.0375,
+      "scheme_code": 145206,
+      "scheme_name": "Tata Small Cap Fund",
+      "amc": "Tata Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.51,
+      "aum_cr": 12995.0,
+      "sip_monthly": 964,
+      "lumpsum": 0,
+      "alternatives": [
+        "BANK OF INDIA SMALL CAP FUND"
+      ],
+      "has_documents": false
+    },
+    {
+      "goal": "Long-term wealth / retirement top-up",
+      "sleeve": "debt_core",
+      "sleeve_label": "High-quality debt (corporate bond / banking & PSU)",
+      "weight": 0.25,
+      "scheme_code": 133791,
+      "scheme_name": "Kotak Corporate Bond Fund",
+      "amc": "Kotak Mahindra Mutual Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "direct": true,
+      "off_shortlist": false,
+      "ter_direct_pct": 0.3628,
+      "aum_cr": 15006.1,
+      "sip_monthly": 6428,
+      "lumpsum": 0,
+      "alternatives": [
+        "Kotak Banking and PSU Debt Fund"
+      ],
+      "has_documents": true
+    }
+  ],
+  "fund_totals": [
+    {
+      "scheme_code": 120389,
+      "scheme_name": "Axis Liquid Fund",
+      "sleeve": "liquid",
+      "sip_monthly": 46000,
+      "lumpsum": 400000,
+      "ter_direct_pct": 0.13
+    },
+    {
+      "scheme_code": 149039,
+      "scheme_name": "Navi Nifty 50 Index Fund",
+      "sleeve": "equity_large_index",
+      "sip_monthly": 20625,
+      "lumpsum": 75000,
+      "ter_direct_pct": 0.1
+    },
+    {
+      "scheme_code": 133791,
+      "scheme_name": "Kotak Corporate Bond Fund",
+      "sleeve": "debt_core",
+      "sip_monthly": 13750,
+      "lumpsum": 50000,
+      "ter_direct_pct": 0.3628
+    },
+    {
+      "scheme_code": 122639,
+      "scheme_name": "Parag Parikh Flexi Cap Fund",
+      "sleeve": "equity_flexi",
+      "sip_monthly": 12375,
+      "lumpsum": 45000,
+      "ter_direct_pct": 0.69
+    },
+    {
+      "scheme_code": 119775,
+      "scheme_name": "Kotak Mid Cap Fund",
+      "sleeve": "equity_mid",
+      "sip_monthly": 6188,
+      "lumpsum": 22500,
+      "ter_direct_pct": 0.5352
+    },
+    {
+      "scheme_code": 145206,
+      "scheme_name": "Tata Small Cap Fund",
+      "sleeve": "equity_small",
+      "sip_monthly": 2062,
+      "lumpsum": 7500,
+      "ter_direct_pct": 0.51
+    }
+  ],
+  "requests": [],
+  "suitability_flags": [
+    {
+      "code": "NO_EMERGENCY_FUND",
+      "severity": "warn",
+      "reason": "Emergency fund below target. Plan funds the emergency reserve in liquid funds before long-term goals.",
+      "goal": null,
+      "evidence": {
+        "emergency_months": 3.81,
+        "emergency_target_months": 6
+      },
+      "sebi": {
+        "doc_id": "sebi_ia_regs",
+        "page": 18,
+        "excerpt": "Investment adviser shall ensure that,- (a) it obtains from the client, such information as is necessary for the purpose of giving investment advice, including the following:- (i) age;",
+        "title": "SEBI (Investment Advisers) Regulations, 2013 (amended up to Nov 25, 2025)",
+        "url": "/api/docs/sebi_ia_regs/pdf#page=18"
+      }
+    }
+  ],
+  "backtest": {
+    "label": "Rohan & Sneha (Pune)",
+    "start": "2016-10-31",
+    "end": "2026-09-30",
+    "months": 120,
+    "cagr": 0.12757,
+    "annual_volatility": 0.11322,
+    "max_drawdown_monthly": -0.20309,
+    "worst_calendar_year": {
+      "year": 2018,
+      "return": 0.01603
+    },
+    "calendar_year_returns": {
+      "2017": 0.2608,
+      "2018": 0.01603,
+      "2019": 0.12149,
+      "2020": 0.2004,
+      "2021": 0.2988,
+      "2022": 0.02713,
+      "2023": 0.23006,
+      "2024": 0.16973,
+      "2025": 0.08243
+    },
+    "sip_monthly": 10000,
+    "sip_invested": 1200000,
+    "sip_final_value": 2275308,
+    "sip_xirr": 0.12288,
+    "spliced_months": {
+      "149039": 58,
+      "122639": 0,
+      "119775": 0,
+      "145206": 26,
+      "133791": 0
+    },
+    "weights": {
+      "149039": 0.375,
+      "122639": 0.225,
+      "119775": 0.112507,
+      "145206": 0.037493,
+      "133791": 0.25
+    },
+    "growth_of_1": [
+      {
+        "date": "2016-10-31",
+        "value": 1.01511
+      },
+      {
+        "date": "2016-11-30",
+        "value": 0.9833
+      },
+      {
+        "date": "2016-12-31",
+        "value": 0.97742
+      },
+      {
+        "date": "2017-01-31",
+        "value": 1.01329
+      },
+      {
+        "date": "2017-02-28",
+        "value": 1.04359
+      },
+      {
+        "date": "2017-03-31",
+        "value": 1.07072
+      },
+      {
+        "date": "2017-04-30",
+        "value": 1.08926
+      },
+      {
+        "date": "2017-05-31",
+        "value": 1.10852
+      },
+      {
+        "date": "2017-06-30",
+        "value": 1.11298
+      },
+      {
+        "date": "2017-07-31",
+        "value": 1.15245
+      },
+      {
+        "date": "2017-08-31",
+        "value": 1.14871
+      },
+      {
+        "date": "2017-09-30",
+        "value": 1.1525
+      },
+      {
+        "date": "2017-10-31",
+        "value": 1.19739
+      },
+      {
+        "date": "2017-11-30",
+        "value": 1.20294
+      },
+      {
+        "date": "2017-12-31",
+        "value": 1.23234
+      },
+      {
+        "date": "2018-01-31",
+        "value": 1.25715
+      },
+      {
+        "date": "2018-02-28",
+        "value": 1.22592
+      },
+      {
+        "date": "2018-03-31",
+        "value": 1.19258
+      },
+      {
+        "date": "2018-04-30",
+        "value": 1.24751
+      },
+      {
+        "date": "2018-05-31",
+        "value": 1.24297
+      },
+      {
+        "date": "2018-06-30",
+        "value": 1.23757
+      },
+      {
+        "date": "2018-07-31",
+        "value": 1.28678
+      },
+      {
+        "date": "2018-08-31",
+        "value": 1.31986
+      },
+      {
+        "date": "2018-09-30",
+        "value": 1.24969
+      },
+      {
+        "date": "2018-10-31",
+        "value": 1.21031
+      },
+      {
+        "date": "2018-11-30",
+        "value": 1.2454
+      },
+      {
+        "date": "2018-12-31",
+        "value": 1.25209
+      },
+      {
+        "date": "2019-01-31",
+        "value": 1.24988
+      },
+      {
+        "date": "2019-02-28",
+        "value": 1.25811
+      },
+      {
+        "date": "2019-03-31",
+        "value": 1.32198
+      },
+      {
+        "date": "2019-04-30",
+        "value": 1.32917
+      },
+      {
+        "date": "2019-05-31",
+        "value": 1.34477
+      },
+      {
+        "date": "2019-06-30",
+        "value": 1.34186
+      },
+      {
+        "date": "2019-07-31",
+        "value": 1.29661
+      },
+      {
+        "date": "2019-08-31",
+        "value": 1.29615
+      },
+      {
+        "date": "2019-09-30",
+        "value": 1.33815
+      },
+      {
+        "date": "2019-10-31",
+        "value": 1.37716
+      },
+      {
+        "date": "2019-11-30",
+        "value": 1.39561
+      },
+      {
+        "date": "2019-12-31",
+        "value": 1.4042
+      },
+      {
+        "date": "2020-01-31",
+        "value": 1.42091
+      },
+      {
+        "date": "2020-02-29",
+        "value": 1.36414
+      },
+      {
+        "date": "2020-03-31",
+        "value": 1.13234
+      },
+      {
+        "date": "2020-04-30",
+        "value": 1.24291
+      },
+      {
+        "date": "2020-05-31",
+        "value": 1.24762
+      },
+      {
+        "date": "2020-06-30",
+        "value": 1.31999
+      },
+      {
+        "date": "2020-07-31",
+        "value": 1.40074
+      },
+      {
+        "date": "2020-08-31",
+        "value": 1.4509
+      },
+      {
+        "date": "2020-09-30",
+        "value": 1.4584
+      },
+      {
+        "date": "2020-10-31",
+        "value": 1.48143
+      },
+      {
+        "date": "2020-11-30",
+        "value": 1.60704
+      },
+      {
+        "date": "2020-12-31",
+        "value": 1.6856
+      },
+      {
+        "date": "2021-01-31",
+        "value": 1.67525
+      },
+      {
+        "date": "2021-02-28",
+        "value": 1.76466
+      },
+      {
+        "date": "2021-03-31",
+        "value": 1.79558
+      },
+      {
+        "date": "2021-04-30",
+        "value": 1.82114
+      },
+      {
+        "date": "2021-05-31",
+        "value": 1.91448
+      },
+      {
+        "date": "2021-06-30",
+        "value": 1.95826
+      },
+      {
+        "date": "2021-07-31",
+        "value": 2.01366
+      },
+      {
+        "date": "2021-08-31",
+        "value": 2.10897
+      },
+      {
+        "date": "2021-09-30",
+        "value": 2.16414
+      },
+      {
+        "date": "2021-10-31",
+        "value": 2.17907
+      },
+      {
+        "date": "2021-11-30",
+        "value": 2.15021
+      },
+      {
+        "date": "2021-12-31",
+        "value": 2.18925
+      },
+      {
+        "date": "2022-01-31",
+        "value": 2.16825
+      },
+      {
+        "date": "2022-02-28",
+        "value": 2.10836
+      },
+      {
+        "date": "2022-03-31",
+        "value": 2.17342
+      },
+      {
+        "date": "2022-04-30",
+        "value": 2.14786
+      },
+      {
+        "date": "2022-05-31",
+        "value": 2.09638
+      },
+      {
+        "date": "2022-06-30",
+        "value": 2.02304
+      },
+      {
+        "date": "2022-07-31",
+        "value": 2.1519
+      },
+      {
+        "date": "2022-08-31",
+        "value": 2.21661
+      },
+      {
+        "date": "2022-09-30",
+        "value": 2.17181
+      },
+      {
+        "date": "2022-10-31",
+        "value": 2.24238
+      },
+      {
+        "date": "2022-11-30",
+        "value": 2.29578
+      },
+      {
+        "date": "2022-12-31",
+        "value": 2.24865
+      },
+      {
+        "date": "2023-01-31",
+        "value": 2.23229
+      },
+      {
+        "date": "2023-02-28",
+        "value": 2.21899
+      },
+      {
+        "date": "2023-03-31",
+        "value": 2.23453
+      },
+      {
+        "date": "2023-04-30",
+        "value": 2.31341
+      },
+      {
+        "date": "2023-05-31",
+        "value": 2.38239
+      },
+      {
+        "date": "2023-06-30",
+        "value": 2.44784
+      },
+      {
+        "date": "2023-07-31",
+        "value": 2.51448
+      },
+      {
+        "date": "2023-08-31",
+        "value": 2.5061
+      },
+      {
+        "date": "2023-09-30",
+        "value": 2.5464
+      },
+      {
+        "date": "2023-10-31",
+        "value": 2.51515
+      },
+      {
+        "date": "2023-11-30",
+        "value": 2.63568
+      },
+      {
+        "date": "2023-12-31",
+        "value": 2.76596
+      },
+      {
+        "date": "2024-01-31",
+        "value": 2.79211
+      },
+      {
+        "date": "2024-02-29",
+        "value": 2.84248
+      },
+      {
+        "date": "2024-03-31",
+        "value": 2.86225
+      },
+      {
+        "date": "2024-04-30",
+        "value": 2.93167
+      },
+      {
+        "date": "2024-05-31",
+        "value": 2.96359
+      },
+      {
+        "date": "2024-06-30",
+        "value": 3.12514
+      },
+      {
+        "date": "2024-07-31",
+        "value": 3.23204
+      },
+      {
+        "date": "2024-08-31",
+        "value": 3.27089
+      },
+      {
+        "date": "2024-09-30",
+        "value": 3.34369
+      },
+      {
+        "date": "2024-10-31",
+        "value": 3.2317
+      },
+      {
+        "date": "2024-11-30",
+        "value": 3.24477
+      },
+      {
+        "date": "2024-12-31",
+        "value": 3.23544
+      },
+      {
+        "date": "2025-01-31",
+        "value": 3.18885
+      },
+      {
+        "date": "2025-02-28",
+        "value": 3.04477
+      },
+      {
+        "date": "2025-03-31",
+        "value": 3.17705
+      },
+      {
+        "date": "2025-04-30",
+        "value": 3.25015
+      },
+      {
+        "date": "2025-05-31",
+        "value": 3.33655
+      },
+      {
+        "date": "2025-06-30",
+        "value": 3.43022
+      },
+      {
+        "date": "2025-07-31",
+        "value": 3.3943
+      },
+      {
+        "date": "2025-08-31",
+        "value": 3.3587
+      },
+      {
+        "date": "2025-09-30",
+        "value": 3.38748
+      },
+      {
+        "date": "2025-10-31",
+        "value": 3.48101
+      },
+      {
+        "date": "2025-11-30",
+        "value": 3.50781
+      },
+      {
+        "date": "2025-12-31",
+        "value": 3.50214
+      },
+      {
+        "date": "2026-01-31",
+        "value": 3.42824
+      },
+      {
+        "date": "2026-02-28",
+        "value": 3.42774
+      },
+      {
+        "date": "2026-03-31",
+        "value": 3.17062
+      },
+      {
+        "date": "2026-04-30",
+        "value": 3.36688
+      },
+      {
+        "date": "2026-05-31",
+        "value": 3.34267
+      },
+      {
+        "date": "2026-06-30",
+        "value": 3.39935
+      },
+      {
+        "date": "2026-07-31",
+        "value": 3.45689
+      },
+      {
+        "date": "2026-08-31",
+        "value": 3.44408
+      },
+      {
+        "date": "2026-09-30",
+        "value": 3.32234
+      }
+    ],
+    "disclaimer": "Past performance may or may not be sustained in future and is not a guarantee of future returns.",
+    "funds": {
+      "149039": "Navi Nifty 50 Index Fund",
+      "122639": "Parag Parikh Flexi Cap Fund",
+      "119775": "Kotak Mid Cap Fund",
+      "145206": "Tata Small Cap Fund",
+      "133791": "Kotak Corporate Bond Fund"
+    }
+  },
+  "narrative": "Plan for Rohan & Sneha (Pune) (age 31). Investible surplus: Rs 55,000/month. Risk profile: capacity 81/100, tolerance 63/100; conflict rule min(capacity, tolerance) gives Moderately Aggressive for the longest goal (tolerance binds). First, build the emergency fund: Rs 46,000/month into a liquid fund for 5 month(s) to reach Rs 6,30,000. Child's higher education: Rs 25,00,000 in today's money becomes Rs 1,04,43,120 in 15 years at 10% inflation. Required SIP Rs 29,288/month (or Rs 16,368/month stepping up 10% a year); current allocation 75% equity, gliding down as the goal approaches. Long-term wealth / retirement top-up: Rs 25,712/month residual surplus, 75% equity; illustrative value after 25 years Rs 2,63,54,479 (Rs 61,40,557 in today's money).\n\nReturns shown are assumptions, not guarantees. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.\nFee-only SEBI-registered Investment Adviser. We recommend Direct plans only, receive no commissions, distribution fees or other compensation from any AMC or product manufacturer.",
+  "narrative_filter": {
+    "rewrites": [],
+    "disclaimers_added": 2
+  },
+  "blocked": false,
+  "meta": {
+    "engine": "deterministic",
+    "inputs_hash": "797d7f0cda0849c5",
+    "overrides": {}
+  }
+}

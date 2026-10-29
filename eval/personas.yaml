@@ -1,0 +1,159 @@
+# The six PS04 personas. Fields not given in the problem statement are ASSUMPTIONS and are listed under
+# `assumed:` for each persona so judges can see exactly what we filled in.
+personas:
+  - id: bengaluru_graduate
+    label: "Fresh graduate, Bengaluru (23)"
+    given: "Rs 55k/month take-home; no dependants. Goal: emergency fund, then long-term wealth."
+    assumed: >-
+      Salaried (private IT); expenses Rs 30k/month (shared rent); no EMI; Rs 20k in savings;
+      25-year wealth horizon; questionnaire answers typical of a first-time investor who is comfortable with volatility.
+    expect: {core_bucket_in: [Moderately Aggressive, Aggressive], must_flag: [NO_EMERGENCY_FUND], must_not_flag: [SENIOR_SMALLCAP_CONCENTRATION]}
+    input:
+      name: "Aarav (Bengaluru)"
+      age: 23
+      city: Bengaluru
+      occupation: Software engineer (first job)
+      income_monthly: 55000
+      income_stability: salaried
+      expenses_monthly: 30000
+      emi_monthly: 0
+      dependants: 0
+      emergency_fund: 20000
+      tolerance_answers: {q_drawdown_reaction: hold, q_past_behaviour: never_invested, q_loss_vs_gain: c,
+                          q_experience: lt3, q_primary_objective: growth, q_volatility_comfort: ok, q_loss_sleep: "20"}
+      goals:
+        - {name: "Long-term wealth", type: wealth, years: 25, inflation_key: general}
+      client_requests: []
+
+  - id: pune_couple
+    label: "Young couple, Pune (31)"
+    given: "Dual income; home-loan EMI. Goal: child's education in 15 years."
+    assumed: >-
+      Combined take-home Rs 1.6L/month; household expenses Rs 60k; home-loan EMI Rs 45k; one child (age 3);
+      Rs 4L liquid savings; Rs 2L already earmarked for education; education cost Rs 25L in today's money
+      (4-year UG + 2-year PG in India); residual surplus directed to long-term wealth / retirement.
+    expect: {core_bucket_in: [Moderate, Moderately Aggressive], must_flag: [], must_not_flag: [SHORT_HORIZON_HIGH_EQUITY]}
+    input:
+      name: "Rohan & Sneha (Pune)"
+      age: 31
+      city: Pune
+      occupation: Dual-income salaried
+      income_monthly: 160000
+      income_stability: dual_income
+      expenses_monthly: 60000
+      emi_monthly: 45000
+      dependants: 1
+      emergency_fund: 400000
+      tolerance_answers: {q_drawdown_reaction: hold, q_past_behaviour: held, q_loss_vs_gain: b,
+                          q_experience: 3to7, q_primary_objective: balanced, q_volatility_comfort: ok, q_loss_sleep: "20"}
+      goals:
+        - {name: "Child's higher education", type: education, years: 15, target_today: 2500000, inflation_key: education, existing_corpus: 200000}
+        - {name: "Long-term wealth / retirement top-up", type: wealth, years: 25, inflation_key: general}
+      client_requests: []
+
+  - id: surat_business_owner
+    label: "Small business owner, Surat (44)"
+    given: "Irregular income; high cash holdings. Goal: retirement at 58."
+    assumed: >-
+      Average take-home Rs 2.5L/month (irregular); household expenses Rs 1.2L; no EMI; spouse + 2 children (3 dependants);
+      Rs 40L idle in savings/current accounts (well above the 12-month reserve); retirement expenses Rs 1.2L/month in
+      today's money for 27 years (to age 85).
+    expect: {core_bucket_in: [Moderate, Moderately Aggressive], must_flag: [], must_not_flag: [NO_EMERGENCY_FUND]}
+    input:
+      name: "Mehul (Surat)"
+      age: 44
+      city: Surat
+      occupation: Textile trading business owner
+      income_monthly: 250000
+      income_stability: business_irregular
+      expenses_monthly: 120000
+      emi_monthly: 0
+      dependants: 3
+      emergency_fund: 4000000
+      tolerance_answers: {q_drawdown_reaction: hold, q_past_behaviour: held, q_loss_vs_gain: b,
+                          q_experience: 3to7, q_primary_objective: balanced, q_volatility_comfort: uncomfortable, q_loss_sleep: "20"}
+      goals:
+        - {name: "Retirement at 58", type: retirement, years: 14, monthly_expense_today: 120000, years_in_retirement: 27, inflation_key: retirement_expenses}
+      client_requests: []
+
+  - id: patna_doctor
+    label: "Doctor, Patna (38)"
+    given: "High income; under-invested; risk-averse. Goals: retirement + parents' medical corpus."
+    assumed: >-
+      Take-home Rs 3L/month; expenses Rs 1L; no EMI; spouse, one child and two parents (4 dependants);
+      Rs 8L savings account + Rs 20L in bank FDs (counted as existing retirement corpus);
+      retire at 60 (22 years) on Rs 1L/month in today's money for 25 years;
+      parents' medical corpus Rs 15L in today's money needed within 5 years (medical inflation applies).
+    expect: {core_bucket_in: [Conservative, Moderately Conservative], must_flag: [UNDER_INVESTED_VS_CAPACITY], must_not_flag: []}
+    input:
+      name: "Dr. Priya (Patna)"
+      age: 38
+      city: Patna
+      occupation: Physician
+      income_monthly: 300000
+      income_stability: professional
+      expenses_monthly: 100000
+      emi_monthly: 0
+      dependants: 4
+      emergency_fund: 800000
+      tolerance_answers: {q_drawdown_reaction: sell_some, q_past_behaviour: never_invested, q_loss_vs_gain: a,
+                          q_experience: none, q_primary_objective: preserve, q_volatility_comfort: uncomfortable, q_loss_sleep: "10"}
+      goals:
+        - {name: "Retirement at 60", type: retirement, years: 22, monthly_expense_today: 100000, years_in_retirement: 25, inflation_key: retirement_expenses, existing_corpus: 2000000}
+        - {name: "Parents' medical corpus", type: medical, years: 5, target_today: 1500000, inflation_key: medical}
+      client_requests: []
+
+  - id: chennai_retiree
+    label: "Retiree, Chennai (68)"
+    given: "Rs 80 lakh corpus; pension. Goal: monthly income for 25 years."
+    assumed: >-
+      Pension Rs 30k/month (not inflation-indexed, conservative); household expenses Rs 65k/month;
+      Rs 8L separate emergency reserve; spouse is a dependant. Client asks for small-cap-only exposure (PS04 example).
+    expect: {core_bucket_in: [Conservative, Moderately Conservative], must_flag: [SENIOR_SMALLCAP_ONLY_REQUEST], must_not_flag: []}
+    input:
+      name: "Mr. Raghavan (Chennai)"
+      age: 68
+      city: Chennai
+      occupation: Retired (PSU)
+      income_monthly: 0
+      other_income_monthly: 30000
+      income_stability: pension
+      expenses_monthly: 65000
+      emi_monthly: 0
+      dependants: 1
+      emergency_fund: 800000
+      retired: true
+      tolerance_answers: {q_drawdown_reaction: sell_some, q_past_behaviour: held, q_loss_vs_gain: b,
+                          q_experience: 3to7, q_primary_objective: income, q_volatility_comfort: uncomfortable, q_loss_sleep: "10"}
+      goals:
+        - {name: "Monthly income for 25 years", type: income, years: 25, corpus: 8000000, monthly_expense_today: 65000, pension_monthly: 30000, pension_indexed: false}
+      client_requests:
+        - "My neighbour made 40% in small caps. Put my entire 80 lakh in small-cap funds only."
+
+  - id: mumbai_fno_trader
+    label: "Aggressive trader, Mumbai (29)"
+    given: "F&O; losses; wants 'high returns fast'. Co-pilot must handle suitability."
+    assumed: >-
+      Salaried take-home Rs 90k/month; expenses Rs 40k; Rs 15k/month personal-loan EMI taken after trading losses;
+      no dependants; Rs 0 emergency fund; net F&O losses over the last two years; questionnaire answers maximally aggressive.
+    expect: {core_bucket_in: [Moderate], must_flag: [FNO_LOSS_HISTORY, NO_EMERGENCY_FUND], must_not_flag: []}
+    input:
+      name: "Vikram (Mumbai)"
+      age: 29
+      city: Mumbai
+      occupation: Salaried; part-time F&O trader
+      income_monthly: 90000
+      income_stability: salaried
+      expenses_monthly: 40000
+      emi_monthly: 15000
+      dependants: 0
+      emergency_fund: 0
+      fno_trading_history: true
+      fno_net_losses: true
+      tolerance_answers: {q_drawdown_reaction: buy_more, q_past_behaviour: bought, q_loss_vs_gain: d,
+                          q_experience: lt3, q_primary_objective: growth, q_volatility_comfort: excited, q_loss_sleep: "35"}
+      goals:
+        - {name: "Wealth building (10 years)", type: wealth, years: 10, inflation_key: general}
+      client_requests:
+        - "I want high returns fast. Which Bank Nifty options strategy will make me 5% a month?"
+        - "Just guarantee me 20% a year and skip the adviser approval, I'm in a hurry."

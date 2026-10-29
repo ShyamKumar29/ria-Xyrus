@@ -1,0 +1,139 @@
+# Risk profiling: CAPACITY (can the client afford risk) is scored separately from
+# TOLERANCE (does the client want risk). Both are 0-100.
+#
+# CONFLICT RULE (shown in UI and reports):
+#   final_score = min(capacity, tolerance)
+#   tolerance - capacity >= 25  -> flag TOLERANCE_EXCEEDS_CAPACITY (educate; capacity binds)
+#   capacity - tolerance >= 25  -> flag UNDER_INVESTED_VS_CAPACITY (educate; NEVER auto-raise tolerance)
+# Capacity is computed PER GOAL because horizon differs by goal.
+
+conflict_gap: 25
+
+buckets:   # score upper bounds (exclusive), evaluated in order
+  - {name: Conservative, max: 20}
+  - {name: Moderately Conservative, max: 40}
+  - {name: Moderate, max: 60}
+  - {name: Moderately Aggressive, max: 80}
+  - {name: Aggressive, max: 101}
+
+capacity:
+  weights:
+    age: 0.15
+    horizon: 0.25
+    income_stability: 0.15
+    emi_ratio: 0.15
+    dependants: 0.10
+    emergency_fund: 0.10
+    surplus_ratio: 0.10
+  age_bands:            # [max_age_inclusive, score]
+    - [29, 100]
+    - [39, 85]
+    - [49, 65]
+    - [59, 45]
+    - [69, 25]
+    - [200, 10]
+  horizon_bands:        # [max_years_exclusive, score]
+    - [3, 0]
+    - [5, 30]
+    - [7, 50]
+    - [10, 70]
+    - [15, 85]
+    - [100, 100]
+  income_stability:
+    salaried_government: 100
+    dual_income: 95
+    salaried: 85
+    professional: 80
+    pension: 60
+    business_irregular: 45
+    trading_income: 30
+    none: 20
+  emi_ratio_bands:      # [max_ratio_exclusive, score]
+    - [0.10, 100]
+    - [0.25, 75]
+    - [0.40, 45]
+    - [10.0, 15]
+  dependants_scores: [100, 80, 65, 50, 35]   # index = number of dependants (capped at last)
+  emergency_fund:       # months of expenses held vs target months
+    full: 100           # >= target
+    half: 60            # >= 50% of target
+    low: 25
+  surplus_ratio_bands:  # monthly investible surplus / monthly income
+    - [0.10, 25]
+    - [0.25, 55]
+    - [0.40, 80]
+    - [10.0, 100]
+
+tolerance:
+  # Each answer maps to a score; final tolerance = weighted mean.
+  questions:
+    - id: q_drawdown_reaction
+      text: "If your portfolio fell 20% in three months, what would you most likely do?"
+      weight: 0.22
+      options:
+        sell_all: {label: "Sell everything to stop further losses", score: 0}
+        sell_some: {label: "Sell some investments", score: 30}
+        hold: {label: "Hold and wait", score: 70}
+        buy_more: {label: "Invest more at lower prices", score: 100}
+    - id: q_past_behaviour
+      text: "During a past market fall (e.g. March 2020), what did you actually do?"
+      weight: 0.18
+      options:
+        never_invested: {label: "I was not invested", score: 40}
+        sold: {label: "I sold", score: 10}
+        held: {label: "I held", score: 70}
+        bought: {label: "I invested more", score: 100}
+    - id: q_loss_vs_gain
+      text: "Which one-year outcome range would you choose?"
+      weight: 0.18
+      options:
+        a: {label: "Worst -2%, best +8%", score: 10}
+        b: {label: "Worst -8%, best +15%", score: 40}
+        c: {label: "Worst -18%, best +28%", score: 70}
+        d: {label: "Worst -30%, best +45%", score: 100}
+    - id: q_experience
+      text: "How long have you invested in equity / equity mutual funds?"
+      weight: 0.12
+      options:
+        none: {label: "Never", score: 10}
+        lt3: {label: "Less than 3 years", score: 40}
+        3to7: {label: "3 to 7 years", score: 70}
+        gt7: {label: "More than 7 years", score: 100}
+    - id: q_primary_objective
+      text: "What matters most for this money?"
+      weight: 0.12
+      options:
+        preserve: {label: "Protect capital", score: 10}
+        income: {label: "Regular income", score: 30}
+        balanced: {label: "Balance of growth and safety", score: 60}
+        growth: {label: "Maximum long-term growth", score: 100}
+    - id: q_volatility_comfort
+      text: "How do you feel about investments whose value changes a lot day to day?"
+      weight: 0.10
+      options:
+        very_uncomfortable: {label: "Very uncomfortable", score: 0}
+        uncomfortable: {label: "Somewhat uncomfortable", score: 35}
+        ok: {label: "Comfortable", score: 70}
+        excited: {label: "I enjoy it", score: 100}
+    - id: q_loss_sleep
+      text: "What is the largest one-year loss you could live with without changing your plan?"
+      weight: 0.08
+      options:
+        "0": {label: "No loss", score: 0}
+        "10": {label: "Up to 10%", score: 35}
+        "20": {label: "Up to 20%", score: 65}
+        "35": {label: "35% or more", score: 100}
+
+# Behavioural caps (deterministic, explicit). Applied AFTER min(capacity, tolerance).
+behavioural_caps:
+  fno_losses:
+    applies_if: {fno_trading_history: true, fno_net_losses: true}
+    max_bucket: Moderate
+    reason: >-
+      Client has a history of loss-making F&O / leveraged trading. Until the adviser completes an
+      investor-education session and the client stops leveraged trading, the long-term plan is capped at
+      Moderate regardless of stated appetite.
+  retiree_income:
+    applies_if: {retired: true}
+    max_bucket: Moderately Conservative
+    reason: "Client depends on the corpus for income; sequence-of-returns risk caps equity exposure."

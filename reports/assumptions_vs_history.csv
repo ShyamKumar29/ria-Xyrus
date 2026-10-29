@@ -1,0 +1,10 @@
+assumption,assumed,history_metric,history_value,n_funds,gap_pp,source
+expected_returns.equity,0.11,"Nifty 50 index funds, median 10y CAGR",0.11206,4.0,-0.21,reports/fund_scorecard.csv (median cagr_10y of eligible equity_large_index funds; AMFI NAV history)
+expected_returns.equity,0.11,"Nifty 50 index funds, median 5y CAGR",0.05541,7.0,5.46,reports/fund_scorecard.csv (median cagr_5y of eligible equity_large_index funds; AMFI NAV history)
+expected_returns.equity,0.11,"Flexi-cap funds, median 10y CAGR",0.13498,8.0,-2.5,reports/fund_scorecard.csv (median cagr_10y of eligible equity_flexi funds; AMFI NAV history)
+expected_returns.debt,0.07,"Corporate bond / Banking & PSU funds, median 10y CAGR",0.07057,19.0,-0.06,reports/fund_scorecard.csv (median cagr_10y of eligible debt_core funds; AMFI NAV history)
+expected_returns.debt,0.07,"Corporate bond / Banking & PSU funds, median 5y CAGR",0.0617,24.0,0.83,reports/fund_scorecard.csv (median cagr_5y of eligible debt_core funds; AMFI NAV history)
+expected_returns.liquid,0.06,"Liquid funds, median 10y CAGR",0.06078,21.0,-0.08,reports/fund_scorecard.csv (median cagr_10y of eligible liquid funds; AMFI NAV history)
+expected_returns.liquid,0.06,"Liquid funds, median 5y CAGR",0.06394,27.0,-0.39,reports/fund_scorecard.csv (median cagr_5y of eligible liquid funds; AMFI NAV history)
+inflation.general,0.06,"India CPI, 10y average",0.0474,,1.26,reports/cpi_summary.json
+inflation.general,0.06,"India CPI, 20y average",0.06539,,-0.54,reports/cpi_summary.json
